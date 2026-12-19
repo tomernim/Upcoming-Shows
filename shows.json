@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T10:55:00+02:00",
+  "updatedAt": "2026-12-19T12:05:00+02:00",
   "timezone": "Asia/Jerusalem",
   "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
   "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
@@ -16,7 +16,9 @@
       "city": "שחרות",
       "region": "south",
       "category": "music",
-      "headliners": ["סלומה"],
+      "headliners": [
+        "סלומה"
+      ],
       "instagramHandle": "salomemusica_",
       "storyUrl": "https://www.instagram.com/stories/salomemusica_/4053306078638833623",
       "storyExpiresAt": "2026-12-19T21:56:00+02:00",
@@ -36,7 +38,9 @@
       "city": "תל אביב",
       "region": "tlv",
       "category": "standup",
-      "headliners": ["יובל וינר"],
+      "headliners": [
+        "יובל וינר"
+      ],
       "participantsLabel": "עם",
       "participants": [
         "עידו קציר",
@@ -56,7 +60,11 @@
       "source": "story",
       "addedAt": "2026-12-18T20:00:00+02:00",
       "isNew": false,
-      "aliases": ["יובל ויינר", "אוזן", "אוזןבר"]
+      "aliases": [
+        "יובל ויינר",
+        "אוזן",
+        "אוזןבר"
+      ]
     },
     {
       "id": "2026-12-21-standup-hameutar",
@@ -69,7 +77,9 @@
       "city": "תל אביב",
       "region": "tlv",
       "category": "standup",
-      "headliners": ["כרמל צאיג"],
+      "headliners": [
+        "כרמל צאיג"
+      ],
       "participantsLabel": "עם",
       "participants": [
         "טס השילוני",
@@ -96,7 +106,11 @@
       "source": "story",
       "addedAt": "2026-12-18T20:00:00+02:00",
       "isNew": false,
-      "aliases": ["קולי עלמה", "Kuli Alma", "יובל ויינר"]
+      "aliases": [
+        "קולי עלמה",
+        "Kuli Alma",
+        "יובל ויינר"
+      ]
     },
     {
       "id": "2026-12-21-kesef-gadel-al-haetzim",
@@ -109,7 +123,9 @@
       "showTimeLabel": "תחילת אירוע",
       "locationText": "מיקום לא צוין בפוסטר",
       "category": "talk",
-      "headliners": ["יואב רבינוביץ׳"],
+      "headliners": [
+        "יואב רבינוביץ׳"
+      ],
       "participantsLabel": "עם",
       "participants": [
         "יעל שמר",
@@ -150,7 +166,10 @@
       "source": "story",
       "addedAt": "2026-12-18T20:00:00+02:00",
       "isNew": false,
-      "aliases": ["יובל ויינר", "Hoodna"]
+      "aliases": [
+        "יובל ויינר",
+        "Hoodna"
+      ]
     },
     {
       "id": "2026-12-23-shay-tra-litman",
@@ -164,7 +183,9 @@
       "city": "תל אביב",
       "region": "tlv",
       "category": "music",
-      "headliners": ["שי טרא ליטמן"],
+      "headliners": [
+        "שי טרא ליטמן"
+      ],
       "ticketUrl": "https://www.ticketmaster.co.il/performance/MGN01/001/ALL/iw",
       "ticketType": "ticket",
       "instagramHandle": "shaytralitman",
@@ -173,7 +194,9 @@
       "source": "story",
       "addedAt": "2026-12-18T20:00:00+02:00",
       "isNew": false,
-      "aliases": ["Gagarin"]
+      "aliases": [
+        "Gagarin"
+      ]
     },
     {
       "id": "2026-12-23-salome-elma",
@@ -186,7 +209,10 @@
       "city": "זכרון יעקב",
       "region": "north",
       "category": "music",
-      "headliners": ["סלומה", "עמיר לב"],
+      "headliners": [
+        "סלומה",
+        "עמיר לב"
+      ],
       "ticketUrl": "https://bio.link/salomelinkim",
       "ticketType": "bio",
       "ticketLabel": "כרטיסים בביו",
@@ -196,7 +222,10 @@
       "source": "story",
       "addedAt": "2026-12-18T20:00:00+02:00",
       "isNew": false,
-      "aliases": ["זיכרון יעקב", "זכרון"]
+      "aliases": [
+        "זיכרון יעקב",
+        "זכרון"
+      ]
     },
     {
       "id": "2026-12-23-talya-danzig-hobbit",
@@ -209,7 +238,9 @@
       "city": "זכרון יעקב",
       "region": "north",
       "category": "music",
-      "headliners": ["טליה דנציג"],
+      "headliners": [
+        "טליה דנציג"
+      ],
       "priceText": "₪20",
       "priceMin": 20,
       "ticketUrl": "https://muzi.co.il/event/%d7%96%d7%9b%d7%a8%d7%95%d7%a0%d7%99%d7%99%d7%98%d7%a1-%d7%98%d7%9c%d7%99%d7%94-%d7%93%d7%a0%d7%a6%d7%99%d7%92/",
@@ -219,7 +250,11 @@
       "sourceText": "נמצא בחיפוש ברשת, לא באינסטגרם",
       "addedAt": "2026-12-18T21:56:00+02:00",
       "isNew": false,
-      "aliases": ["זיכרון יעקב", "זכרון", "הוביט"]
+      "aliases": [
+        "זיכרון יעקב",
+        "זכרון",
+        "הוביט"
+      ]
     },
     {
       "id": "2026-12-24-talya-danzig-goldmund",
@@ -232,7 +267,9 @@
       "city": "חיפה",
       "region": "north",
       "category": "music",
-      "headliners": ["טליה דנציג"],
+      "headliners": [
+        "טליה דנציג"
+      ],
       "priceText": "₪50",
       "priceMin": 50,
       "ticketUrl": "https://goldmundbooks.mevalim.co.il/event/evtx3vcLo-CH_cL",
@@ -254,7 +291,10 @@
       "city": "פרדס חנה",
       "region": "north",
       "category": "music",
-      "headliners": ["סלומה", "אורקה"],
+      "headliners": [
+        "סלומה",
+        "אורקה"
+      ],
       "ticketUrl": "https://bio.link/salomelinkim",
       "ticketType": "bio",
       "ticketLabel": "כרטיסים בביו",
@@ -264,7 +304,10 @@
       "source": "story",
       "addedAt": "2026-12-18T20:00:00+02:00",
       "isNew": false,
-      "aliases": ["ביוניקורן", "פרדס חנה כרכור"]
+      "aliases": [
+        "ביוניקורן",
+        "פרדס חנה כרכור"
+      ]
     },
     {
       "id": "2026-12-28-tzhok-betzintzenet",
@@ -292,7 +335,9 @@
       "note": "הקישור לכרטיסים לא הופיע בסטורי",
       "addedAt": "2026-12-18T20:00:00+02:00",
       "isNew": false,
-      "aliases": ["Hoodna"]
+      "aliases": [
+        "Hoodna"
+      ]
     },
     {
       "id": "2026-12-28-pas-de-deux",
@@ -303,7 +348,9 @@
       "monthKey": "2026-12",
       "locationText": "שעה ומיקום לא צוינו בסטורי",
       "category": "dance",
-      "headliners": ["חני סירקיס"],
+      "headliners": [
+        "חני סירקיס"
+      ],
       "status": "low",
       "statusText": "כרטיסים אחרונים · 27.12 אזל",
       "note": "תאריכים נוספים ב־3–5 בפברואר",
@@ -313,7 +360,9 @@
       "source": "story",
       "addedAt": "2026-12-18T20:00:00+02:00",
       "isNew": false,
-      "aliases": ["עמרי בר"]
+      "aliases": [
+        "עמרי בר"
+      ]
     },
     {
       "id": "2026-12-30-gon-ben-ari-zulat",
@@ -328,9 +377,16 @@
       "city": "תל אביב",
       "region": "tlv",
       "category": "music",
-      "headliners": ["גון בן ארי", "מקהלת זולת"],
+      "headliners": [
+        "גון בן ארי",
+        "מקהלת זולת"
+      ],
       "participantsLabel": "עם",
-      "participants": ["סלומה", "רותם בר אור", "עיליי אשדות"],
+      "participants": [
+        "סלומה",
+        "רותם בר אור",
+        "עיליי אשדות"
+      ],
       "priceText": "₪75 רגיל · ₪50 עם דיגיתל",
       "priceMin": 50,
       "priceCheckedAt": "18.12",
@@ -344,27 +400,31 @@
       "isNew": false
     },
     {
-      "id": "2026-12-gon-ben-ari-workshop",
-      "title": "גון בן ארי",
-      "subtitle": "סדנת יצירה, מחזור 22",
-      "date": null,
+      "id": "2026-12-31-silvester-bar-giyora",
+      "title": "ערב סטנדאפ: סילבסטר היה אנטישמי",
+      "subtitle": "עם שחר קפלן וגיא אדלר",
+      "date": "2026-12-31",
       "monthKey": "2026-12",
-      "dateLabel": "סוף דצמבר · תאריך לא צוין",
-      "venue": "פרדס חנה",
-      "city": "פרדס חנה",
-      "region": "north",
-      "category": "workshop",
-      "headliners": ["גון בן ארי"],
-      "status": "low",
-      "statusText": "מקומות מעטים",
-      "note": "זמינות נכונה לזמן הבדיקה",
-      "instagramHandle": "gonbenari",
-      "storyUrl": "https://www.instagram.com/stories/gonbenari/4053364013568928495",
-      "storyExpiresAt": "2026-12-19T21:56:00+02:00",
-      "source": "story",
-      "addedAt": "2026-12-18T20:00:00+02:00",
-      "isNew": false,
-      "aliases": ["פרדס חנה כרכור"]
+      "showTime": "22:30",
+      "venue": "בר גיורא",
+      "address": "אבן גבירול 30, תל אביב",
+      "city": "תל אביב",
+      "region": "tlv",
+      "category": "standup",
+      "headliners": [
+        "שחר קפלן",
+        "גיא אדלר"
+      ],
+      "instagramHandle": "shachar_kaplan",
+      "storyUrl": "https://www.instagram.com/p/DhDdcb4o5j-/",
+      "source": "post",
+      "addedAt": "2026-12-19T12:05:00+02:00",
+      "isNew": true,
+      "aliases": [
+        "סילבסטר",
+        "שחר קפלן",
+        "גיא אדלר"
+      ]
     },
     {
       "id": "2027-01-05-talya-danzig-mazkeka",
@@ -380,7 +440,9 @@
       "city": "ירושלים",
       "region": "jerusalem",
       "category": "music",
-      "headliners": ["טליה דנציג"],
+      "headliners": [
+        "טליה דנציג"
+      ],
       "priceText": "₪60–70",
       "priceMin": 60,
       "ticketUrl": "https://mazkeka.com/en/event/4961/",
@@ -390,7 +452,10 @@
       "sourceText": "נמצא בחיפוש ברשת באתר מזקקה, לא באינסטגרם",
       "addedAt": "2026-12-19T10:55:00+02:00",
       "isNew": true,
-      "aliases": ["המזקקה", "Mazkeka"]
+      "aliases": [
+        "המזקקה",
+        "Mazkeka"
+      ]
     },
     {
       "id": "2027-01-14-shir-reuven-la-familia",
@@ -404,7 +469,9 @@
       "city": "הרצליה",
       "region": "center",
       "category": "standup",
-      "headliners": ["שיר ראובן"],
+      "headliners": [
+        "שיר ראובן"
+      ],
       "instagramHandle": "shireuven",
       "storyUrl": "https://www.instagram.com/stories/shireuven/4053423211598170098",
       "storyExpiresAt": "2026-12-19T21:56:00+02:00",
@@ -423,7 +490,10 @@
       "city": "תל אביב",
       "region": "tlv",
       "category": "podcast",
-      "headliners": ["דור כאהן", "גיא אדלר"],
+      "headliners": [
+        "דור כאהן",
+        "גיא אדלר"
+      ],
       "priceText": "כרטיס בקופה ₪70",
       "priceMin": 70,
       "status": "low",
@@ -447,7 +517,9 @@
       "region": "tlv",
       "category": "music",
       "participantsLabel": "אורח מיוחד",
-      "participants": ["מיכאל סוויסה"],
+      "participants": [
+        "מיכאל סוויסה"
+      ],
       "instagramHandle": "coolmanswissa",
       "storyUrl": "https://www.instagram.com/stories/coolmanswissa/4054211406760032947",
       "storyExpiresAt": "2026-12-19T21:56:00+02:00",
@@ -468,7 +540,9 @@
       "city": "תל אביב",
       "region": "tlv",
       "category": "stage",
-      "headliners": ["אלינור כוכבת רשת"],
+      "headliners": [
+        "אלינור כוכבת רשת"
+      ],
       "priceText": "₪85–95",
       "priceMin": 85,
       "priceCheckedAt": "18.12",
@@ -491,7 +565,9 @@
       "monthKey": "2027-02",
       "locationText": "שעה ומיקום לא צוינו בסטורי",
       "category": "dance",
-      "headliners": ["חני סירקיס"],
+      "headliners": [
+        "חני סירקיס"
+      ],
       "note": "שיתף עמרי בר",
       "instagramHandle": "itsabear",
       "storyUrl": "https://www.instagram.com/stories/itsabear/4054193597038248445",
@@ -499,7 +575,9 @@
       "source": "story",
       "addedAt": "2026-12-18T20:00:00+02:00",
       "isNew": false,
-      "aliases": ["עמרי בר"]
+      "aliases": [
+        "עמרי בר"
+      ]
     },
     {
       "id": "2027-02-11-jane-bordeaux-country-night",
@@ -513,9 +591,16 @@
       "city": "ראשון לציון",
       "region": "center",
       "category": "music",
-      "headliners": ["ג׳יין בורדו"],
+      "headliners": [
+        "ג׳יין בורדו"
+      ],
       "participantsLabel": "עם",
-      "participants": ["טהר", "RedBand", "גל דה פז", "רטרובנד"],
+      "participants": [
+        "טהר",
+        "RedBand",
+        "גל דה פז",
+        "רטרובנד"
+      ],
       "ticketUrl": "https://www.to-mix.co.il/product/janebordotox/",
       "ticketType": "ticket",
       "instagramHandle": "jb_band",
@@ -524,7 +609,10 @@
       "source": "story",
       "addedAt": "2026-12-18T20:00:00+02:00",
       "isNew": false,
-      "aliases": ["ראשל״צ", "ראשון"]
+      "aliases": [
+        "ראשל״צ",
+        "ראשון"
+      ]
     },
     {
       "id": "2027-02-13-michael-zilber-ozen",
@@ -538,14 +626,46 @@
       "city": "תל אביב",
       "region": "tlv",
       "category": "standup",
-      "headliners": ["מיכאל זילבר"],
+      "headliners": [
+        "מיכאל זילבר"
+      ],
       "instagramHandle": "michazilber",
       "storyUrl": "https://www.instagram.com/stories/michazilber/4054240754305226838",
       "storyExpiresAt": "2026-12-19T21:56:00+02:00",
       "source": "story",
       "addedAt": "2026-12-18T20:00:00+02:00",
       "isNew": false,
-      "aliases": ["אוזן", "אוזןבר"]
+      "aliases": [
+        "אוזן",
+        "אוזןבר"
+      ]
+    },
+    {
+      "id": "2026-12-gon-ben-ari-workshop",
+      "title": "גון בן ארי",
+      "subtitle": "סדנת יצירה, מחזור 22",
+      "date": null,
+      "monthKey": "2026-12",
+      "dateLabel": "סוף דצמבר · תאריך לא צוין",
+      "venue": "פרדס חנה",
+      "city": "פרדס חנה",
+      "region": "north",
+      "category": "workshop",
+      "headliners": [
+        "גון בן ארי"
+      ],
+      "status": "low",
+      "statusText": "מקומות מעטים",
+      "note": "זמינות נכונה לזמן הבדיקה",
+      "instagramHandle": "gonbenari",
+      "storyUrl": "https://www.instagram.com/stories/gonbenari/4053364013568928495",
+      "storyExpiresAt": "2026-12-19T21:56:00+02:00",
+      "source": "story",
+      "addedAt": "2026-12-18T20:00:00+02:00",
+      "isNew": false,
+      "aliases": [
+        "פרדס חנה כרכור"
+      ]
     }
   ]
 }
