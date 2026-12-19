@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T12:05:00+02:00",
+  "updatedAt": "2026-12-19T12:10:00+02:00",
   "timezone": "Asia/Jerusalem",
   "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
   "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
@@ -427,6 +427,52 @@
       ]
     },
     {
+      "id": "2026-12-31-nunu-eilat",
+      "title": "נונו — 5 שנות קריירה",
+      "subtitle": "פסטיבל הפסנתר, אורחת: עלמה גוב",
+      "date": "2026-12-31",
+      "monthKey": "2026-12",
+      "timeText": "שעה לא צוינה בפוסט",
+      "venue": "אילת",
+      "city": "אילת",
+      "region": "south",
+      "category": "music",
+      "headliners": [
+        "נונו"
+      ],
+      "instagramHandle": "nunu.grl",
+      "storyUrl": "https://www.instagram.com/p/Dg95_qLyd7i/",
+      "source": "post",
+      "addedAt": "2026-12-19T12:10:00+02:00",
+      "isNew": true,
+      "aliases": [
+        "נונו — 5 שנות קריירה"
+      ]
+    },
+    {
+      "id": "2027-01-02-jane-bordeaux-modin",
+      "title": "ג׳יין בורדו",
+      "subtitle": "סיבוב הופעות",
+      "date": "2027-01-02",
+      "monthKey": "2027-01",
+      "timeText": "שעה לא צוינה בפוסט",
+      "venue": "גריי מודיעין",
+      "city": "מודיעין",
+      "region": "center",
+      "category": "music",
+      "headliners": [
+        "ג׳יין בורדו"
+      ],
+      "instagramHandle": "jb_band",
+      "storyUrl": "https://www.instagram.com/p/DgpCGRiiMxc/",
+      "source": "post",
+      "addedAt": "2026-12-19T12:10:00+02:00",
+      "isNew": true,
+      "aliases": [
+        "ג׳יין בורדו"
+      ]
+    },
+    {
       "id": "2027-01-05-talya-danzig-mazkeka",
       "title": "טליה דנציג",
       "subtitle": "מופע סולו",
@@ -455,6 +501,75 @@
       "aliases": [
         "המזקקה",
         "Mazkeka"
+      ]
+    },
+    {
+      "id": "2027-01-05-nunu-jerusalem",
+      "title": "נונו — 5 שנות קריירה",
+      "subtitle": "",
+      "date": "2027-01-05",
+      "monthKey": "2027-01",
+      "timeText": "שעה לא צוינה בפוסט",
+      "venue": "צוללת צהובה",
+      "city": "ירושלים",
+      "region": "jerusalem",
+      "category": "music",
+      "headliners": [
+        "נונו"
+      ],
+      "instagramHandle": "nunu.grl",
+      "storyUrl": "https://www.instagram.com/p/Dg95_qLyd7i/",
+      "source": "post",
+      "addedAt": "2026-12-19T12:10:00+02:00",
+      "isNew": true,
+      "aliases": [
+        "נונו — 5 שנות קריירה"
+      ]
+    },
+    {
+      "id": "2027-01-06-nunu-beersheba",
+      "title": "נונו — 5 שנות קריירה",
+      "subtitle": "",
+      "date": "2027-01-06",
+      "monthKey": "2027-01",
+      "timeText": "שעה לא צוינה בפוסט",
+      "venue": "חלוץ",
+      "city": "באר שבע",
+      "region": "south",
+      "category": "music",
+      "headliners": [
+        "נונו"
+      ],
+      "instagramHandle": "nunu.grl",
+      "storyUrl": "https://www.instagram.com/p/Dg95_qLyd7i/",
+      "source": "post",
+      "addedAt": "2026-12-19T12:10:00+02:00",
+      "isNew": true,
+      "aliases": [
+        "נונו — 5 שנות קריירה"
+      ]
+    },
+    {
+      "id": "2027-01-13-nunu-haifa",
+      "title": "נונו — 5 שנות קריירה",
+      "subtitle": "",
+      "date": "2027-01-13",
+      "monthKey": "2027-01",
+      "timeText": "שעה לא צוינה בפוסט",
+      "venue": "זאפה חיפה",
+      "city": "חיפה",
+      "region": "north",
+      "category": "music",
+      "headliners": [
+        "נונו"
+      ],
+      "instagramHandle": "nunu.grl",
+      "storyUrl": "https://www.instagram.com/p/Dg95_qLyd7i/",
+      "source": "post",
+      "addedAt": "2026-12-19T12:10:00+02:00",
+      "isNew": true,
+      "aliases": [
+        "נונו — 5 שנות קריירה"
       ]
     },
     {
@@ -577,6 +692,29 @@
       "isNew": false,
       "aliases": [
         "עמרי בר"
+      ]
+    },
+    {
+      "id": "2027-02-05-jane-bordeaux-megiddo",
+      "title": "ג׳יין בורדו",
+      "subtitle": "סיבוב הופעות",
+      "date": "2027-02-05",
+      "monthKey": "2027-02",
+      "timeText": "שעה לא צוינה בפוסט",
+      "venue": "מגידו",
+      "city": "מגידו",
+      "region": "north",
+      "category": "music",
+      "headliners": [
+        "ג׳יין בורדו"
+      ],
+      "instagramHandle": "jb_band",
+      "storyUrl": "https://www.instagram.com/p/DgpCGRiiMxc/",
+      "source": "post",
+      "addedAt": "2026-12-19T12:10:00+02:00",
+      "isNew": true,
+      "aliases": [
+        "ג׳יין בורדו"
       ]
     },
     {
