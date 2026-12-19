@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T12:10:00+02:00",
+  "updatedAt": "2026-12-19T12:20:00+02:00",
   "timezone": "Asia/Jerusalem",
   "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
   "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
@@ -432,8 +432,7 @@
       "subtitle": "פסטיבל הפסנתר, אורחת: עלמה גוב",
       "date": "2026-12-31",
       "monthKey": "2026-12",
-      "timeText": "שעה לא צוינה בפוסט",
-      "venue": "אילת",
+      "venue": "תיאטרון ישרוטל רויאל גארדן",
       "city": "אילת",
       "region": "south",
       "category": "music",
@@ -447,7 +446,10 @@
       "isNew": true,
       "aliases": [
         "נונו — 5 שנות קריירה"
-      ]
+      ],
+      "showTime": "22:00",
+      "priceText": "₪129",
+      "priceMin": 129
     },
     {
       "id": "2027-01-02-jane-bordeaux-modin",
@@ -455,7 +457,6 @@
       "subtitle": "סיבוב הופעות",
       "date": "2027-01-02",
       "monthKey": "2027-01",
-      "timeText": "שעה לא צוינה בפוסט",
       "venue": "גריי מודיעין",
       "city": "מודיעין",
       "region": "center",
@@ -470,7 +471,13 @@
       "isNew": true,
       "aliases": [
         "ג׳יין בורדו"
-      ]
+      ],
+      "doorsTime": "19:30",
+      "showTime": "21:30",
+      "priceText": "₪164",
+      "priceMin": 164,
+      "ticketUrl": "https://muzi.co.il/event/%d7%92%d7%99%d7%99%d7%9f-%d7%91%d7%95%d7%a8%d7%93%d7%95-12/",
+      "ticketType": "ticket"
     },
     {
       "id": "2027-01-05-talya-danzig-mazkeka",
@@ -509,7 +516,6 @@
       "subtitle": "",
       "date": "2027-01-05",
       "monthKey": "2027-01",
-      "timeText": "שעה לא צוינה בפוסט",
       "venue": "צוללת צהובה",
       "city": "ירושלים",
       "region": "jerusalem",
@@ -524,7 +530,14 @@
       "isNew": true,
       "aliases": [
         "נונו — 5 שנות קריירה"
-      ]
+      ],
+      "doorsTime": "20:30",
+      "showTime": "21:30",
+      "address": "הרכבים 13, ירושלים",
+      "priceText": "₪105",
+      "priceMin": 105,
+      "ticketUrl": "https://basalon.co.il/event/%d7%a0%d7%95%d7%a0%d7%95-%d7%97%d7%95%d7%92%d7%92%d7%aa-5-%d7%a9%d7%a0%d7%95%d7%aa-%d7%a7%d7%a8%d7%99%d7%99%d7%a8%d7%94-%d7%94%d7%a6%d7%95%d7%9c%d7%9c%d7%aa-%d7%94%d7%a6%d7%94%d7%95%d7%91%d7%94/",
+      "ticketType": "ticket"
     },
     {
       "id": "2027-01-06-nunu-beersheba",
@@ -532,8 +545,7 @@
       "subtitle": "",
       "date": "2027-01-06",
       "monthKey": "2027-01",
-      "timeText": "שעה לא צוינה בפוסט",
-      "venue": "חלוץ",
+      "venue": "החלוץ 33",
       "city": "באר שבע",
       "region": "south",
       "category": "music",
@@ -547,7 +559,13 @@
       "isNew": true,
       "aliases": [
         "נונו — 5 שנות קריירה"
-      ]
+      ],
+      "doorsTime": "20:30",
+      "showTime": "21:30",
+      "priceText": "₪115–125",
+      "priceMin": 115,
+      "ticketUrl": "https://muzi.co.il/event/%d7%a0%d7%95%d7%a0%d7%95-%d7%97%d7%95%d7%92%d7%92%d7%aa-5-%d7%a9%d7%a0%d7%95%d7%aa-%d7%a7%d7%a8%d7%99%d7%99%d7%a8%d7%94-%d7%91%d7%97%d7%9c%d7%95%d7%a5/",
+      "ticketType": "ticket"
     },
     {
       "id": "2027-01-13-nunu-haifa",
@@ -700,8 +718,7 @@
       "subtitle": "סיבוב הופעות",
       "date": "2027-02-05",
       "monthKey": "2027-02",
-      "timeText": "שעה לא צוינה בפוסט",
-      "venue": "מגידו",
+      "venue": "מרכז תרבות מגידו",
       "city": "מגידו",
       "region": "north",
       "category": "music",
@@ -715,7 +732,12 @@
       "isNew": true,
       "aliases": [
         "ג׳יין בורדו"
-      ]
+      ],
+      "showTime": "21:00",
+      "priceText": "₪139–159",
+      "priceMin": 139,
+      "ticketUrl": "https://muzi.co.il/event/%d7%92%d7%99%d7%99%d7%9f-%d7%91%d7%95%d7%a8%d7%93%d7%95-%d7%9e%d7%95%d7%a4%d7%a2-%d7%9c%d7%94%d7%a7%d7%94-2/",
+      "ticketType": "ticket"
     },
     {
       "id": "2027-02-11-jane-bordeaux-country-night",
