@@ -1,634 +1,276 @@
 <!doctype html>
 <html lang="he" dir="rtl">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<meta name="color-scheme" content="light dark" />
-<meta name="description" content="הופעות קרובות של האמנים שאתה עוקב אחריהם, מסודרות לפי תאריך, עם קישורי כרטיסים וסטוריז." />
-<link rel="icon" href="data:," />
-<title>הופעות קרובות</title>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
-<style>
-  :root{
-    --bg:#eceef2; --card:#ffffff; --ink:#191c24; --muted:#5c6270; --line:#dde1e8;
-    --plum:#211638; --plum2:#2e1d4d; --amber:#f0a832; --amber-ink:#7a4d00;
-    --accent:#6d28d9; --accent-soft:#efe9fd; --new-bg:#f0a832; --new-ink:#2a1a00;
-    --shadow:0 1px 2px rgba(20,16,40,.06),0 8px 24px -18px rgba(20,16,40,.35);
-  }
-  @media (prefers-color-scheme: dark){
-    :root{
-      --bg:#100d18; --card:#1d1829; --ink:#f2effa; --muted:#a79fc0; --line:#322a47;
-      --plum:#17102a; --plum2:#241740; --amber:#f5b84c; --amber-ink:#ffd489;
-      --accent:#c4a6ff; --accent-soft:#2c2145; --new-bg:#f5b84c; --new-ink:#2a1a00;
-      --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 28px -18px rgba(0,0,0,.7);
-    }
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
-  body{
-    margin:0; background:var(--bg); color:var(--ink);
-    font-family:"Heebo",system-ui,-apple-system,"Segoe UI",sans-serif;
-    font-size:16px; line-height:1.55;
-    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
-  }
-  a{color:inherit}
-  .wrap{max-width:860px;margin:0 auto;padding:0 16px}
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#1f1434" />
+  <title>הופעות קרובות — לוח הופעות אישי</title>
+  <meta name="description" content="הופעות קרובות של האמנים במעקב — מוזיקה, סטנדאפ, מחול ופודקאסטים — מסודרות לפי תאריך, עם סינון לפי אזור, כרטיסים, הוספה ליומן ושמירה אישית." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="he_IL" />
+  <meta property="og:title" content="הופעות קרובות" />
+  <meta property="og:description" content="כל ההופעות של האמנים במעקב — מהסטוריז, מהביו ומהרשת — לפי תאריך, עם כרטיסים ויומן." />
+  <meta property="og:url" content="https://tomernim.github.io/Upcoming-Shows/" />
+  <meta property="og:image" content="https://tomernim.github.io/Upcoming-Shows/icons/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
 
-  /* ---------- header ---------- */
-  header{background:linear-gradient(160deg,var(--plum),var(--plum2));color:#fff}
-  .head-in{padding-top:34px;padding-bottom:26px}
-  .head-in h1{margin:0;font-size:clamp(2rem,7vw,3rem);font-weight:900;letter-spacing:-.02em;line-height:1.1}
-  .head-in h1 .dot{color:var(--amber)}
-  .head-sub{margin:10px 0 0;color:#cfc6ea;font-size:1.02rem;max-width:34em}
-  .head-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-  .pill{
-    display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:5px 13px;
-    border:1px solid rgba(255,255,255,.28);border-radius:999px;font-size:.88rem;font-weight:600;color:#efeaff;
-  }
-  .pill b{color:var(--amber);font-weight:800}
+  <link rel="icon" href="./icons/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="./icons/icon-192.png" sizes="192x192" type="image/png" />
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.json" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="הופעות" />
 
-  /* ---------- toolbar ---------- */
-  .toolbar{
-    position:sticky;top:0;z-index:20;background:var(--bg);
-    border-bottom:1px solid var(--line);padding:12px 0 10px;
-  }
-  .search{position:relative}
-  .search svg{position:absolute;inset-inline-start:14px;top:50%;transform:translateY(-50%);width:19px;height:19px;color:var(--muted);pointer-events:none}
-  .search input{
-    width:100%;min-height:48px;padding:10px 44px 10px 14px;border:1.5px solid var(--line);
-    border-radius:14px;background:var(--card);color:var(--ink);
-    font:inherit;font-size:1rem;outline:none;
-  }
-  .search input:focus{border-color:var(--accent)}
-  .search input::placeholder{color:var(--muted)}
-  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
-  .chip{
-    min-height:40px;padding:7px 16px;border-radius:999px;border:1.5px solid var(--line);
-    background:var(--card);color:var(--ink);font:inherit;font-weight:600;font-size:.92rem;cursor:pointer;
-  }
-  .chip[aria-pressed="true"]{background:var(--plum);border-color:var(--plum);color:#fff}
-  @media (prefers-color-scheme: dark){
-    .chip[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:#2a1a00}
-  }
-  .month-nav{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:8px}
-  .month-nav a{
-    display:inline-flex;align-items:center;min-height:36px;padding:4px 2px;
-    color:var(--muted);font-weight:700;font-size:.92rem;text-decoration:none;
-  }
-  .month-nav a:hover{color:var(--accent);text-decoration:underline}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
 
-  /* ---------- list ---------- */
-  main{padding-top:8px;padding-bottom:10px}
-  .month{margin-top:30px;scroll-margin-top:170px}
-  .month > h2{
-    margin:0 0 4px;font-size:1.45rem;font-weight:900;letter-spacing:-.01em;
-    display:flex;align-items:center;gap:12px;
-  }
-  .month > h2::after{content:"";flex:1;height:2px;background:var(--line);border-radius:2px}
-  .day{margin-top:20px}
-  .day > h3{
-    margin:0 0 10px;font-size:1.06rem;font-weight:800;color:var(--accent);
-    display:flex;align-items:baseline;gap:8px;
-  }
-  .day > h3 .count{font-size:.82rem;font-weight:600;color:var(--muted)}
-  body.filtering .day > h3 .count{display:none}
-  .cards{display:grid;gap:12px}
-  @media (min-width:720px){
-    .cards{grid-template-columns:1fr 1fr}
-    .card.wide{grid-column:1/-1}
-    .cards:has(> .card:only-child){grid-template-columns:1fr}
-    .btn{max-width:300px}
-  }
-
-  .card{
-    background:var(--card);border:1px solid var(--line);border-radius:18px;
-    padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px;
-  }
-  .card-top{display:flex;align-items:flex-start;gap:10px}
-  .card h4{margin:0;font-size:1.22rem;font-weight:800;line-height:1.3;flex:1}
-  .badge-new{
-    flex:none;background:var(--new-bg);color:var(--new-ink);font-weight:800;font-size:.78rem;
-    padding:3px 10px;border-radius:999px;margin-top:3px;
-  }
-  .subtitle{margin:-2px 0 0;color:var(--muted);font-weight:500}
-  .meta{display:grid;gap:5px;margin-top:2px;font-size:.96rem}
-  .meta .row{display:flex;gap:9px;align-items:flex-start}
-  .meta svg{flex:none;width:18px;height:18px;margin-top:3px;color:var(--accent)}
-  .meta .lbl{font-weight:700}
-  .participants{color:var(--muted);font-size:.94rem}
-  .participants b{color:var(--ink);font-weight:700}
-  .note{color:var(--muted);font-size:.9rem}
-  .price{
-    align-self:flex-start;background:var(--accent-soft);color:var(--accent);
-    font-weight:800;font-size:.9rem;padding:4px 12px;border-radius:999px;
-  }
-  .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:10px}
-  .btn{
-    display:inline-flex;align-items:center;justify-content:center;gap:8px;
-    min-height:48px;padding:10px 22px;border-radius:13px;
-    font-weight:800;font-size:1rem;text-decoration:none;flex:1 1 auto;
-  }
-  .btn svg{width:18px;height:18px;flex:none}
-  .btn-ticket{background:var(--amber);color:#2a1a00}
-  .btn-ticket:hover{background:#f7bc55}
-  .btn-story{border:1.5px solid var(--line);color:var(--ink);background:transparent}
-  .btn-story:hover{border-color:var(--accent);color:var(--accent)}
-  .btn:active{transform:translateY(1px)}
-
-  .empty{
-    display:none;text-align:center;padding:56px 20px;color:var(--muted);
-    background:var(--card);border:1px dashed var(--line);border-radius:18px;margin-top:26px;
-  }
-  .empty.show{display:block}
-  .empty strong{display:block;color:var(--ink);font-size:1.15rem;margin-bottom:6px}
-
-  footer{padding:34px 0 44px;color:var(--muted);font-size:.92rem}
-  footer .box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
-  footer p{margin:0 0 8px}
-  footer p:last-child{margin:0}
-  .hidden{display:none !important}
-</style>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('upcoming_shows_theme_v1');
+        if (t === 'dark' || t === 'light') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">דלג לתוכן</a>
 
-<header>
-  <div class="wrap head-in">
-    <h1>הופעות קרובות<span class="dot">.</span></h1>
-    <p class="head-sub">כל ההופעות של האמנים שאתה עוקב אחריהם — מהסטוריז, מהביו ומחיפוש ברשת — מסודרות לפי תאריך, עם קישור לכרטיסים ולסטורי.</p>
-    <div class="head-meta">
-      <span class="pill"><b>21</b> הופעות</span>
-      <span class="pill">עודכן: שבת, 19.12.2026</span>
-      <span class="pill">דצמבר 2026 – פברואר 2027</span>
+  <!-- Shared inline SVG icon sprite (rendered once) -->
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+      <circle cx="11" cy="11" r="7" />
+      <path d="m20 20-3.8-3.8" />
+    </symbol>
+    <symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round">
+      <path d="M18 6 6 18M6 6l12 12" />
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <circle cx="12" cy="12" r="9" />
+      <path d="M12 7v5l3 2" />
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z" />
+      <circle cx="12" cy="10" r="2.5" />
+    </symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+    </symbol>
+    <symbol id="i-ig" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="3" width="18" height="18" rx="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+    </symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 8a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a2 2 0 0 0 0-4V8Z" />
+      <path d="M13 6v2M13 11v2M13 16v2" />
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="12 3 14.9 8.9 21.4 9.8 16.7 14.4 17.8 20.9 12 17.8 6.2 20.9 7.3 14.4 2.6 9.8 9.1 8.9 12 3" />
+    </symbol>
+    <symbol id="i-star-fill" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+      <polygon points="12 3 14.9 8.9 21.4 9.8 16.7 14.4 17.8 20.9 12 17.8 6.2 20.9 7.3 14.4 2.6 9.8 9.1 8.9 12 3" />
+    </symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="5" width="18" height="16" rx="2.5" />
+      <path d="M16 3v4M8 3v4M3 10h18" />
+    </symbol>
+    <symbol id="i-calendar-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="3" y="5" width="18" height="16" rx="2.5" />
+      <path d="M16 3v4M8 3v4M3 10h18M12 13v5M9.5 15.5h5" />
+    </symbol>
+    <symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="18" cy="5" r="2.7" />
+      <circle cx="6" cy="12" r="2.7" />
+      <circle cx="18" cy="19" r="2.7" />
+      <path d="m8.4 10.7 7.2-4.4M8.4 13.3l7.2 4.4" />
+    </symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="9" y="9" width="12" height="12" rx="2" />
+      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+    </symbol>
+    <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" />
+    </symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M4 7h16M7 12h10M10 17h4" />
+    </symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+      <rect x="3" y="3" width="7.5" height="7.5" rx="1.5" />
+      <rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" />
+      <rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" />
+      <rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" />
+    </symbol>
+    <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <path d="M8 6h13M8 12h13M8 18h13M3.5 6h.5M3.5 12h.5M3.5 18h.5" />
+    </symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+      <circle cx="12" cy="12" r="4" />
+      <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11Z" />
+    </symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m6 9 6 6 6-6" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m5 13 4 4L19 7" />
+    </symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 20.5l1.5-5.3A8.5 8.5 0 1 1 21 11.5Z" />
+    </symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="wrap head-in">
+      <div class="head-top">
+        <h1 class="site-title">הופעות קרובות<span class="dot">.</span></h1>
+        <div class="head-controls">
+          <div class="view-switch" role="group" aria-label="מצב תצוגה">
+            <button type="button" class="view-btn" data-view="grid" aria-pressed="true" title="תצוגת כרטיסיות">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-grid" /></svg>
+              <span class="btn-label">כרטיסיות</span>
+            </button>
+            <button type="button" class="view-btn" data-view="list" aria-pressed="false" title="רשימה קומפקטית">
+              <svg class="icon icon-sm" aria-hidden="true"><use href="#i-list" /></svg>
+              <span class="btn-label">רשימה</span>
+            </button>
+          </div>
+          <button type="button" class="head-btn" id="cal-toggle" aria-expanded="false" aria-controls="calendar-panel" title="לוח שנה">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-calendar" /></svg>
+            <span class="btn-label">לוח שנה</span>
+          </button>
+          <button type="button" class="head-btn" id="theme-toggle" aria-label="החלף ערכת צבעים" title="מצב בהיר / כהה">
+            <svg class="icon icon-sm" id="theme-icon" aria-hidden="true"><use href="#i-moon" /></svg>
+          </button>
+        </div>
+      </div>
+      <p class="head-sub">הופעות של האמנים במעקב — מהסטוריז, מהביו ומהרשת — לפי תאריך, עם כרטיסים ויומן.</p>
+      <div class="head-meta" id="head-meta" aria-live="polite">
+        <span class="meta-stat">טוען הופעות…</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="toolbar" id="toolbar">
+    <div class="wrap toolbar-in">
+      <div class="toolbar-row-1">
+        <div class="search-wrap">
+          <svg class="icon search-icon" aria-hidden="true"><use href="#i-search" /></svg>
+          <input
+            id="q"
+            class="search-input"
+            type="search"
+            placeholder="חיפוש אמן, מקום, עיר או אירוע…"
+            aria-label="חיפוש הופעות"
+            autocomplete="off"
+          />
+          <button type="button" class="search-clear" id="q-clear" aria-label="נקה חיפוש" hidden>
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-x" /></svg>
+          </button>
+        </div>
+
+        <button type="button" class="mobile-filter-btn" id="mobile-filter-btn" aria-expanded="false" aria-controls="selects-wrap" aria-label="סינון לפי אזור וסוג">
+          <svg class="icon icon-sm" aria-hidden="true"><use href="#i-sliders" /></svg>
+          <span>סנן</span>
+          <span class="badge-dot-count" id="mobile-filter-count" hidden>0</span>
+        </button>
+
+        <div class="selects-wrap" id="selects-wrap">
+          <label class="sr-only" for="region-filter">סינון לפי אזור</label>
+          <select id="region-filter" class="filter-select">
+            <option value="">כל האזורים</option>
+          </select>
+          <label class="sr-only" for="cat-filter">סינון לפי סוג</label>
+          <select id="cat-filter" class="filter-select">
+            <option value="">כל הסוגים</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="toolbar-row-2">
+        <div class="chips" id="chips" role="group" aria-label="סינונים מהירים">
+          <button type="button" class="chip" data-filter="week" aria-pressed="false">
+            השבוע <span class="chip-count" data-count-for="week"></span>
+          </button>
+          <button type="button" class="chip" data-filter="weekend" aria-pressed="false">
+            סופ״ש <span class="chip-count" data-count-for="weekend"></span>
+          </button>
+          <button type="button" class="chip" data-filter="new" aria-pressed="false">
+            חדשים <span class="chip-count" data-count-for="new"></span>
+          </button>
+          <button type="button" class="chip" data-filter="ticket" aria-pressed="false">
+            עם כרטיסים <span class="chip-count" data-count-for="ticket"></span>
+          </button>
+          <button type="button" class="chip" data-filter="saved" aria-pressed="false">
+            שמורים <span class="chip-count" data-count-for="saved"></span>
+          </button>
+        </div>
+        <nav class="month-nav month-nav-desktop" id="month-nav-desktop" aria-label="קפיצה לחודש"></nav>
+      </div>
+
+      <nav class="month-nav month-nav-mobile" id="month-nav-mobile" aria-label="קפיצה לחודש"></nav>
     </div>
   </div>
-</header>
 
-<div class="toolbar">
-  <div class="wrap">
-    <div class="search">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-      <input id="q" type="search" placeholder="חיפוש אמן, מקום או אירוע…" aria-label="חיפוש הופעות" autocomplete="off" />
-    </div>
-    <div class="chips" role="group" aria-label="סינון">
-      <button type="button" class="chip" data-filter="all" aria-pressed="true">הכול</button>
-      <button type="button" class="chip" data-filter="week" aria-pressed="false">השבוע הקרוב</button>
-      <button type="button" class="chip" data-filter="new" aria-pressed="false">חדשים</button>
-      <button type="button" class="chip" data-filter="ticket" aria-pressed="false">עם קישור כרטיסים</button>
-    </div>
-    <nav class="month-nav" aria-label="קפיצה לחודש">
-      <a href="#dec">דצמבר 2026</a>
-      <a href="#jan">ינואר 2027</a>
-      <a href="#feb">פברואר 2027</a>
-    </nav>
-  </div>
-</div>
-
-<main class="wrap" id="list">
-
-  <!-- ================= דצמבר 2026 ================= -->
-  <section class="month" id="dec">
-    <h2>דצמבר 2026</h2>
-
-    <div class="day">
-      <h3>ראשון · 20.12</h3>
-      <div class="cards">
-        <article class="card" data-date="2026-12-20" data-ticket="1">
-          <div class="card-top"><h4>״סטנדאפ ובניו״</h4></div>
-          <p class="subtitle">בהנחיית יובל וינר</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>דלתות 20:00</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>האוזן, קינג ג׳ורג׳ 48, תל אביב</span></div>
-          </div>
-          <p class="participants"><b>עם:</b> עידו קציר, טל ראשון, קובי בלולו, מיכאל זילבר, שרה מידזיגורסקי ועמית ויינברג</p>
-          <span class="price">₪58</span>
-          <div class="actions">
-            <a class="btn btn-ticket" href="https://basalon.co.il/event/%d7%a1%d7%98%d7%90%d7%a0%d7%93%d7%90%d7%a4-%d7%95%d7%91%d7%a0%d7%99%d7%95-%d7%91%d7%94%d7%a0%d7%97%d7%99%d7%99%d7%aa-%d7%99%d7%95%d7%91%d7%9c-%d7%95%d7%99%d7%a0%d7%a8-%d7%90%d7%95%d7%96%d7%9f/" target="_blank" rel="noopener noreferrer">לכרטיסים</a>
-            <a class="btn btn-story" href="https://www.instagram.com/stories/yuval_vainer8/4053456321719121689" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
+  <main class="wrap" id="main-content">
+    <section class="calendar-panel" id="calendar-panel" aria-label="מיני לוח שנה" hidden></section>
+    <div class="active-bar" id="active-bar" role="status" aria-live="polite" hidden></div>
+    <div id="feed" aria-busy="true">
+      <div class="skeleton-grid" aria-hidden="true">
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
       </div>
     </div>
+    <div class="state-box" id="empty-state" role="status" aria-live="polite" hidden>
+      <strong>לא נמצאו הופעות תואמות</strong>
+      <span>נסה להרחיב את החיפוש או להסיר חלק מהסינונים.</span>
+      <button type="button" class="btn btn-ticket" id="empty-reset">הצג את כל ההופעות</button>
+    </div>
+    <div class="state-box" id="error-state" role="alert" hidden>
+      <strong>לא הצלחתי לטעון את רשימת ההופעות</strong>
+      <span id="error-msg">בדוק את החיבור לרשת ונסה שוב.</span>
+      <button type="button" class="btn btn-ticket" id="error-retry">נסה שוב</button>
+    </div>
+    <details class="archive" id="archive" hidden>
+      <summary>
+        <span id="archive-label">הופעות שעברו</span>
+        <svg class="icon chev" aria-hidden="true"><use href="#i-chev" /></svg>
+      </summary>
+      <div class="archive-body" id="archive-body"></div>
+    </details>
+  </main>
 
-    <div class="day">
-      <h3>שני · 21.12 <span class="count">2 אירועים</span></h3>
-      <div class="cards">
-        <article class="card" data-date="2026-12-21" data-ticket="1">
-          <div class="card-top"><h4>ערב הסטנדאפ המיותר #25</h4></div>
-          <p class="subtitle">בהנחיית כרמל צאיג</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>20:00</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>קולי עלמה</span></div>
-          </div>
-          <p class="participants"><b>עם:</b> טס השילוני, אמיר גליקמן, אביעד לוטבק, הילה גבאי, יובל ויינר, אסי גל, רונה נבון, רעי כראל, נעמה רודריגז, איתי כהן ודנה ג׳ינייס</p>
-          <p class="note">כניסה חינם · 18+</p>
-          <div class="actions">
-            <a class="btn btn-ticket" href="https://forms.gle/WokZ6wbmsqW4x4c88" target="_blank" rel="noopener noreferrer">להרשמה</a>
-            <a class="btn btn-story" href="https://www.instagram.com/stories/hameyutar/4054928239704179801" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-
-        <article class="card" data-date="2026-12-21">
-          <div class="card-top"><h4>״כסף כן גדל על העצים!״</h4></div>
-          <p class="subtitle">ערב על סטארטאפים סביבתיים, בהנחיית יואב רבינוביץ׳</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>דלתות 18:30 · תחילת אירוע 19:00</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>מיקום לא צוין בפוסטר</span></div>
-          </div>
-          <p class="participants"><b>עם:</b> יעל שמר, שי בן משה, אדם קרונר ופרופ׳ רם פישמן</p>
-          <div class="actions">
-            <a class="btn btn-story" href="https://www.instagram.com/stories/yoavrabinovitz/4053422586822972380" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-box">
+        <p id="footer-source"><b>איך הרשימה נבנית:</b> סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות.</p>
+        <p id="footer-disclaimer">מחירים וזמינות כרטיסים עשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות.</p>
+        <div class="footer-actions">
+          <button type="button" class="footer-btn" id="export-ics-visible">
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-download" /></svg>
+            <span id="export-ics-label">הורד הופעות ליומן (.ics)</span>
+          </button>
+          <button type="button" class="footer-btn" id="export-ics-saved" hidden>
+            <svg class="icon icon-sm" aria-hidden="true"><use href="#i-star" /></svg>
+            <span>הורד שמורים (.ics)</span>
+          </button>
+        </div>
       </div>
     </div>
+  </footer>
 
-    <div class="day">
-      <h3>שלישי · 22.12</h3>
-      <div class="cards">
-        <article class="card" data-date="2026-12-22">
-          <div class="card-top"><h4>״ערב הסטנדאפ החזק מאוד #125״</h4></div>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>21:00</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>הודנא</span></div>
-          </div>
-          <p class="participants"><b>עם:</b> דור כאהן, מיכאל זילבר, שחר קפלן, סהר חי, עידן ברקאי, יובל ויינר ואביב עמבר</p>
-          <div class="actions">
-            <a class="btn btn-story" href="https://www.instagram.com/stories/dorkahn/4054205505683673350" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-      </div>
-    </div>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
-    <div class="day">
-      <h3>רביעי · 23.12 <span class="count">3 אירועים</span></h3>
-      <div class="cards">
-        <article class="card" data-date="2026-12-23" data-ticket="1">
-          <div class="card-top"><h4>שי טרא ליטמן</h4></div>
-          <p class="subtitle">השקת האלבום ״על תענוג תענש״</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>דלתות 20:00 · מופע 21:30</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>גגרין</span></div>
-          </div>
-          <div class="actions">
-            <a class="btn btn-ticket" href="https://www.ticketmaster.co.il/performance/MGN01/001/ALL/iw" target="_blank" rel="noopener noreferrer">לכרטיסים</a>
-            <a class="btn btn-story" href="https://www.instagram.com/stories/shaytralitman/4053978533832346485" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-
-        <article class="card" data-date="2026-12-23" data-ticket="1">
-          <div class="card-top"><h4>סלומה</h4></div>
-          <p class="subtitle">עם עמיר לב ולהקה</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>21:00</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>אלמא, זכרון יעקב</span></div>
-          </div>
-          <div class="actions">
-            <a class="btn btn-ticket" href="https://bio.link/salomelinkim" target="_blank" rel="noopener noreferrer">לכרטיסים</a>
-            <a class="btn btn-story" href="https://www.instagram.com/stories/salomemusica_/4053306078638833623" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-
-        <article class="card" data-date="2026-12-23" data-ticket="1">
-          <div class="card-top"><h4>טליה דנציג</h4></div>
-          <p class="subtitle">״זכרונייטס״</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>דלתות 20:30</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>ההוביט, זכרון יעקב</span></div>
-          </div>
-          <span class="price">₪20</span>
-          <p class="note">נמצא בחיפוש ברשת, לא באינסטגרם</p>
-          <div class="actions">
-            <a class="btn btn-ticket" href="https://muzi.co.il/event/%d7%96%d7%9b%d7%a8%d7%95%d7%a0%d7%99%d7%99%d7%98%d7%a1-%d7%98%d7%9c%d7%99%d7%94-%d7%93%d7%a0%d7%a6%d7%99%d7%92/" target="_blank" rel="noopener noreferrer">לכרטיסים</a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="day">
-      <h3>חמישי · 24.12</h3>
-      <div class="cards">
-        <article class="card" data-date="2026-12-24" data-ticket="1">
-          <div class="card-top"><h4>טליה דנציג</h4></div>
-          <p class="subtitle">הופעת סולו</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>20:30</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>גולדמונד, חיפה</span></div>
-          </div>
-          <span class="price">₪50</span>
-          <p class="note">נמצא בביו של @talyadanzig</p>
-          <div class="actions">
-            <a class="btn btn-ticket" href="https://goldmundbooks.mevalim.co.il/event/evtx3vcLo-CH_cL" target="_blank" rel="noopener noreferrer">לכרטיסים</a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="day">
-      <h3>שבת · 26.12</h3>
-      <div class="cards">
-        <article class="card" data-date="2026-12-26" data-ticket="1">
-          <div class="card-top"><h4>סלומה</h4></div>
-          <p class="subtitle">עם אורקה</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>שעה לא צוינה</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>ביוניקורן, פרדס חנה</span></div>
-          </div>
-          <div class="actions">
-            <a class="btn btn-ticket" href="https://bio.link/salomelinkim" target="_blank" rel="noopener noreferrer">לכרטיסים</a>
-            <a class="btn btn-story" href="https://www.instagram.com/stories/salomemusica_/4053306078638833623" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="day">
-      <h3>שני · 28.12 <span class="count">2 אירועים</span></h3>
-      <div class="cards">
-        <article class="card" data-date="2026-12-28">
-          <div class="card-top"><h4>״צחוק בצנצנת״</h4></div>
-          <p class="subtitle">מרתון סטנדאפ</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>דלתות 21:00</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>הודנא</span></div>
-          </div>
-          <p class="participants"><b>עם:</b> אביעד לוטבק, הילה גבאי, דור כאהן, מיכאל זילבר וסהר חי</p>
-          <p class="note">כרטיסים: הקישור לא הופיע בסטורי</p>
-          <div class="actions">
-            <a class="btn btn-story" href="https://www.instagram.com/stories/dorkahn/4054137767816657835" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-
-        <article class="card" data-date="2026-12-28">
-          <div class="card-top"><h4 dir="ltr">PAS DE DEUX</h4></div>
-          <p class="subtitle">של חני סירקיס (שיתף עמרי בר)</p>
-          <p class="note">שעה ומיקום לא צוינו בסטורי · 27.12 אזל · 28.12 כרטיסים אחרונים · תאריכים נוספים ב־3–5 בפברואר</p>
-          <div class="actions">
-            <a class="btn btn-story" href="https://www.instagram.com/stories/itsabear/4054193597038248445" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="day">
-      <h3>רביעי · 30.12</h3>
-      <div class="cards">
-        <article class="card wide" data-date="2026-12-30" data-ticket="1">
-          <div class="card-top"><h4>גון בן ארי ומקהלת זולת</h4></div>
-          <p class="subtitle">״יוצאים מגדר הרגיל 3״</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>דלתות 20:30 · מופע 21:00</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>מרכז ברודט לתרבות יהודית, צייטלין 22, תל אביב</span></div>
-          </div>
-          <p class="participants"><b>עם:</b> סלומה, רותם בר אור ועיליי אשדות</p>
-          <span class="price">₪75 רגיל · ₪50 עם דיגיתל (נבדק ב־18.12)</span>
-          <div class="actions">
-            <a class="btn btn-ticket" href="https://brodt-center.tickchak.co.il/118650" target="_blank" rel="noopener noreferrer">לכרטיסים</a>
-            <a class="btn btn-story" href="https://www.instagram.com/stories/gonbenari/4054869222975791297" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="day">
-      <h3>סוף דצמבר · תאריך מדויק לא צוין</h3>
-      <div class="cards">
-        <article class="card">
-          <div class="card-top"><h4>גון בן ארי</h4></div>
-          <p class="subtitle">סדנת יצירה, מחזור 22</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>פרדס חנה</span></div>
-          </div>
-          <p class="note">בזמן הבדיקה נותרו מקומות מעטים</p>
-          <div class="actions">
-            <a class="btn btn-story" href="https://www.instagram.com/stories/gonbenari/4053364013568928495" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= ינואר 2027 ================= -->
-  <section class="month" id="jan">
-    <h2>ינואר 2027</h2>
-
-    <div class="day">
-      <h3>שלישי · 5.1</h3>
-      <div class="cards">
-        <article class="card" data-date="2027-01-05" data-ticket="1" data-new="1">
-          <div class="card-top"><h4>טליה דנציג</h4><span class="badge-new">חדש</span></div>
-          <p class="subtitle">מופע סולו</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>דלתות 21:00 · מופע כ־21:30</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>מזקקה, שושן 3, ירושלים</span></div>
-          </div>
-          <span class="price">₪60–70</span>
-          <p class="note">נמצא בחיפוש ברשת באתר מזקקה, לא באינסטגרם</p>
-          <div class="actions">
-            <a class="btn btn-ticket" href="https://mazkeka.com/en/event/4961/" target="_blank" rel="noopener noreferrer">לכרטיסים</a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="day">
-      <h3>חמישי · 14.1</h3>
-      <div class="cards">
-        <article class="card" data-date="2027-01-14">
-          <div class="card-top"><h4>שיר ראובן</h4></div>
-          <p class="subtitle">״לה פמיליה״</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>21:00</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>תאו הרצליה, וינגייט 168, הרצליה</span></div>
-          </div>
-          <div class="actions">
-            <a class="btn btn-story" href="https://www.instagram.com/stories/shireuven/4053423211598170098" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="day">
-      <h3>שבת · 16.1</h3>
-      <div class="cards">
-        <article class="card" data-date="2027-01-16" data-ticket="1">
-          <div class="card-top"><h4>״פודקאסט 2000 לייב״</h4></div>
-          <p class="subtitle">עם דור כאהן וגיא אדלר</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>שעה לא צוינה</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>בר גיורא, תל אביב</span></div>
-          </div>
-          <span class="price">כרטיס בקופה ₪70</span>
-          <p class="note">נמצא בביו של @dorkahn · בזמן הבדיקה נותרו כרטיסים אחרונים</p>
-          <div class="actions">
-            <a class="btn btn-ticket" href="https://bar-giyora.co.il/product/pvdkast-2000-lyyb-bbr-gyvra-16-01-2027/" target="_blank" rel="noopener noreferrer">לכרטיסים</a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="day">
-      <h3>חמישי · 21.1</h3>
-      <div class="cards">
-        <article class="card" data-date="2027-01-21">
-          <div class="card-top"><h4>״אופנה אנפלגד״</h4></div>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>20:00</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>לבונטין 7</span></div>
-          </div>
-          <p class="participants"><b>אורח מיוחד:</b> מיכאל סוויסה</p>
-          <p class="note">כרטיסים: הקישור לא הופיע בסטורי</p>
-          <div class="actions">
-            <a class="btn btn-story" href="https://www.instagram.com/stories/coolmanswissa/4054211406760032947" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="day">
-      <h3>שבת · 23.1</h3>
-      <div class="cards">
-        <article class="card" data-date="2027-01-23" data-ticket="1">
-          <div class="card-top"><h4>אלינור כוכבת רשת</h4></div>
-          <p class="subtitle">״משביעים את התדרים״</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>דלתות 20:00 · מופע 21:00</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>אולם סלע, היכל התרבות תל אביב</span></div>
-          </div>
-          <span class="price">כרטיסים ₪85–95 (בזמן הבדיקה)</span>
-          <div class="actions">
-            <a class="btn btn-ticket" href="https://tickchak.co.il/118653" target="_blank" rel="noopener noreferrer">לכרטיסים</a>
-            <a class="btn btn-story" href="https://www.instagram.com/stories/eleanor_network_star__/4053683528836198266" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ================= פברואר 2027 ================= -->
-  <section class="month" id="feb">
-    <h2>פברואר 2027</h2>
-
-    <div class="day">
-      <h3>רביעי–שישי · 3–5.2</h3>
-      <div class="cards">
-        <article class="card" data-date="2027-02-03">
-          <div class="card-top"><h4 dir="ltr">PAS DE DEUX</h4></div>
-          <p class="subtitle">של חני סירקיס, תאריכים נוספים</p>
-          <p class="note">שעה ומיקום לא צוינו בסטורי ששיתף עמרי בר</p>
-          <div class="actions">
-            <a class="btn btn-story" href="https://www.instagram.com/stories/itsabear/4054193597038248445" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="day">
-      <h3>חמישי · 11.2</h3>
-      <div class="cards">
-        <article class="card" data-date="2027-02-11" data-ticket="1">
-          <div class="card-top"><h4>ג׳יין בורדו</h4></div>
-          <p class="subtitle" dir="auto">״Country Night״</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>דלתות 19:30 · מופע 21:30</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>tox, ראשון לציון</span></div>
-          </div>
-          <p class="participants"><b>עם:</b> טהר, RedBand, גל דה פז ורטרובנד</p>
-          <div class="actions">
-            <a class="btn btn-ticket" href="https://www.to-mix.co.il/product/janebordotox/" target="_blank" rel="noopener noreferrer">לכרטיסים</a>
-            <a class="btn btn-story" href="https://www.instagram.com/stories/jb_band/4053337734979493314" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-      </div>
-    </div>
-
-    <div class="day">
-      <h3>שבת · 13.2</h3>
-      <div class="cards">
-        <article class="card" data-date="2027-02-13">
-          <div class="card-top"><h4>מיכאל זילבר</h4></div>
-          <p class="subtitle">סטנדאפ</p>
-          <div class="meta">
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>21:00</span></div>
-            <div class="row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>אוזן, תל אביב</span></div>
-          </div>
-          <div class="actions">
-            <a class="btn btn-story" href="https://www.instagram.com/stories/michazilber/4054240754305226838" target="_blank" rel="noopener noreferrer">לסטורי</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <div class="empty" id="empty">
-    <strong>לא נמצאו הופעות</strong>
-    נסה חיפוש אחר, או חזור ל״הכול״.
-  </div>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="box">
-      <p><b>איך הרשימה נבנית:</b> סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי עצמו.</p>
-      <p>מחירים וזמינות כרטיסים נכונים למועד הבדיקה (19.12.2026) ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, אז קישור סטורי ישן עשוי שלא להיפתח.</p>
-    </div>
-  </div>
-</footer>
-
-<script>
-(function () {
-  var q = document.getElementById('q');
-  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
-  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
-  var days = Array.prototype.slice.call(document.querySelectorAll('.day'));
-  var months = Array.prototype.slice.call(document.querySelectorAll('.month'));
-  var empty = document.getElementById('empty');
-  var filter = 'all';
-
-  // "השבוע הקרוב" = today through 7 days ahead, in the viewer's timezone.
-  function inNextWeek(iso) {
-    if (!iso) return false;
-    var now = new Date(); now.setHours(0, 0, 0, 0);
-    var d = new Date(iso + 'T00:00:00');
-    var diff = Math.round((d - now) / 86400000);
-    return diff >= 0 && diff <= 7;
-  }
-
-  function apply() {
-    var term = q.value.trim().toLowerCase();
-    var visible = 0;
-    cards.forEach(function (card) {
-      var ok = true;
-      if (filter === 'week') ok = inNextWeek(card.getAttribute('data-date'));
-      else if (filter === 'new') ok = card.getAttribute('data-new') === '1';
-      else if (filter === 'ticket') ok = card.getAttribute('data-ticket') === '1';
-      if (ok && term) ok = card.textContent.toLowerCase().indexOf(term) !== -1;
-      card.classList.toggle('hidden', !ok);
-      if (ok) visible++;
-    });
-    days.forEach(function (day) {
-      var any = day.querySelector('.card:not(.hidden)');
-      day.classList.toggle('hidden', !any);
-    });
-    months.forEach(function (m) {
-      var any = m.querySelector('.card:not(.hidden)');
-      m.classList.toggle('hidden', !any);
-    });
-    empty.classList.toggle('show', visible === 0);
-    document.body.classList.toggle('filtering', filter !== 'all' || term !== '');
-  }
-
-  q.addEventListener('input', apply);
-  chips.forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      filter = chip.getAttribute('data-filter');
-      chips.forEach(function (c) { c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
-      apply();
-    });
-  });
-})();
-</script>
+  <script src="./app.js" defer></script>
 </body>
 </html>
