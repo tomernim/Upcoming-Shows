@@ -63,7 +63,8 @@
     'kupat.co.il': 'קופת ת״א',
     'leaan.co.il': 'לאן',
     'smarticket.co.il': 'Smarticket',
-    'comy.co.il': 'קומי'
+    'comy.co.il': 'קומי',
+    'mazkeka.com': 'מזקקה'
   };
 
   /* ---------- DOM References ---------- */
@@ -377,7 +378,8 @@
     if (show.doorsTime) parts.push(`דלתות ${show.doorsTime}`);
     if (show.showTime) {
       if (parts.length) {
-        parts.push(`${show.showTimeLabel || 'מופע'} ${show.showTime}`);
+        const lbl = show.showTimeLabel || 'מופע';
+        parts.push(lbl.endsWith('־') ? `${lbl}${show.showTime}` : `${lbl} ${show.showTime}`);
       } else {
         parts.push(show.showTime);
       }
