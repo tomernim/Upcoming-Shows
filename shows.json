@@ -1,50 +1,10 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-20T09:58:31+02:00",
+ "updatedAt": "2026-12-21T09:57:23+02:00",
  "timezone": "Asia/Jerusalem",
  "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
  "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
  "shows": [
-  {
-   "id": "2026-12-20-standup-uvanav",
-   "title": "״סטנדאפ ובניו״",
-   "subtitle": "בהנחיית יובל וינר",
-   "date": "2026-12-20",
-   "monthKey": "2026-12",
-   "doorsTime": "20:00",
-   "venue": "האוזן",
-   "address": "קינג ג׳ורג׳ 48, תל אביב",
-   "city": "תל אביב",
-   "region": "tlv",
-   "category": "standup",
-   "headliners": [
-    "יובל וינר"
-   ],
-   "participantsLabel": "עם",
-   "participants": [
-    "עידו קציר",
-    "טל ראשון",
-    "קובי בלולו",
-    "מיכאל זילבר",
-    "שרה מידזיגורסקי",
-    "עמית ויינברג"
-   ],
-   "priceText": "₪58",
-   "priceMin": 58,
-   "ticketUrl": "https://basalon.co.il/event/%d7%a1%d7%98%d7%90%d7%a0%d7%93%d7%90%d7%a4-%d7%95%d7%91%d7%a0%d7%99%d7%95-%d7%91%d7%94%d7%a0%d7%97%d7%99%d7%99%d7%aa-%d7%99%d7%95%d7%91%d7%9c-%d7%95%d7%99%d7%a0%d7%a8-%d7%90%d7%95%d7%96%d7%9f/",
-   "ticketType": "ticket",
-   "instagramHandle": "yuval_vainer8",
-   "storyUrl": "https://www.instagram.com/stories/yuval_vainer8/4053456321719121689",
-   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
-   "source": "story",
-   "addedAt": "2026-12-18T20:00:00+02:00",
-   "isNew": false,
-   "aliases": [
-    "יובל ויינר",
-    "אוזן",
-    "אוזןבר"
-   ]
-  },
   {
    "id": "2026-12-21-kesef-gadel-al-haetzim",
    "title": "״כסף כן גדל על העצים!״",
@@ -54,7 +14,6 @@
    "doorsTime": "18:30",
    "showTime": "19:00",
    "showTimeLabel": "תחילת אירוע",
-   "locationText": "מיקום לא צוין בפוסטר",
    "category": "talk",
    "headliners": [
     "יואב רבינוביץ׳"
@@ -71,7 +30,14 @@
    "storyExpiresAt": "2026-12-19T21:56:00+02:00",
    "source": "story",
    "addedAt": "2026-12-18T20:00:00+02:00",
-   "isNew": false
+   "isNew": false,
+   "venue": "בית רדיקל",
+   "address": "התחייה פינת הרצל, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "ticketUrl": "https://radical.org.il/product/the-consumer-crisis/",
+   "ticketType": "ticket",
+   "note": "הושלם מהרשת: אותו ערב מופיע באתר בית רדיקל כ״המשבר לצרכן״, עם אותם משתתפים"
   },
   {
    "id": "2026-12-21-standup-hameutar",
@@ -148,7 +114,9 @@
    "aliases": [
     "יובל ויינר",
     "Hoodna"
-   ]
+   ],
+   "address": "אברבנאל 30, תל אביב",
+   "note": "מספר מוקדמות מוגבל בהנחה · כרטיסים במדבקה בסטורי"
   },
   {
    "id": "2026-12-23-talya-danzig-hobbit",
@@ -291,7 +259,7 @@
    "storyExpiresAt": "2026-12-20T15:51:00+02:00",
    "source": "story",
    "addedAt": "2026-12-20T09:58:31+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "השברירי",
     "standup.shavririt",
@@ -330,7 +298,7 @@
    "storyUrl": "https://www.instagram.com/reel/Dgwn1OaRvqX/",
    "source": "post",
    "addedAt": "2026-12-20T09:58:31+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "סוויסה",
     "BE.MC",
@@ -364,6 +332,44 @@
    "aliases": [
     "ביוניקורן",
     "פרדס חנה כרכור"
+   ]
+  },
+  {
+   "id": "2026-12-26-nitzotzot-jane-bordeaux",
+   "title": "ג׳יין בורדו — פסטיבל ניצוצות",
+   "subtitle": "מופע הסגירה של הפסטיבל · לפניו שרי מלמד, דני שו ומתן גנדלמן",
+   "date": "2026-12-26",
+   "monthKey": "2026-12",
+   "doorsTime": "18:00",
+   "showTime": "21:00",
+   "venue": "מרכז ענב לתרבות",
+   "address": "אבן גבירול 71, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "music",
+   "headliners": [
+    "ג׳יין בורדו"
+   ],
+   "participantsLabel": "עוד באותו ערב",
+   "participants": [
+    "שרי מלמד",
+    "דני שו",
+    "מתן גנדלמן"
+   ],
+   "priceText": "₪65 ליום · ₪45 בדיגיתל",
+   "priceMin": 45,
+   "note": "הפסטיבל 24–26.12 · כרטיס אחד לכל מופעי היום · שבת מ־18:00, ג׳יין בורדו ב־21:00 באולם",
+   "ticketUrl": "https://www.enavtlv.co.il/events/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%a0%d7%99%d7%a6%d7%95%d7%a6%d7%95%d7%aa-%d7%9e%d7%95%d7%a4%d7%a2%d7%99-%d7%a9%d7%91%d7%aa-26-12/",
+   "ticketType": "ticket",
+   "instagramHandle": "jb_band",
+   "storyUrl": "https://www.instagram.com/p/Dg5Fa_mgpE8/",
+   "source": "post",
+   "addedAt": "2026-12-21T09:57:23+02:00",
+   "isNew": true,
+   "aliases": [
+    "ניצוצות",
+    "מרכז ענב",
+    "דורון טלמון"
    ]
   },
   {
@@ -689,7 +695,7 @@
    "storyExpiresAt": "2026-12-20T09:41:00+02:00",
    "source": "story",
    "addedAt": "2026-12-20T09:58:31+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "חנוך דאום",
     "דרום השרון"
@@ -818,7 +824,7 @@
    "storyExpiresAt": "2026-12-20T09:41:00+02:00",
    "source": "story",
    "addedAt": "2026-12-20T09:58:31+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "חנוך דאום",
     "גריי יהוד"
@@ -850,6 +856,41 @@
    "priceMin": 139,
    "ticketUrl": "https://muzi.co.il/event/%d7%92%d7%99%d7%99%d7%9f-%d7%91%d7%95%d7%a8%d7%93%d7%95-%d7%9e%d7%95%d7%a4%d7%a2-%d7%9c%d7%94%d7%a7%d7%94-2/",
    "ticketType": "ticket"
+  },
+  {
+   "id": "2027-02-09-layla-tomer-gray",
+   "title": "לילה תומר",
+   "subtitle": "עם תומר פישמן ואורחת מסתורית שתיחשף בהמשך",
+   "date": "2027-02-09",
+   "monthKey": "2027-02",
+   "doorsTime": "19:00",
+   "showTime": "21:00",
+   "venue": "גריי תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "standup",
+   "headliners": [
+    "תומר פישמן"
+   ],
+   "participantsLabel": "עם",
+   "participants": [
+    "טל טירנגל",
+    "עמרי בר",
+    "גדי פורטנוי"
+   ],
+   "note": "מחיר לא צוין בדף הכרטיסים שנבדק",
+   "ticketUrl": "https://grayclub.co.il/event/626/22958/",
+   "ticketType": "ticket",
+   "instagramHandle": "tomer_fish",
+   "storyUrl": "https://www.instagram.com/p/DhKnJDrNPR7/",
+   "source": "post",
+   "addedAt": "2026-12-21T09:57:23+02:00",
+   "isNew": true,
+   "aliases": [
+    "לילה תומר",
+    "תומר פישמן",
+    "גריי"
+   ]
   },
   {
    "id": "2027-02-11-jane-bordeaux-country-night",
@@ -910,6 +951,33 @@
    "aliases": [
     "אוזן",
     "אוזןבר"
+   ]
+  },
+  {
+   "id": "2027-02-19-tamir-bar-pitriya",
+   "title": "תמיר בר",
+   "subtitle": "מופע להקה · שישי צהריים",
+   "date": "2027-02-19",
+   "monthKey": "2027-02",
+   "timeText": "צהריים · שעה מדויקת לא צוינה",
+   "venue": "פאב הפטריה",
+   "city": "קיבוץ דן",
+   "region": "north",
+   "category": "music",
+   "headliners": [
+    "תמיר בר"
+   ],
+   "note": "כרטיסים במדבקה בסטורי · מחיר לא צוין במקור",
+   "instagramHandle": "tamirbar",
+   "storyUrl": "https://www.instagram.com/stories/tamirbar/4056429730749012049",
+   "storyExpiresAt": "2026-12-21T10:28:47+02:00",
+   "source": "story",
+   "addedAt": "2026-12-21T09:57:23+02:00",
+   "isNew": true,
+   "aliases": [
+    "תמיר בר",
+    "פאב הפטריה",
+    "קיבוץ דן"
    ]
   },
   {
