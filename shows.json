@@ -1,80 +1,10 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-22T09:55:10+02:00",
+ "updatedAt": "2026-12-23T09:57:01+02:00",
  "timezone": "Asia/Jerusalem",
  "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
  "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
  "shows": [
-  {
-   "id": "2026-12-22-shefa-standup-yesod",
-   "title": "שפע! של סטנדאפ",
-   "subtitle": "בהנחיית אלונה לילי דרוטמן · אורח סודי",
-   "date": "2026-12-22",
-   "monthKey": "2026-12",
-   "showTime": "20:30",
-   "venue": "יסוד — בית תעשייה לתרבות",
-   "address": "היסוד 4, תל אביב",
-   "city": "תל אביב",
-   "region": "tlv",
-   "category": "standup",
-   "headliners": [
-    "תומר פישמן"
-   ],
-   "participantsLabel": "עם",
-   "participants": [
-    "אלונה לילי דרוטמן",
-    "לאה לב",
-    "עמר בין",
-    "כרמל צאיג"
-   ],
-   "priceText": "₪80",
-   "priceMin": 80,
-   "note": "כרטיסים במדבקה בסטורי · @shefa_standup",
-   "instagramHandle": "tomer_fish",
-   "storyUrl": "https://www.instagram.com/stories/tomer_fish/4057047746605314269",
-   "storyExpiresAt": "2026-12-22T06:56:39+02:00",
-   "source": "story",
-   "addedAt": "2026-12-22T09:55:10+02:00",
-   "isNew": true,
-   "aliases": [
-    "שפע של סטנדאפ",
-    "יסוד",
-    "תומר פישמן"
-   ]
-  },
-  {
-   "id": "2026-12-22-standup-hachazak-125",
-   "title": "״ערב הסטנדאפ החזק מאוד #125״",
-   "date": "2026-12-22",
-   "monthKey": "2026-12",
-   "showTime": "21:00",
-   "venue": "הודנא",
-   "city": "תל אביב",
-   "region": "tlv",
-   "category": "standup",
-   "participantsLabel": "עם",
-   "participants": [
-    "דור כאהן",
-    "מיכאל זילבר",
-    "שחר קפלן",
-    "סהר חי",
-    "עידן ברקאי",
-    "יובל וינר",
-    "אביב עמבר"
-   ],
-   "instagramHandle": "dorkahn",
-   "storyUrl": "https://www.instagram.com/stories/dorkahn/4054205505683673350",
-   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
-   "source": "story",
-   "addedAt": "2026-12-18T20:00:00+02:00",
-   "isNew": false,
-   "aliases": [
-    "יובל ויינר",
-    "Hoodna"
-   ],
-   "address": "אברבנאל 30, תל אביב",
-   "note": "מספר מוקדמות מוגבל בהנחה · כרטיסים במדבקה בסטורי"
-  },
   {
    "id": "2026-12-23-talya-danzig-hobbit",
    "title": "טליה דנציג",
@@ -265,7 +195,7 @@
   {
    "id": "2026-12-26-salome-unicorn",
    "title": "סלומה",
-   "subtitle": "עם אורקה",
+   "subtitle": "עם אורקה · מופע להקה 360°",
    "date": "2026-12-26",
    "monthKey": "2026-12",
    "timeText": "שעה לא צוינה",
@@ -281,8 +211,8 @@
    "ticketType": "bio",
    "ticketLabel": "כרטיסים בביו",
    "instagramHandle": "salomemusica_",
-   "storyUrl": "https://www.instagram.com/stories/salomemusica_/4053306078638833623",
-   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
+   "storyUrl": "https://www.instagram.com/stories/salomemusica_/4057811337607375382",
+   "storyExpiresAt": "2026-12-23T08:13:47+02:00",
    "source": "story",
    "addedAt": "2026-12-18T20:00:00+02:00",
    "isNew": false,
@@ -525,7 +455,7 @@
    "source": "bio",
    "sourceText": "נמצא בביו של @hameyutar",
    "addedAt": "2026-12-22T09:55:10+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "המיותר",
     "קולי עלמה",
@@ -613,7 +543,7 @@
    "storyExpiresAt": "2026-12-22T12:59:22+02:00",
    "source": "story",
    "addedAt": "2026-12-22T09:55:10+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "בריינסטורם",
     "מהמסך לבמה",
@@ -649,6 +579,36 @@
    "ticketType": "ticket"
   },
   {
+   "id": "2027-01-07-borerot-meshulash",
+   "title": "בוררות",
+   "subtitle": "שיר ראובן וגיתית פישר מחליטות מי צודק בריבים שלכן",
+   "date": "2027-01-07",
+   "monthKey": "2027-01",
+   "showTime": "20:00",
+   "venue": "תיאטרון המשולש",
+   "address": "רבנו תם 7, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "standup",
+   "headliners": [
+    "שיר ראובן",
+    "גיתית פישר"
+   ],
+   "priceText": "₪79",
+   "priceMin": 79,
+   "note": "כרטיסים בלינק בביו ובסטורי · המועד ב־29.12 אזל לפי ogo.co.il",
+   "instagramHandle": "shireuven",
+   "storyUrl": "https://www.instagram.com/p/DhQWd-gx_XP/",
+   "source": "post",
+   "addedAt": "2026-12-23T09:57:01+02:00",
+   "isNew": true,
+   "aliases": [
+    "בוררות",
+    "שיר וגיתית",
+    "המשולש"
+   ]
+  },
+  {
    "id": "2027-01-12-zelda-rave-sapir",
    "title": "זלדה רייב — גון בן ארי וסלומה",
    "subtitle": "במסגרת ״שוטטות בפרס ספיר״ · שירי זלדה במוזיקה אלקטרונית",
@@ -674,7 +634,7 @@
    "source": "web",
    "sourceText": "נמצא ברשת: הודעת מפעל הפיס ב־nora.co.il",
    "addedAt": "2026-12-22T09:55:10+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "זלדה רייב",
     "פרס ספיר",
@@ -702,6 +662,36 @@
    "isNew": false,
    "aliases": [
     "נונו — 5 שנות קריירה"
+   ]
+  },
+  {
+   "id": "2027-01-14-lama-lo-lehitabed-radical",
+   "title": "למה לא להתאבד",
+   "subtitle": "ד״ר ג׳רמי פוגל נגד האבסורד",
+   "date": "2027-01-14",
+   "monthKey": "2027-01",
+   "timeText": "סבב א׳ 19:00 · סבב ב׳ 21:00",
+   "venue": "בית רדיקל",
+   "address": "התחייה פינת הרצל, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "stage",
+   "headliners": [
+    "ד״ר ג׳רמי פוגל"
+   ],
+   "note": "שתי הרצאות: שופנהאואר וקאמי · דור כאהן שיתף את הפוסטר בסטורי · מחיר לא צוין בפוסטר",
+   "ticketUrl": "https://radical.org.il/product/why-not-commit-suicide/",
+   "ticketType": "ticket",
+   "instagramHandle": "dorkahn",
+   "storyUrl": "https://www.instagram.com/stories/dorkahn/4057874162301447135",
+   "storyExpiresAt": "2026-12-23T10:18:37+02:00",
+   "source": "story",
+   "addedAt": "2026-12-23T09:57:01+02:00",
+   "isNew": true,
+   "aliases": [
+    "למה לא להתאבד",
+    "ג׳רמי פוגל",
+    "בית רדיקל"
    ]
   },
   {
@@ -782,6 +772,44 @@
    "showTime": "20:30",
    "storyUrl": "https://www.instagram.com/stories/dorkahn/4056905855885127934",
    "storyExpiresAt": "2026-12-22T02:14:46+02:00"
+  },
+  {
+   "id": "2027-01-21-al-sfat-hayareach-avi-chai",
+   "title": "על שפת הירח",
+   "subtitle": "מחווה לשירת זלדה · גון בן ארי וסלומה",
+   "date": "2027-01-21",
+   "monthKey": "2027-01",
+   "timeText": "שעה לא צוינה במקור",
+   "venue": "חצר בית אבי חי",
+   "city": "ירושלים",
+   "region": "jerusalem",
+   "category": "music",
+   "headliners": [
+    "גון בן ארי",
+    "סלומה"
+   ],
+   "participantsLabel": "עוד משתתפים",
+   "participants": [
+    "עודד כרמלי",
+    "שחר מריו מרדכי",
+    "אודיה רוזנק",
+    "בתאל קולמן"
+   ],
+   "priceText": "₪40",
+   "priceMin": 40,
+   "note": "פרשנות אלקטרונית לשירי זלדה · לא נמצא קישור כרטיסים ישיר, הקישור לכתבת מעריב",
+   "ticketUrl": "https://www.maariv.co.il/culture/music/article-1400968",
+   "ticketLabel": "לכתבה במעריב",
+   "instagramHandle": "gonbenari",
+   "source": "web",
+   "sourceText": "נמצא בחיפוש ברשת: מעריב, תוכנית ינואר בבית אבי חי",
+   "addedAt": "2026-12-23T09:57:01+02:00",
+   "isNew": true,
+   "aliases": [
+    "על שפת הירח",
+    "זלדה",
+    "בית אבי חי"
+   ]
   },
   {
    "id": "2027-01-21-ofna-unplugged",
@@ -982,6 +1010,35 @@
    ]
   },
   {
+   "id": "2027-02-11-swissa-gray-tlv",
+   "title": "מיכאל סוויסה",
+   "subtitle": "הופעה מלאה + אורחים",
+   "date": "2027-02-11",
+   "monthKey": "2027-02",
+   "doorsTime": "20:30",
+   "showTime": "21:30",
+   "venue": "גריי תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "music",
+   "headliners": [
+    "מיכאל סוויסה"
+   ],
+   "note": "מופע עמידה · מחיר לא צוין בפוסט, שעות לפי אתר הגריי",
+   "ticketUrl": "https://grayclub.co.il/event/776/23271/",
+   "ticketType": "ticket",
+   "instagramHandle": "coolmanswissa",
+   "storyUrl": "https://www.instagram.com/p/DhQrpWpka0v/",
+   "source": "post",
+   "addedAt": "2026-12-23T09:57:01+02:00",
+   "isNew": true,
+   "aliases": [
+    "מיכאל סוויסה",
+    "סוויסה",
+    "גריי"
+   ]
+  },
+  {
    "id": "2027-02-13-michael-zilber-ozen",
    "title": "מיכאל זילבר",
    "subtitle": "סטנדאפ",
@@ -1039,8 +1096,8 @@
    "title": "גון בן ארי",
    "subtitle": "סדנת יצירה, מחזור 22",
    "date": null,
-   "monthKey": "2026-12",
-   "dateLabel": "סוף דצמבר · תאריך לא צוין",
+   "monthKey": "2027-01",
+   "dateLabel": "מתחילים בעוד כשבועיים · תאריך לא צוין",
    "venue": "פרדס חנה",
    "city": "פרדס חנה",
    "region": "north",
@@ -1048,12 +1105,10 @@
    "headliners": [
     "גון בן ארי"
    ],
-   "status": "low",
-   "statusText": "מקומות מעטים",
-   "note": "זמינות נכונה לזמן הבדיקה",
+   "note": "לפי סטורי של גון בן ארי מ־22.12: מתחילים בעוד שבועיים בפרדס חנה · לפרטים לדבר איתו או עם @liadiamant",
    "instagramHandle": "gonbenari",
-   "storyUrl": "https://www.instagram.com/stories/gonbenari/4053364013568928495",
-   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
+   "storyUrl": "https://www.instagram.com/stories/gonbenari/4057727569387246420",
+   "storyExpiresAt": "2026-12-23T05:27:22+02:00",
    "source": "story",
    "addedAt": "2026-12-18T20:00:00+02:00",
    "isNew": false,
