@@ -1,95 +1,10 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-23T09:57:01+02:00",
+ "updatedAt": "2026-12-24T09:53:16+02:00",
  "timezone": "Asia/Jerusalem",
  "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
  "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
  "shows": [
-  {
-   "id": "2026-12-23-talya-danzig-hobbit",
-   "title": "טליה דנציג",
-   "subtitle": "״זכרונייטס״",
-   "date": "2026-12-23",
-   "monthKey": "2026-12",
-   "doorsTime": "20:30",
-   "venue": "ההוביט",
-   "city": "זכרון יעקב",
-   "region": "north",
-   "category": "music",
-   "headliners": [
-    "טליה דנציג"
-   ],
-   "priceText": "₪20",
-   "priceMin": 20,
-   "ticketUrl": "https://muzi.co.il/event/%d7%96%d7%9b%d7%a8%d7%95%d7%a0%d7%99%d7%99%d7%98%d7%a1-%d7%98%d7%9c%d7%99%d7%94-%d7%93%d7%a0%d7%a6%d7%99%d7%92/",
-   "ticketType": "ticket",
-   "instagramHandle": "talyadanzig",
-   "source": "web",
-   "sourceText": "נמצא בחיפוש ברשת, לא באינסטגרם",
-   "addedAt": "2026-12-18T21:56:00+02:00",
-   "isNew": false,
-   "aliases": [
-    "זיכרון יעקב",
-    "זכרון",
-    "הוביט"
-   ]
-  },
-  {
-   "id": "2026-12-23-salome-elma",
-   "title": "סלומה",
-   "subtitle": "עם עמיר לב ולהקה",
-   "date": "2026-12-23",
-   "monthKey": "2026-12",
-   "showTime": "21:00",
-   "venue": "אלמא",
-   "city": "זכרון יעקב",
-   "region": "north",
-   "category": "music",
-   "headliners": [
-    "סלומה",
-    "עמיר לב"
-   ],
-   "ticketUrl": "https://bio.link/salomelinkim",
-   "ticketType": "bio",
-   "ticketLabel": "כרטיסים בביו",
-   "instagramHandle": "salomemusica_",
-   "storyUrl": "https://www.instagram.com/stories/salomemusica_/4053306078638833623",
-   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
-   "source": "story",
-   "addedAt": "2026-12-18T20:00:00+02:00",
-   "isNew": false,
-   "aliases": [
-    "זיכרון יעקב",
-    "זכרון"
-   ]
-  },
-  {
-   "id": "2026-12-23-shay-tra-litman",
-   "title": "שי טרא ליטמן",
-   "subtitle": "השקת האלבום ״על תענוג תענש״",
-   "date": "2026-12-23",
-   "monthKey": "2026-12",
-   "doorsTime": "20:00",
-   "showTime": "21:30",
-   "venue": "גגרין",
-   "city": "תל אביב",
-   "region": "tlv",
-   "category": "music",
-   "headliners": [
-    "שי טרא ליטמן"
-   ],
-   "ticketUrl": "https://www.ticketmaster.co.il/performance/MGN01/001/ALL/iw",
-   "ticketType": "ticket",
-   "instagramHandle": "shaytralitman",
-   "storyUrl": "https://www.instagram.com/stories/shaytralitman/4053978533832346485",
-   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
-   "source": "story",
-   "addedAt": "2026-12-18T20:00:00+02:00",
-   "isNew": false,
-   "aliases": [
-    "Gagarin"
-   ]
-  },
   {
    "id": "2026-12-24-talya-danzig-goldmund",
    "title": "טליה דנציג",
@@ -198,7 +113,6 @@
    "subtitle": "עם אורקה · מופע להקה 360°",
    "date": "2026-12-26",
    "monthKey": "2026-12",
-   "timeText": "שעה לא צוינה",
    "venue": "יוניקורן",
    "city": "פרדס חנה",
    "region": "north",
@@ -211,15 +125,21 @@
    "ticketType": "bio",
    "ticketLabel": "כרטיסים בביו",
    "instagramHandle": "salomemusica_",
-   "storyUrl": "https://www.instagram.com/stories/salomemusica_/4057811337607375382",
-   "storyExpiresAt": "2026-12-23T08:13:47+02:00",
-   "source": "story",
+   "storyUrl": "https://www.instagram.com/reel/DhUpeghsadd/",
+   "source": "post",
    "addedAt": "2026-12-18T20:00:00+02:00",
    "isNew": false,
    "aliases": [
     "ביוניקורן",
     "פרדס חנה כרכור"
-   ]
+   ],
+   "doorsTime": "20:00",
+   "participants": [
+    "מעיין דוארי",
+    "נימשי",
+    "מעיין שטיין"
+   ],
+   "note": "מופע להקה עם אורחת אורקה ואורח מיוחד סודי · כרטיסים בביו"
   },
   {
    "id": "2026-12-26-nitzotzot-jane-bordeaux",
@@ -463,6 +383,41 @@
    ]
   },
   {
+   "id": "2027-01-04-moedun-ktav-tzavta",
+   "title": "מועדון כתב 68",
+   "subtitle": "ספיישל עושים אמנות · מופע יחיד",
+   "date": "2027-01-04",
+   "monthKey": "2027-01",
+   "doorsTime": "19:30",
+   "showTime": "20:00",
+   "venue": "צוותא",
+   "address": "אבן גבירול 30, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "stage",
+   "headliners": [
+    "שיר ראובן",
+    "אלי ביתאן",
+    "לילך ברנט לשם",
+    "איתמר ארנברג",
+    "אביה פרחי",
+    "אסף אסולין"
+   ],
+   "priceText": "₪85 בהזמנה מראש בלבד",
+   "priceMin": 85,
+   "note": "שיר ראובן VS אלי ביתאן: להמציא או לרפרר · לילך ברנט לשם VS איתמר ארנברג: בוס או לקוח · אביה פרחי VS אסף אסולין: להתכלב או להתמסחר · כרטיסים בביו של שיר ראובן",
+   "instagramHandle": "shireuven",
+   "storyUrl": "https://www.instagram.com/p/DhSdkBkssnd/",
+   "source": "post",
+   "addedAt": "2026-12-24T09:53:16+02:00",
+   "isNew": true,
+   "aliases": [
+    "מועדון כתב",
+    "כתב ארטיסטי",
+    "צוותא"
+   ]
+  },
+  {
    "id": "2027-01-05-talya-danzig-mazkeka",
    "title": "טליה דנציג",
    "subtitle": "מופע סולו",
@@ -601,7 +556,7 @@
    "storyUrl": "https://www.instagram.com/p/DhQWd-gx_XP/",
    "source": "post",
    "addedAt": "2026-12-23T09:57:01+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "בוררות",
     "שיר וגיתית",
@@ -687,7 +642,7 @@
    "storyExpiresAt": "2026-12-23T10:18:37+02:00",
    "source": "story",
    "addedAt": "2026-12-23T09:57:01+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "למה לא להתאבד",
     "ג׳רמי פוגל",
@@ -804,7 +759,7 @@
    "source": "web",
    "sourceText": "נמצא בחיפוש ברשת: מעריב, תוכנית ינואר בבית אבי חי",
    "addedAt": "2026-12-23T09:57:01+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "על שפת הירח",
     "זלדה",
@@ -1031,7 +986,7 @@
    "storyUrl": "https://www.instagram.com/p/DhQrpWpka0v/",
    "source": "post",
    "addedAt": "2026-12-23T09:57:01+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "מיכאל סוויסה",
     "סוויסה",
