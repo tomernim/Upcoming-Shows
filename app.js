@@ -531,6 +531,12 @@
     return { iso: outIso, hhmm: outHhmm };
   }
 
+  function safeInstagramUrl(handle) {
+    const clean = String(handle ?? '').replace(/[\r\n]+/g, '').trim().replace(/^@+/, '');
+    if (!clean) return '';
+    return `https://www.instagram.com/${encodeURIComponent(clean)}/`;
+  }
+
   function buildEventDescription(show) {
     const lines = [];
     if (show.subtitle) lines.push(show.subtitle);
@@ -539,8 +545,10 @@
       lines.push(`${show.participantsLabel || 'עם'}: ${show.participants.join(', ')}`);
     }
     if (show.priceText) lines.push(`מחיר: ${show.priceText}`);
-    if (show.ticketUrl) lines.push(`כרטיסים: ${show.ticketUrl}`);
-    else if (show.instagramHandle) lines.push(`אינסטגרם: https://www.instagram.com/${show.instagramHandle}/`);
+    const ticketLink = safeUrl(show.ticketUrl);
+    const igLink = safeInstagramUrl(show.instagramHandle);
+    if (ticketLink) lines.push(`כרטיסים: ${ticketLink}`);
+    else if (igLink) lines.push(`אינסטגרם: ${igLink}`);
     if (show.note) lines.push(show.note);
     lines.push(`מקור: ${SITE_URL}`);
     return lines.join('\n');
@@ -609,7 +617,7 @@
       lines.push(`SUMMARY:${escIcs(summary)}`);
       lines.push(`DESCRIPTION:${escIcs(buildEventDescription(show))}`);
       if (show._loc.known) lines.push(`LOCATION:${escIcs(show._loc.display)}`);
-      const url = safeUrl(show.ticketUrl) || (show.instagramHandle ? `https://www.instagram.com/${show.instagramHandle}/` : '');
+      const url = (safeUrl(show.ticketUrl) || safeInstagramUrl(show.instagramHandle)).replace(/[\r\n]+/g, '');
       if (url) lines.push(`URL:${url}`);
       lines.push('END:VEVENT');
     }
@@ -645,7 +653,7 @@
     if (show._time.known) parts.push(`🕒 ${show._time.text}`);
     if (show._loc.known) parts.push(`📍 ${show._loc.display}`);
     if (show.priceText) parts.push(`🎟️ ${show.priceText}`);
-    const link = safeUrl(show.ticketUrl) || (show.instagramHandle ? `https://www.instagram.com/${show.instagramHandle}/` : SITE_URL);
+    const link = safeUrl(show.ticketUrl) || safeInstagramUrl(show.instagramHandle) || SITE_URL;
     parts.push(link);
     return parts.filter(Boolean).join('\n');
   }

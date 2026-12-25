@@ -1,7 +1,8 @@
-const CACHE_NAME = 'upcoming-shows-v1';
+const CACHE_NAME = 'upcoming-shows-v2';
 const SHELL_ASSETS = [
   './',
   './index.html',
+  './theme-init.js',
   './styles.css',
   './app.js',
   './manifest.json',
