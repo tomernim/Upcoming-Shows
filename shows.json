@@ -1,112 +1,10 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-24T09:53:16+02:00",
+ "updatedAt": "2026-12-25T09:56:39+02:00",
  "timezone": "Asia/Jerusalem",
  "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
  "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
  "shows": [
-  {
-   "id": "2026-12-24-talya-danzig-goldmund",
-   "title": "טליה דנציג",
-   "subtitle": "הופעת סולו",
-   "date": "2026-12-24",
-   "monthKey": "2026-12",
-   "showTime": "20:30",
-   "venue": "גולדמונד",
-   "city": "חיפה",
-   "region": "north",
-   "category": "music",
-   "headliners": [
-    "טליה דנציג"
-   ],
-   "priceText": "₪50",
-   "priceMin": 50,
-   "ticketUrl": "https://goldmundbooks.mevalim.co.il/event/evtx3vcLo-CH_cL",
-   "ticketType": "ticket",
-   "instagramHandle": "talyadanzig",
-   "source": "bio",
-   "sourceText": "נמצא בביו של @talyadanzig",
-   "addedAt": "2026-12-18T20:00:00+02:00",
-   "isNew": false,
-   "doorsTime": "20:00"
-  },
-  {
-   "id": "2026-12-24-standup-shavririt-78",
-   "title": "ערב הסטנדאפ השברירי #78",
-   "subtitle": "בהנחיית שרה מידזיגורסקי ומאיה ברנדווין",
-   "date": "2026-12-24",
-   "monthKey": "2026-12",
-   "showTime": "21:00",
-   "venue": "הודנא בר",
-   "city": "תל אביב",
-   "region": "tlv",
-   "category": "standup",
-   "headliners": [
-    "שרה מידזיגורסקי",
-    "מאיה ברנדווין"
-   ],
-   "participantsLabel": "עם",
-   "participants": [
-    "יעל קריגר",
-    "דור כאהן",
-    "אוהד ובר",
-    "טל אברהם",
-    "רונה נבון"
-   ],
-   "priceText": "₪30",
-   "priceMin": 30,
-   "note": "השברירי האחרון ל־2026 · כרטיסים במדבקה בסטורי",
-   "instagramHandle": "dorkahn",
-   "storyUrl": "https://www.instagram.com/stories/dorkahn/4055867317480121521",
-   "storyExpiresAt": "2026-12-20T15:51:00+02:00",
-   "source": "story",
-   "addedAt": "2026-12-20T09:58:31+02:00",
-   "isNew": false,
-   "aliases": [
-    "השברירי",
-    "standup.shavririt",
-    "הודנא"
-   ]
-  },
-  {
-   "id": "2026-12-24-swissa-bemc-live",
-   "title": "מיכאל סוויסה ב־BE.MC LIVE",
-   "subtitle": "משחק העונה – היפ הופ ותרבות שחורה בנמל",
-   "date": "2026-12-24",
-   "monthKey": "2026-12",
-   "doorsTime": "21:00",
-   "showTime": "22:00",
-   "venue": "האנגר 11",
-   "address": "נמל תל אביב",
-   "city": "תל אביב",
-   "region": "tlv",
-   "category": "music",
-   "headliners": [
-    "מיכאל סוויסה"
-   ],
-   "participantsLabel": "עוד על הבמה",
-   "participants": [
-    "עדן אלנה",
-    "שרק",
-    "יובי",
-    "קפה שחור חזק",
-    "עדן דרסו",
-    "גילי יאלו"
-   ],
-   "note": "פתיחת שערים 21:00 · אפטר 00:00–04:00 · מחיר לא צוין בדף הכרטיסים",
-   "ticketUrl": "https://www.kupat.co.il/be.mc_live/3114",
-   "ticketType": "ticket",
-   "instagramHandle": "coolmanswissa",
-   "storyUrl": "https://www.instagram.com/reel/Dgwn1OaRvqX/",
-   "source": "post",
-   "addedAt": "2026-12-20T09:58:31+02:00",
-   "isNew": false,
-   "aliases": [
-    "סוויסה",
-    "BE.MC",
-    "האנגר 11"
-   ]
-  },
   {
    "id": "2026-12-26-salome-unicorn",
    "title": "סלומה",
@@ -270,6 +168,58 @@
    "isNew": false
   },
   {
+   "id": "2026-12-30-tamir-bar-zoa",
+   "title": "תמיר בר",
+   "subtitle": "סטנדאפ · מופעי סילבסטר",
+   "date": "2026-12-30",
+   "monthKey": "2026-12",
+   "showTime": "21:00",
+   "venue": "בית ציוני אמריקה",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "standup",
+   "headliners": [
+    "תמיר בר"
+   ],
+   "note": "אזלו הכרטיסים לפי הפוסטר (SOLD OUT) · כרטיסים בקומי",
+   "instagramHandle": "tamirbar",
+   "storyUrl": "https://www.instagram.com/p/DhV0CxWo39v/",
+   "source": "post",
+   "addedAt": "2026-12-25T09:56:39+02:00",
+   "isNew": true,
+   "aliases": [
+    "תמיר בר",
+    "סילבסטר",
+    "בית ציוני אמריקה"
+   ]
+  },
+  {
+   "id": "2026-12-31-tamir-bar-rishon",
+   "title": "תמיר בר",
+   "subtitle": "סטנדאפ · מופעי סילבסטר",
+   "date": "2026-12-31",
+   "monthKey": "2026-12",
+   "showTime": "21:00",
+   "venue": "FRIENDS ראשון לציון",
+   "city": "ראשון לציון",
+   "region": "center",
+   "category": "standup",
+   "headliners": [
+    "תמיר בר"
+   ],
+   "note": "אזלו הכרטיסים לפי הפוסטר (SOLD OUT) · כרטיסים בקומי",
+   "instagramHandle": "tamirbar",
+   "storyUrl": "https://www.instagram.com/p/DhV0CxWo39v/",
+   "source": "post",
+   "addedAt": "2026-12-25T09:56:39+02:00",
+   "isNew": true,
+   "aliases": [
+    "תמיר בר",
+    "סילבסטר",
+    "ראשון לציון"
+   ]
+  },
+  {
    "id": "2026-12-31-nunu-eilat",
    "title": "נונו — 5 שנות קריירה",
    "subtitle": "פסטיבל הפסנתר, אורחת: עלמה גוב",
@@ -293,6 +243,39 @@
    "showTime": "22:00",
    "priceText": "₪129",
    "priceMin": 129
+  },
+  {
+   "id": "2026-12-31-jane-bordeaux-golan-winery",
+   "title": "ג׳יין בורדו — ערב השנה החדשה",
+   "subtitle": "סילבסטר ביקב רמת הגולן · אחרי ההופעה די־ג׳יי מקומיים עד 02:00",
+   "date": "2026-12-31",
+   "monthKey": "2026-12",
+   "doorsTime": "21:00",
+   "showTime": "22:00",
+   "venue": "יקב רמת הגולן",
+   "city": "קצרין",
+   "region": "north",
+   "category": "music",
+   "headliners": [
+    "ג׳יין בורדו"
+   ],
+   "priceText": "₪250",
+   "priceMin": 250,
+   "note": "שלוש כוסות היין הראשונות כלולות בכרטיס · מספר הכרטיסים מוגבל · פרטים מ־muzi",
+   "ticketUrl": "https://muzi.co.il/event/%d7%92%d7%99%d7%99%d7%9f-%d7%91%d7%95%d7%a8%d7%93%d7%95-%d7%a2%d7%a8%d7%91-%d7%94%d7%a9%d7%a0%d7%94-%d7%94%d7%97%d7%93%d7%a9%d7%94-%d7%91%d7%99%d7%a7%d7%91-%d7%a8%d7%9e%d7%aa-%d7%94%d7%92%d7%95/",
+   "ticketType": "ticket",
+   "instagramHandle": "jb_band",
+   "storyUrl": "https://www.instagram.com/stories/jb_band/4059352832088932480",
+   "storyExpiresAt": "2026-12-25T11:16:36+02:00",
+   "source": "story",
+   "addedAt": "2026-12-25T09:56:39+02:00",
+   "isNew": true,
+   "aliases": [
+    "ג׳יין בורדו",
+    "סילבסטר",
+    "יקב רמת הגולן",
+    "קצרין"
+   ]
   },
   {
    "id": "2026-12-31-silvester-bar-giyora",
@@ -327,6 +310,60 @@
    ],
    "storyExpiresAt": "2026-12-22T06:32:37+02:00",
    "note": "כרטיסים במדבקה בסטורי · לפי zmrm.co.il, 22:30 היא שעת פתיחת הדלתות וישיבה לפי סדר הגעה"
+  },
+  {
+   "id": "2027-01-01-tamir-bar-ramat-gan",
+   "title": "תמיר בר",
+   "subtitle": "סטנדאפ · מופעי סילבסטר",
+   "date": "2027-01-01",
+   "monthKey": "2027-01",
+   "showTime": "22:00",
+   "venue": "תיאטרון היהלום",
+   "city": "רמת גן",
+   "region": "center",
+   "category": "standup",
+   "headliners": [
+    "תמיר בר"
+   ],
+   "note": "כרטיסים אחרונים לפי הפוסטר · כרטיסים בקומי · מחיר לא צוין בפוסטר",
+   "instagramHandle": "tamirbar",
+   "storyUrl": "https://www.instagram.com/p/DhV0CxWo39v/",
+   "source": "post",
+   "addedAt": "2026-12-25T09:56:39+02:00",
+   "isNew": true,
+   "aliases": [
+    "תמיר בר",
+    "סילבסטר",
+    "תיאטרון היהלום",
+    "רמת גן"
+   ]
+  },
+  {
+   "id": "2027-01-02-tamir-bar-givat-brenner",
+   "title": "תמיר בר",
+   "subtitle": "סטנדאפ · מופעי סילבסטר",
+   "date": "2027-01-02",
+   "monthKey": "2027-01",
+   "showTime": "21:00",
+   "venue": "ברנרוק, גבעת ברנר",
+   "city": "גבעת ברנר",
+   "region": "center",
+   "category": "standup",
+   "headliners": [
+    "תמיר בר"
+   ],
+   "note": "כרטיסים אחרונים לפי הפוסטר · כרטיסים בקומי · מחיר לא צוין בפוסטר",
+   "instagramHandle": "tamirbar",
+   "storyUrl": "https://www.instagram.com/p/DhV0CxWo39v/",
+   "source": "post",
+   "addedAt": "2026-12-25T09:56:39+02:00",
+   "isNew": true,
+   "aliases": [
+    "תמיר בר",
+    "סילבסטר",
+    "גבעת ברנר",
+    "ברנרוק"
+   ]
   },
   {
    "id": "2027-01-02-jane-bordeaux-modin",
@@ -410,7 +447,7 @@
    "storyUrl": "https://www.instagram.com/p/DhSdkBkssnd/",
    "source": "post",
    "addedAt": "2026-12-24T09:53:16+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "מועדון כתב",
     "כתב ארטיסטי",
@@ -789,6 +826,39 @@
    "isNew": false
   },
   {
+   "id": "2027-01-21-shay-tra-litman-haifa",
+   "title": "שי טרא ליטמן",
+   "subtitle": "השקת האלבום ״על תענוג תענש״ · חיפה",
+   "date": "2027-01-21",
+   "monthKey": "2027-01",
+   "doorsTime": "20:00",
+   "showTime": "21:00",
+   "venue": "סינמה רשת",
+   "address": "הרצל 46, חיפה",
+   "city": "חיפה",
+   "region": "north",
+   "category": "music",
+   "headliners": [
+    "שי טרא ליטמן"
+   ],
+   "priceText": "₪70 מכירה מוקדמת",
+   "priceMin": 70,
+   "note": "מעט כרטיסים לפי הפוסט · אורחים יפורסמו בהמשך",
+   "ticketUrl": "https://tickchak.co.il/119715?ref=nwc",
+   "ticketType": "ticket",
+   "instagramHandle": "shaytralitman",
+   "storyUrl": "https://www.instagram.com/p/DhU8unMILjk/",
+   "source": "post",
+   "addedAt": "2026-12-25T09:56:39+02:00",
+   "isNew": true,
+   "aliases": [
+    "שי טרא ליטמן",
+    "השקת אלבום",
+    "סינמה רשת",
+    "חיפה"
+   ]
+  },
+  {
    "id": "2027-01-23-eleanor-network-star",
    "title": "אלינור כוכבת רשת",
    "subtitle": "״משביעים את התדרים״",
@@ -994,6 +1064,39 @@
    ]
   },
   {
+   "id": "2027-02-11-shay-tra-litman-mazkeka",
+   "title": "שי טרא ליטמן",
+   "subtitle": "השקת האלבום ״על תענוג תענש״ · ירושלים",
+   "date": "2027-02-11",
+   "monthKey": "2027-02",
+   "doorsTime": "21:00",
+   "showTime": "21:30",
+   "venue": "המזקקה",
+   "address": "שושן 3, ירושלים",
+   "city": "ירושלים",
+   "region": "jerusalem",
+   "category": "music",
+   "headliners": [
+    "שי טרא ליטמן"
+   ],
+   "priceText": "₪65 מוקדמות · ₪80 מלא",
+   "priceMin": 65,
+   "note": "ההופעה מתחילה כחצי שעה מפתיחת הדלתות לפי איוונטר · מעט כרטיסים לפי הפוסט · אורחים יפורסמו בהמשך",
+   "ticketUrl": "https://www.eventer.co.il/shaytralitman_2027_mazkeka",
+   "ticketType": "ticket",
+   "instagramHandle": "shaytralitman",
+   "storyUrl": "https://www.instagram.com/p/DhU8unMILjk/",
+   "source": "post",
+   "addedAt": "2026-12-25T09:56:39+02:00",
+   "isNew": true,
+   "aliases": [
+    "שי טרא ליטמן",
+    "השקת אלבום",
+    "מזקקה",
+    "ירושלים"
+   ]
+  },
+  {
    "id": "2027-02-13-michael-zilber-ozen",
    "title": "מיכאל זילבר",
    "subtitle": "סטנדאפ",
@@ -1025,7 +1128,6 @@
    "subtitle": "מופע להקה · שישי צהריים",
    "date": "2027-02-19",
    "monthKey": "2027-02",
-   "timeText": "צהריים · שעה מדויקת לא צוינה",
    "venue": "פאב הפטריה",
    "city": "קיבוץ דן",
    "region": "north",
@@ -1033,7 +1135,7 @@
    "headliners": [
     "תמיר בר"
    ],
-   "note": "כרטיסים במדבקה בסטורי · מחיר לא צוין במקור",
+   "note": "מופע להקה שישי צהריים · פרטי שעה ומחיר הושלמו מ־muzi ב־25.12",
    "instagramHandle": "tamirbar",
    "storyUrl": "https://www.instagram.com/stories/tamirbar/4056429730749012049",
    "storyExpiresAt": "2026-12-21T10:28:47+02:00",
@@ -1044,7 +1146,13 @@
     "תמיר בר",
     "פאב הפטריה",
     "קיבוץ דן"
-   ]
+   ],
+   "doorsTime": "13:30",
+   "showTime": "15:00",
+   "priceText": "₪149",
+   "priceMin": 149,
+   "ticketUrl": "https://muzi.co.il/event/%d7%aa%d7%9e%d7%99%d7%a8-%d7%91%d7%a8-%d7%9e%d7%95%d7%a4%d7%a2-%d7%9c%d7%94%d7%a7%d7%94-%d7%a9%d7%99%d7%a9%d7%99-%d7%a6%d7%94%d7%a8%d7%99%d7%9d/",
+   "ticketType": "ticket"
   },
   {
    "id": "2026-12-gon-ben-ari-workshop",
