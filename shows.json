@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-25T09:56:39+02:00",
+ "updatedAt": "2026-12-26T09:52:46+02:00",
  "timezone": "Asia/Jerusalem",
  "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
  "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
@@ -186,7 +186,7 @@
    "storyUrl": "https://www.instagram.com/p/DhV0CxWo39v/",
    "source": "post",
    "addedAt": "2026-12-25T09:56:39+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "תמיר בר",
     "סילבסטר",
@@ -212,7 +212,7 @@
    "storyUrl": "https://www.instagram.com/p/DhV0CxWo39v/",
    "source": "post",
    "addedAt": "2026-12-25T09:56:39+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "תמיר בר",
     "סילבסטר",
@@ -269,7 +269,7 @@
    "storyExpiresAt": "2026-12-25T11:16:36+02:00",
    "source": "story",
    "addedAt": "2026-12-25T09:56:39+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "ג׳יין בורדו",
     "סילבסטר",
@@ -330,7 +330,7 @@
    "storyUrl": "https://www.instagram.com/p/DhV0CxWo39v/",
    "source": "post",
    "addedAt": "2026-12-25T09:56:39+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "תמיר בר",
     "סילבסטר",
@@ -357,7 +357,7 @@
    "storyUrl": "https://www.instagram.com/p/DhV0CxWo39v/",
    "source": "post",
    "addedAt": "2026-12-25T09:56:39+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "תמיר בר",
     "סילבסטר",
@@ -850,7 +850,7 @@
    "storyUrl": "https://www.instagram.com/p/DhU8unMILjk/",
    "source": "post",
    "addedAt": "2026-12-25T09:56:39+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "שי טרא ליטמן",
     "השקת אלבום",
@@ -1088,7 +1088,7 @@
    "storyUrl": "https://www.instagram.com/p/DhU8unMILjk/",
    "source": "post",
    "addedAt": "2026-12-25T09:56:39+02:00",
-   "isNew": true,
+   "isNew": false,
    "aliases": [
     "שי טרא ליטמן",
     "השקת אלבום",
