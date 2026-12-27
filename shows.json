@@ -1,82 +1,10 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-26T09:52:46+02:00",
+ "updatedAt": "2026-12-27T09:55:49+02:00",
  "timezone": "Asia/Jerusalem",
  "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
  "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
  "shows": [
-  {
-   "id": "2026-12-26-salome-unicorn",
-   "title": "סלומה",
-   "subtitle": "עם אורקה · מופע להקה 360°",
-   "date": "2026-12-26",
-   "monthKey": "2026-12",
-   "venue": "יוניקורן",
-   "city": "פרדס חנה",
-   "region": "north",
-   "category": "music",
-   "headliners": [
-    "סלומה",
-    "אורקה"
-   ],
-   "ticketUrl": "https://bio.link/salomelinkim",
-   "ticketType": "bio",
-   "ticketLabel": "כרטיסים בביו",
-   "instagramHandle": "salomemusica_",
-   "storyUrl": "https://www.instagram.com/reel/DhUpeghsadd/",
-   "source": "post",
-   "addedAt": "2026-12-18T20:00:00+02:00",
-   "isNew": false,
-   "aliases": [
-    "ביוניקורן",
-    "פרדס חנה כרכור"
-   ],
-   "doorsTime": "20:00",
-   "participants": [
-    "מעיין דוארי",
-    "נימשי",
-    "מעיין שטיין"
-   ],
-   "note": "מופע להקה עם אורחת אורקה ואורח מיוחד סודי · כרטיסים בביו"
-  },
-  {
-   "id": "2026-12-26-nitzotzot-jane-bordeaux",
-   "title": "ג׳יין בורדו — פסטיבל ניצוצות",
-   "subtitle": "מופע הסגירה של הפסטיבל · לפניו שרי מלמד, דני שו ומתן גנדלמן",
-   "date": "2026-12-26",
-   "monthKey": "2026-12",
-   "doorsTime": "18:00",
-   "showTime": "21:00",
-   "venue": "מרכז ענב לתרבות",
-   "address": "אבן גבירול 71, תל אביב",
-   "city": "תל אביב",
-   "region": "tlv",
-   "category": "music",
-   "headliners": [
-    "ג׳יין בורדו"
-   ],
-   "participantsLabel": "עוד באותו ערב",
-   "participants": [
-    "שרי מלמד",
-    "דני שו",
-    "מתן גנדלמן"
-   ],
-   "priceText": "₪65 ליום · ₪45 בדיגיתל",
-   "priceMin": 45,
-   "note": "הפסטיבל 24–26.12 · כרטיס אחד לכל מופעי היום · שבת מ־18:00, ג׳יין בורדו ב־21:00 באולם",
-   "ticketUrl": "https://www.enavtlv.co.il/events/%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c-%d7%a0%d7%99%d7%a6%d7%95%d7%a6%d7%95%d7%aa-%d7%9e%d7%95%d7%a4%d7%a2%d7%99-%d7%a9%d7%91%d7%aa-26-12/",
-   "ticketType": "ticket",
-   "instagramHandle": "jb_band",
-   "storyUrl": "https://www.instagram.com/p/Dg5Fa_mgpE8/",
-   "source": "post",
-   "addedAt": "2026-12-21T09:57:23+02:00",
-   "isNew": false,
-   "aliases": [
-    "ניצוצות",
-    "מרכז ענב",
-    "דורון טלמון"
-   ]
-  },
   {
    "id": "2026-12-28-pas-de-deux",
    "title": "PAS DE DEUX",
@@ -131,6 +59,51 @@
    "aliases": [
     "Hoodna"
    ]
+  },
+  {
+   "id": "2026-12-28-rona-kenan-barby",
+   "title": "רונה קינן — מופע להקה חדש",
+   "subtitle": "אורחים: שלומי שבן וערן צור · יעל זלינגר בקלידים",
+   "date": "2026-12-28",
+   "monthKey": "2026-12",
+   "showTime": "21:00",
+   "timeText": "21:00 לפי טיקצ׳אק (אגרגטורים אחרים רושמים 20:30 או 22:00)",
+   "venue": "בארבי",
+   "address": "נמל יפו 1, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "music",
+   "headliners": [
+    "רונה קינן"
+   ],
+   "participantsLabel": "אורחים ולהקה",
+   "participants": [
+    "שלומי שבן",
+    "ערן צור",
+    "יעל זלינגר (קלידים)",
+    "ערן ויץ",
+    "אורי קוטנר",
+    "יונדב הלוי",
+    "מעיין דוארי"
+   ],
+   "priceText": "₪120 לראשונים, אחר כך ₪135",
+   "priceMin": 120,
+   "note": "חומרים חדשים לצד שירים מוכרים · יעל זלינגר משתתפת כקלידנית בלהקה",
+   "ticketUrl": "https://live.tickchak.co.il/shows/event/eyjBXwXEL",
+   "ticketType": "ticket",
+   "instagramHandle": "yaelselinger",
+   "source": "web",
+   "sourceText": "נמצא בחיפוש ברשת: טיקצ׳אק ו־cultix, לא באינסטגרם",
+   "aliases": [
+    "רונה קינן",
+    "בארבי",
+    "Barby",
+    "יעל זלינגר",
+    "שלומי שבן",
+    "ערן צור"
+   ],
+   "addedAt": "2026-12-27T09:55:49+02:00",
+   "isNew": true
   },
   {
    "id": "2026-12-30-gon-ben-ari-zulat",
