@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-27T09:55:49+02:00",
+ "updatedAt": "2026-12-28T09:58:41+02:00",
  "timezone": "Asia/Jerusalem",
  "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
  "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
@@ -103,7 +103,7 @@
     "ערן צור"
    ],
    "addedAt": "2026-12-27T09:55:49+02:00",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "2026-12-30-gon-ben-ari-zulat",
@@ -138,7 +138,9 @@
    "storyExpiresAt": "2026-12-20T10:55:00+02:00",
    "source": "story",
    "addedAt": "2026-12-18T20:00:00+02:00",
-   "isNew": false
+   "isNew": false,
+   "status": "low",
+   "statusText": "אזלו הכרטיסים לפי הסטורי 27.12"
   },
   {
    "id": "2026-12-30-tamir-bar-zoa",
@@ -165,6 +167,45 @@
     "סילבסטר",
     "בית ציוני אמריקה"
    ]
+  },
+  {
+   "address": "התחייה פינת הרצל, תל אביב",
+   "aliases": [
+    "לייט נייט",
+    "רון זילברשטיין",
+    "שחר קפלן",
+    "בית רדיקל",
+    "סילבסטר"
+   ],
+   "category": "standup",
+   "city": "תל אביב",
+   "date": "2026-12-31",
+   "doorsTime": "18:30",
+   "headliners": [
+    "רון זילברשטיין"
+   ],
+   "id": "2026-12-31-late-night-radical",
+   "instagramHandle": "shachar_kaplan",
+   "monthKey": "2026-12",
+   "note": "כניסה חינם לחברי רדיקל לפי הפוסט · מחיר לא צוין במקור",
+   "participants": [
+    "שחר קפלן",
+    "הדר חזן",
+    "יאיר בריל",
+    "להקת ג׳אז בלייב"
+   ],
+   "participantsLabel": "עם",
+   "region": "tlv",
+   "showTime": "19:00",
+   "source": "post",
+   "storyUrl": "https://www.instagram.com/p/DhchOhWN7Ov/",
+   "subtitle": "מהדורת סוף שנה עם רון זילברשטיין",
+   "ticketType": "ticket",
+   "ticketUrl": "https://radical.org.il/product/late-night-2/",
+   "title": "לייט נייט",
+   "venue": "בית רדיקל",
+   "addedAt": "2026-12-28T09:58:41+02:00",
+   "isNew": true
   },
   {
    "id": "2026-12-31-tamir-bar-rishon",
@@ -428,6 +469,43 @@
    ]
   },
   {
+   "address": "קינג ג׳ורג׳ 48, תל אביב",
+   "aliases": [
+    "סטנדאפ ובניו",
+    "יובל וינר",
+    "האוזן",
+    "OZEN"
+   ],
+   "category": "standup",
+   "city": "תל אביב",
+   "date": "2027-01-05",
+   "headliners": [
+    "יובל וינר"
+   ],
+   "id": "2027-01-05-standup-uvanav-ozen",
+   "instagramHandle": "yuval_vainer8",
+   "monthKey": "2027-01",
+   "note": "מדבקת כרטיסים בסטורי, היעד לא נחשף · מחיר לא צוין בפוסטר",
+   "participants": [
+    "טל ראשון",
+    "נועם אונגר",
+    "לאה לב",
+    "סהר חי",
+    "אביעד לוטבק",
+    "הפתעות נוספות"
+   ],
+   "participantsLabel": "בהשתתפות",
+   "region": "tlv",
+   "showTime": "20:00",
+   "source": "story",
+   "storyUrl": "https://www.instagram.com/stories/yuval_vainer8/4061316008431411600",
+   "subtitle": "בהנחיית יובל וינר",
+   "title": "סטנדאפ ובניו",
+   "venue": "האוזן (OZEN)",
+   "addedAt": "2026-12-28T09:58:41+02:00",
+   "isNew": true
+  },
+  {
    "id": "2027-01-05-talya-danzig-mazkeka",
    "title": "טליה דנציג",
    "subtitle": "מופע סולו",
@@ -572,6 +650,41 @@
     "שיר וגיתית",
     "המשולש"
    ]
+  },
+  {
+   "id": "2027-01-07-amir-lev-salome-jerusalem",
+   "title": "עמיר לב — מופע חדש",
+   "subtitle": "סלומה בהרכב המלווה, בשירה ובכלי הקשה · פסטיבל ״אורות גבוהים״",
+   "date": "2027-01-07",
+   "monthKey": "2027-01",
+   "showTime": "22:30",
+   "venue": "הספרייה הלאומית",
+   "city": "ירושלים",
+   "region": "jerusalem",
+   "category": "music",
+   "headliners": [
+    "עמיר לב"
+   ],
+   "participantsLabel": "בהרכב",
+   "participants": [
+    "סלומה (שירה וכלי הקשה)"
+   ],
+   "priceText": "₪85–105",
+   "priceMin": 85,
+   "note": "סלומה משתתפת כחלק מהרכב סיבוב ההופעות",
+   "ticketUrl": "https://muzi.co.il/event/%d7%a2%d7%9e%d7%99%d7%a8-%d7%9c%d7%91-%d7%91%d7%9e%d7%95%d7%a4%d7%a2-%d7%97%d7%93%d7%a9/",
+   "ticketType": "ticket",
+   "instagramHandle": "salomemusica_",
+   "source": "web",
+   "sourceText": "נמצא בחיפוש ברשת: muzi ובלוג יובל אראל, לא באינסטגרם",
+   "aliases": [
+    "עמיר לב",
+    "סלומה",
+    "הספרייה הלאומית",
+    "אורות גבוהים"
+   ],
+   "addedAt": "2026-12-28T09:58:41+02:00",
+   "isNew": true
   },
   {
    "id": "2027-01-12-zelda-rave-sapir",
@@ -739,12 +852,42 @@
    "storyExpiresAt": "2026-12-22T02:14:46+02:00"
   },
   {
+   "address": "רבנו תם 7, תל אביב",
+   "aliases": [
+    "הומואים ולסביות",
+    "שיר ראובן",
+    "אלעד בר נוי",
+    "המשולש",
+    "גיל ההתבגרות"
+   ],
+   "category": "standup",
+   "city": "תל אביב",
+   "date": "2027-01-18",
+   "headliners": [
+    "שיר ראובן",
+    "אלעד בר־נוי"
+   ],
+   "id": "2027-01-18-homoim-lesbiot-meshulash",
+   "instagramHandle": "shireuven",
+   "monthKey": "2027-01",
+   "note": "כרטיסים בסטורי ובביו לפי הפוסט · מחיר לא צוין במקור",
+   "region": "tlv",
+   "showTime": "20:00",
+   "source": "post",
+   "storyUrl": "https://www.instagram.com/p/Dhc3Z9KxU4-/",
+   "subtitle": "בנושא גיל ההתבגרות · שיר ראובן מול אלעד בר־נוי",
+   "title": "הומואים ולסביות מסרבים להיות אויבות",
+   "venue": "תיאטרון המשולש",
+   "addedAt": "2026-12-28T09:58:41+02:00",
+   "isNew": true
+  },
+  {
    "id": "2027-01-21-al-sfat-hayareach-avi-chai",
    "title": "על שפת הירח",
    "subtitle": "מחווה לשירת זלדה · גון בן ארי וסלומה",
    "date": "2027-01-21",
    "monthKey": "2027-01",
-   "timeText": "שעה לא צוינה במקור",
+   "timeText": "20:00–22:30",
    "venue": "חצר בית אבי חי",
    "city": "ירושלים",
    "region": "jerusalem",
@@ -762,9 +905,8 @@
    ],
    "priceText": "₪40",
    "priceMin": 40,
-   "note": "פרשנות אלקטרונית לשירי זלדה · לא נמצא קישור כרטיסים ישיר, הקישור לכתבת מעריב",
-   "ticketUrl": "https://www.maariv.co.il/culture/music/article-1400968",
-   "ticketLabel": "לכתבה במעריב",
+   "note": "פרשנות אלקטרונית לשירי זלדה · שעה ועמוד אירוע רשמי הושלמו 28.12 מבית אבי חי",
+   "ticketUrl": "https://www.bac.org.il/events/?eventID=26473",
    "instagramHandle": "gonbenari",
    "source": "web",
    "sourceText": "נמצא בחיפוש ברשת: מעריב, תוכנית ינואר בבית אבי חי",
@@ -774,7 +916,9 @@
     "על שפת הירח",
     "זלדה",
     "בית אבי חי"
-   ]
+   ],
+   "showTime": "20:00",
+   "ticketType": "ticket"
   },
   {
    "id": "2027-01-21-ofna-unplugged",
