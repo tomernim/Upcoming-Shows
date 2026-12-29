@@ -1,110 +1,10 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-28T09:58:41+02:00",
+ "updatedAt": "2026-12-29T09:57:14+02:00",
  "timezone": "Asia/Jerusalem",
  "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
  "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
  "shows": [
-  {
-   "id": "2026-12-28-pas-de-deux",
-   "title": "PAS DE DEUX",
-   "titleDir": "ltr",
-   "subtitle": "של חני סירקיס (שיתף עמרי בר)",
-   "date": "2026-12-28",
-   "monthKey": "2026-12",
-   "locationText": "שעה ומיקום לא צוינו בסטורי",
-   "category": "dance",
-   "headliners": [
-    "חני סירקיס"
-   ],
-   "status": "low",
-   "statusText": "כרטיסים אחרונים · 27.12 אזל",
-   "note": "תאריכים נוספים ב־3–5 בפברואר",
-   "instagramHandle": "itsabear",
-   "storyUrl": "https://www.instagram.com/stories/itsabear/4054193597038248445",
-   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
-   "source": "story",
-   "addedAt": "2026-12-18T20:00:00+02:00",
-   "isNew": false,
-   "aliases": [
-    "עמרי בר"
-   ]
-  },
-  {
-   "id": "2026-12-28-tzhok-betzintzenet",
-   "title": "״צחוק בצנצנת״",
-   "subtitle": "מרתון סטנדאפ",
-   "date": "2026-12-28",
-   "monthKey": "2026-12",
-   "doorsTime": "21:00",
-   "venue": "הודנא",
-   "city": "תל אביב",
-   "region": "tlv",
-   "category": "standup",
-   "participantsLabel": "עם",
-   "participants": [
-    "אביעד לוטבק",
-    "הילה גבאי",
-    "דור כאהן",
-    "מיכאל זילבר",
-    "סהר חי"
-   ],
-   "instagramHandle": "dorkahn",
-   "storyUrl": "https://www.instagram.com/stories/dorkahn/4054137767816657835",
-   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
-   "source": "story",
-   "note": "הקישור לכרטיסים לא הופיע בסטורי",
-   "addedAt": "2026-12-18T20:00:00+02:00",
-   "isNew": false,
-   "aliases": [
-    "Hoodna"
-   ]
-  },
-  {
-   "id": "2026-12-28-rona-kenan-barby",
-   "title": "רונה קינן — מופע להקה חדש",
-   "subtitle": "אורחים: שלומי שבן וערן צור · יעל זלינגר בקלידים",
-   "date": "2026-12-28",
-   "monthKey": "2026-12",
-   "showTime": "21:00",
-   "timeText": "21:00 לפי טיקצ׳אק (אגרגטורים אחרים רושמים 20:30 או 22:00)",
-   "venue": "בארבי",
-   "address": "נמל יפו 1, תל אביב",
-   "city": "תל אביב",
-   "region": "tlv",
-   "category": "music",
-   "headliners": [
-    "רונה קינן"
-   ],
-   "participantsLabel": "אורחים ולהקה",
-   "participants": [
-    "שלומי שבן",
-    "ערן צור",
-    "יעל זלינגר (קלידים)",
-    "ערן ויץ",
-    "אורי קוטנר",
-    "יונדב הלוי",
-    "מעיין דוארי"
-   ],
-   "priceText": "₪120 לראשונים, אחר כך ₪135",
-   "priceMin": 120,
-   "note": "חומרים חדשים לצד שירים מוכרים · יעל זלינגר משתתפת כקלידנית בלהקה",
-   "ticketUrl": "https://live.tickchak.co.il/shows/event/eyjBXwXEL",
-   "ticketType": "ticket",
-   "instagramHandle": "yaelselinger",
-   "source": "web",
-   "sourceText": "נמצא בחיפוש ברשת: טיקצ׳אק ו־cultix, לא באינסטגרם",
-   "aliases": [
-    "רונה קינן",
-    "בארבי",
-    "Barby",
-    "יעל זלינגר",
-    "שלומי שבן",
-    "ערן צור"
-   ],
-   "addedAt": "2026-12-27T09:55:49+02:00",
-   "isNew": false
-  },
   {
    "id": "2026-12-30-gon-ben-ari-zulat",
    "title": "גון בן ארי ומקהלת זולת",
@@ -205,7 +105,7 @@
    "title": "לייט נייט",
    "venue": "בית רדיקל",
    "addedAt": "2026-12-28T09:58:41+02:00",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "2026-12-31-tamir-bar-rishon",
@@ -503,7 +403,7 @@
    "title": "סטנדאפ ובניו",
    "venue": "האוזן (OZEN)",
    "addedAt": "2026-12-28T09:58:41+02:00",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "2027-01-05-talya-danzig-mazkeka",
@@ -524,7 +424,7 @@
    ],
    "priceText": "₪60–70",
    "priceMin": 60,
-   "ticketUrl": "https://mazkeka.com/en/event/4961/",
+   "ticketUrl": "https://mazkeka.com/event/4959/",
    "ticketType": "ticket",
    "instagramHandle": "talyadanzig",
    "source": "web",
@@ -684,7 +584,7 @@
     "אורות גבוהים"
    ],
    "addedAt": "2026-12-28T09:58:41+02:00",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "2027-01-12-zelda-rave-sapir",
@@ -879,7 +779,7 @@
    "title": "הומואים ולסביות מסרבים להיות אויבות",
    "venue": "תיאטרון המשולש",
    "addedAt": "2026-12-28T09:58:41+02:00",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "2027-01-21-al-sfat-hayareach-avi-chai",
