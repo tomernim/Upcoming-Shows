@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-29T09:57:14+02:00",
+ "updatedAt": "2026-12-30T09:55:37+02:00",
  "timezone": "Asia/Jerusalem",
  "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
  "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
@@ -134,6 +134,36 @@
    ]
   },
   {
+   "id": "2026-12-31-niv-klil-hahoresh-pele",
+   "title": "ניב כליל החורש",
+   "subtitle": "ליל צלילות ותפילות · סילבסטר",
+   "date": "2026-12-31",
+   "monthKey": "2026-12",
+   "doorsTime": "20:00",
+   "showTime": "21:00",
+   "venue": "פלא",
+   "address": "הרצל 39, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "music",
+   "headliners": [
+    "ניב כליל החורש"
+   ],
+   "priceText": "₪70",
+   "priceMin": 70,
+   "note": "כרטיסים במדבקה בסטורי, היעד לא נחשף",
+   "instagramHandle": "hanoch.daum",
+   "storyUrl": "https://www.instagram.com/stories/hanoch.daum/4062857650711591941",
+   "source": "story",
+   "aliases": [
+    "ניב כליל החורש",
+    "פלא",
+    "סילבסטר"
+   ],
+   "addedAt": "2026-12-30T09:55:37+02:00",
+   "isNew": true
+  },
+  {
    "id": "2026-12-31-nunu-eilat",
    "title": "נונו — 5 שנות קריירה",
    "subtitle": "פסטיבל הפסנתר, אורחת: עלמה גוב",
@@ -192,12 +222,43 @@
    ]
   },
   {
+   "id": "2026-12-31-montage-cameri-ad-hatzot",
+   "title": "עד חצות או לעולם לא",
+   "subtitle": "פסטיבל מונטאז׳ 2 · ערב סילבסטר בקאמרי",
+   "date": "2026-12-31",
+   "monthKey": "2026-12",
+   "showTime": "22:00",
+   "venue": "תיאטרון הקאמרי",
+   "address": "שדרות שאול המלך 19, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "theatre",
+   "headliners": [
+    "עומר היקרי"
+   ],
+   "participantsLabel": "עם",
+   "participants": [
+    "שחקני הקאמרי"
+   ],
+   "note": "מונולוגים לסגירת השנה · כרטיסים במדבקה בסטורי, היעד לא נחשף · מחיר לא צוין במקור",
+   "instagramHandle": "omerhikri",
+   "storyUrl": "https://www.instagram.com/stories/omerhikri/4062779777164154836",
+   "source": "story",
+   "aliases": [
+    "מונטאז׳",
+    "קאמרי",
+    "סילבסטר",
+    "עומר היקרי"
+   ],
+   "addedAt": "2026-12-30T09:55:37+02:00",
+   "isNew": true
+  },
+  {
    "id": "2026-12-31-silvester-bar-giyora",
    "title": "ערב סטנדאפ: סילבסטר היה אנטישמי",
    "subtitle": "עם שחר קפלן וגיא אדלר",
    "date": "2026-12-31",
    "monthKey": "2026-12",
-   "showTime": "22:30",
    "venue": "בר גיורא",
    "address": "אבן גבירול 30, תל אביב",
    "city": "תל אביב",
@@ -223,7 +284,10 @@
     "כרמל נצר"
    ],
    "storyExpiresAt": "2026-12-22T06:32:37+02:00",
-   "note": "כרטיסים במדבקה בסטורי · לפי zmrm.co.il, 22:30 היא שעת פתיחת הדלתות וישיבה לפי סדר הגעה"
+   "note": "כרטיסים באתר בר גיורא ובמדבקה בסטורי · 22:30 פתיחת דלתות לפי zmrm, שעת מופע לא צוינה · ישיבה לפי סדר הגעה · 18+",
+   "doorsTime": "22:30",
+   "priceText": "₪50 מכירה מוקדמת",
+   "priceMin": 50
   },
   {
    "id": "2027-01-01-tamir-bar-ramat-gan",
@@ -1002,7 +1066,7 @@
     "עמרי בר",
     "גדי פורטנוי"
    ],
-   "note": "מחיר לא צוין בדף הכרטיסים שנבדק",
+   "note": "מחיר לפי אתר הגריי, נבדק 30.12",
    "ticketUrl": "https://grayclub.co.il/event/626/22958/",
    "ticketType": "ticket",
    "instagramHandle": "tomer_fish",
@@ -1014,7 +1078,47 @@
     "לילה תומר",
     "תומר פישמן",
     "גריי"
-   ]
+   ],
+   "priceText": "₪99",
+   "priceMin": 99
+  },
+  {
+   "id": "2027-02-10-hastandapistim-tzavta",
+   "title": "הסטנדאפיסטים בצוותא",
+   "subtitle": "ערב במה פתוחה",
+   "date": "2027-02-10",
+   "monthKey": "2027-02",
+   "venue": "צוותא",
+   "address": "אבן גבירול 30, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "standup",
+   "headliners": [
+    "יובל וינר",
+    "עומר קולי",
+    "מיכאל זילבר"
+   ],
+   "participantsLabel": "עוד בליינאפ",
+   "participants": [
+    "רועי שילה",
+    "כרמל צאיג",
+    "עידו קציר",
+    "יוגב מיכל"
+   ],
+   "note": "שעה ומחיר לא צוינו במקור שנבדק · 18+ · כ־80 דקות",
+   "ticketUrl": "https://www.tzavta.co.il/event/43/",
+   "ticketType": "ticket",
+   "instagramHandle": "yuval_vainer8",
+   "storyUrl": "https://www.instagram.com/stories/yuval_vainer8/4062698995215575525",
+   "source": "story",
+   "aliases": [
+    "הסטנדאפיסטים",
+    "צוותא",
+    "יובל וינר",
+    "מיכאל זילבר"
+   ],
+   "addedAt": "2026-12-30T09:55:37+02:00",
+   "isNew": true
   },
   {
    "id": "2027-02-11-jane-bordeaux-country-night",
@@ -1112,6 +1216,44 @@
     "מזקקה",
     "ירושלים"
    ]
+  },
+  {
+   "id": "2027-02-13-hiphop-israel-festival-gagarin",
+   "title": "היפהופ ישראל: הפסטיבל",
+   "subtitle": "מיכאל סוויסה מתארח · על העמדה אורי שוחט",
+   "date": "2027-02-13",
+   "monthKey": "2027-02",
+   "doorsTime": "20:00",
+   "showTime": "20:00",
+   "timeText": "20:00–23:30",
+   "venue": "גגרין",
+   "address": "דרך קיבוץ גלויות 13, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "music",
+   "headliners": [
+    "מיכאל סוויסה"
+   ],
+   "participantsLabel": "על העמדה",
+   "participants": [
+    "אורי שוחט"
+   ],
+   "priceText": "₪115",
+   "priceMin": 115,
+   "note": "הליינאפ המלא יפורסם בהמשך לפי muzi",
+   "ticketUrl": "https://muzi.co.il/event/%d7%94%d7%99%d7%a4%d7%94%d7%95%d7%a4-%d7%99%d7%a9%d7%a8%d7%90%d7%9c-%d7%94%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c/",
+   "ticketType": "ticket",
+   "instagramHandle": "coolmanswissa",
+   "storyUrl": "https://www.instagram.com/stories/coolmanswissa/4063021776411170555",
+   "source": "story",
+   "aliases": [
+    "היפ הופ ישראל",
+    "גגרין",
+    "מיכאל סוויסה",
+    "סוויסה"
+   ],
+   "addedAt": "2026-12-30T09:55:37+02:00",
+   "isNew": true
   },
   {
    "id": "2027-02-13-michael-zilber-ozen",
