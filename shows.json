@@ -1,73 +1,10 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-30T09:55:37+02:00",
+ "updatedAt": "2026-12-31T09:59:43+02:00",
  "timezone": "Asia/Jerusalem",
  "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
  "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
  "shows": [
-  {
-   "id": "2026-12-30-gon-ben-ari-zulat",
-   "title": "גון בן ארי ומקהלת זולת",
-   "subtitle": "״יוצאים מגדר הרגיל 3״",
-   "date": "2026-12-30",
-   "monthKey": "2026-12",
-   "doorsTime": "20:30",
-   "showTime": "21:00",
-   "venue": "מרכז ברודט לתרבות יהודית",
-   "address": "צייטלין 22, תל אביב",
-   "city": "תל אביב",
-   "region": "tlv",
-   "category": "music",
-   "headliners": [
-    "גון בן ארי",
-    "מקהלת זולת"
-   ],
-   "participantsLabel": "עם",
-   "participants": [
-    "סלומה",
-    "רותם בר אור",
-    "עיליי אשדות"
-   ],
-   "priceText": "₪75 רגיל · ₪50 עם דיגיתל",
-   "priceMin": 50,
-   "priceCheckedAt": "18.12",
-   "ticketUrl": "https://brodt-center.tickchak.co.il/118650",
-   "ticketType": "ticket",
-   "instagramHandle": "gonbenari",
-   "storyUrl": "https://www.instagram.com/stories/gonbenari/4054869222975791297",
-   "storyExpiresAt": "2026-12-20T10:55:00+02:00",
-   "source": "story",
-   "addedAt": "2026-12-18T20:00:00+02:00",
-   "isNew": false,
-   "status": "low",
-   "statusText": "אזלו הכרטיסים לפי הסטורי 27.12"
-  },
-  {
-   "id": "2026-12-30-tamir-bar-zoa",
-   "title": "תמיר בר",
-   "subtitle": "סטנדאפ · מופעי סילבסטר",
-   "date": "2026-12-30",
-   "monthKey": "2026-12",
-   "showTime": "21:00",
-   "venue": "בית ציוני אמריקה",
-   "city": "תל אביב",
-   "region": "tlv",
-   "category": "standup",
-   "headliners": [
-    "תמיר בר"
-   ],
-   "note": "אזלו הכרטיסים לפי הפוסטר (SOLD OUT) · כרטיסים בקומי",
-   "instagramHandle": "tamirbar",
-   "storyUrl": "https://www.instagram.com/p/DhV0CxWo39v/",
-   "source": "post",
-   "addedAt": "2026-12-25T09:56:39+02:00",
-   "isNew": false,
-   "aliases": [
-    "תמיר בר",
-    "סילבסטר",
-    "בית ציוני אמריקה"
-   ]
-  },
   {
    "address": "התחייה פינת הרצל, תל אביב",
    "aliases": [
@@ -161,7 +98,7 @@
     "סילבסטר"
    ],
    "addedAt": "2026-12-30T09:55:37+02:00",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "2026-12-31-nunu-eilat",
@@ -251,7 +188,7 @@
     "עומר היקרי"
    ],
    "addedAt": "2026-12-30T09:55:37+02:00",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "2026-12-31-silvester-bar-giyora",
@@ -449,7 +386,7 @@
    "id": "2027-01-05-standup-uvanav-ozen",
    "instagramHandle": "yuval_vainer8",
    "monthKey": "2027-01",
-   "note": "מדבקת כרטיסים בסטורי, היעד לא נחשף · מחיר לא צוין בפוסטר",
+   "note": "מחיר הושלם מעמוד בסלון · מדבקת כרטיסים בסטורי, היעד לא נחשף",
    "participants": [
     "טל ראשון",
     "נועם אונגר",
@@ -467,7 +404,9 @@
    "title": "סטנדאפ ובניו",
    "venue": "האוזן (OZEN)",
    "addedAt": "2026-12-28T09:58:41+02:00",
-   "isNew": false
+   "isNew": false,
+   "priceMin": 58,
+   "priceText": "₪58"
   },
   {
    "id": "2027-01-05-talya-danzig-mazkeka",
@@ -785,37 +724,6 @@
    ]
   },
   {
-   "id": "2027-01-16-podcast-2000-live",
-   "title": "״פודקאסט 2000 לייב״",
-   "subtitle": "עם דור כאהן וגיא אדלר",
-   "date": "2027-01-16",
-   "monthKey": "2027-01",
-   "venue": "בר גיורא",
-   "city": "תל אביב",
-   "region": "tlv",
-   "category": "podcast",
-   "headliners": [
-    "דור כאהן",
-    "גיא אדלר"
-   ],
-   "priceText": "כרטיס בקופה ₪70",
-   "priceMin": 70,
-   "status": "low",
-   "statusText": "אזל במלאי",
-   "ticketUrl": "https://bar-giyora.co.il/product/pvdkast-2000-lyyb-bbr-gyvra-16-01-2027/",
-   "ticketType": "ticket",
-   "instagramHandle": "dorkahn",
-   "source": "bio",
-   "sourceText": "נמצא בביו של @dorkahn",
-   "addedAt": "2026-12-18T20:00:00+02:00",
-   "isNew": false,
-   "note": "סולד אאוט לפי הפוסטר בסטורי של דור כאהן · שני סוגי הכרטיסים אזלו באתר בר גיורא",
-   "doorsTime": "19:30",
-   "showTime": "20:30",
-   "storyUrl": "https://www.instagram.com/stories/dorkahn/4056905855885127934",
-   "storyExpiresAt": "2026-12-22T02:14:46+02:00"
-  },
-  {
    "address": "רבנו תם 7, תל אביב",
    "aliases": [
     "הומואים ולסביות",
@@ -907,6 +815,37 @@
    "isNew": false
   },
   {
+   "id": "2027-01-21-podcast-2000-live",
+   "title": "״פודקאסט 2000 לייב״",
+   "subtitle": "עם דור כאהן וגיא אדלר",
+   "date": "2027-01-21",
+   "monthKey": "2027-01",
+   "venue": "בר גיורא",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "podcast",
+   "headliners": [
+    "דור כאהן",
+    "גיא אדלר"
+   ],
+   "priceText": "כרטיס בקופה ₪70",
+   "priceMin": 70,
+   "status": "low",
+   "statusText": "אזל במלאי",
+   "ticketUrl": "https://bar-giyora.co.il/product/pvdkast-2000-lyyb-bbr-gyvra-16-01-2027/",
+   "ticketType": "ticket",
+   "instagramHandle": "dorkahn",
+   "source": "story",
+   "sourceText": "נמצא בביו של @dorkahn",
+   "addedAt": "2026-12-18T20:00:00+02:00",
+   "isNew": false,
+   "note": "הלייב זז מ־16.1 ל־21.1 לפי סטורי של דור כאהן ואתר dorkahn.com · הכרטיסים עברו אוטומטית, מי שלא מתאים לו יקבל החזר · עמוד בר גיורא עדיין מציג את התאריך הישן ואזל במלאי",
+   "doorsTime": "19:30",
+   "showTime": "20:30",
+   "storyUrl": "https://www.instagram.com/stories/dorkahn/4063562533766356388",
+   "storyExpiresAt": "2026-12-22T02:14:46+02:00"
+  },
+  {
    "id": "2027-01-21-shay-tra-litman-haifa",
    "title": "שי טרא ליטמן",
    "subtitle": "השקת האלבום ״על תענוג תענש״ · חיפה",
@@ -967,6 +906,37 @@
    "isNew": false
   },
   {
+   "address": "אבן גבירול 30, תל אביב",
+   "aliases": [
+    "שיר ראובן",
+    "לה פמיליה",
+    "צוותא"
+   ],
+   "category": "standup",
+   "city": "תל אביב",
+   "date": "2027-01-26",
+   "headliners": [
+    "שיר ראובן"
+   ],
+   "id": "2027-01-26-shir-reuven-la-familia-tzavta",
+   "instagramHandle": "shireuven",
+   "monthKey": "2027-01",
+   "note": "בסטורי כתבה שבעוד חודש מופיעה עם המופע החדש בצוותא · בעמוד הכרטיסים המופע נקרא ״שיר ראובן סטנדאפ״",
+   "priceMin": 120,
+   "priceText": "₪120–130",
+   "region": "tlv",
+   "showTime": "21:00",
+   "source": "story",
+   "storyUrl": "https://www.instagram.com/stories/shireuven/4063483186375273463",
+   "subtitle": "״לה פמיליה״ · המופע החדש",
+   "ticketType": "ticket",
+   "ticketUrl": "https://tzavta.smarticket.co.il/%D7%A9%D7%99%D7%A8_%D7%A8%D7%90%D7%95%D7%91%D7%9F_%D7%A1%D7%98%D7%A0%D7%93%D7%90%D7%A4",
+   "title": "שיר ראובן",
+   "venue": "צוותא 1",
+   "addedAt": "2026-12-31T09:59:43+02:00",
+   "isNew": true
+  },
+  {
    "id": "2027-02-03-pas-de-deux",
    "title": "PAS DE DEUX",
    "titleDir": "ltr",
@@ -1017,6 +987,41 @@
     "חנוך דאום",
     "גריי יהוד"
    ]
+  },
+  {
+   "address": "אבן גבירול 71, תל אביב",
+   "aliases": [
+    "רוח מן הים",
+    "טליה דנציג",
+    "פסטיבל חשוף",
+    "מרכז ענב"
+   ],
+   "category": "music",
+   "city": "תל אביב",
+   "date": "2027-02-04",
+   "headliners": [
+    "טליה דנציג",
+    "רוני בר הדס",
+    "יובל מנשה",
+    "שרי זק לוי"
+   ],
+   "id": "2027-02-04-ruh-min-hayam-festival-hasuf-enav",
+   "instagramHandle": "talyadanzig",
+   "monthKey": "2027-02",
+   "note": "ערב משותף במסגרת פסטיבל חשוף, 3–6.2 במרכז ענב לתרבות",
+   "priceMin": 89,
+   "priceText": "₪89",
+   "region": "tlv",
+   "showTime": "22:00",
+   "source": "story",
+   "storyUrl": "https://www.instagram.com/stories/talyadanzig/4063525566645922001",
+   "subtitle": "פסטיבל חשוף · טליה דנציג, רוני בר הדס, יובל מנשה ושרי זק לוי",
+   "ticketType": "ticket",
+   "ticketUrl": "https://www.goshow.co.il/event/22566/58587/%D7%97%D7%A9%D7%95%D7%A3-%D7%A8%D7%95%D7%97-%D7%9E%D7%9F-%D7%94%D7%99%D7%9D",
+   "title": "רוח מן הים",
+   "venue": "מרכז ענב לתרבות",
+   "addedAt": "2026-12-31T09:59:43+02:00",
+   "isNew": true
   },
   {
    "id": "2027-02-05-jane-bordeaux-megiddo",
@@ -1118,7 +1123,7 @@
     "מיכאל זילבר"
    ],
    "addedAt": "2026-12-30T09:55:37+02:00",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "2027-02-11-jane-bordeaux-country-night",
@@ -1253,7 +1258,7 @@
     "סוויסה"
    ],
    "addedAt": "2026-12-30T09:55:37+02:00",
-   "isNew": true
+   "isNew": false
   },
   {
    "id": "2027-02-13-michael-zilber-ozen",
