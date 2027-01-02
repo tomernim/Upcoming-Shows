@@ -1,1227 +1,1199 @@
 {
-  "schemaVersion": 1,
-  "updatedAt": "2027-01-01T09:59:00+02:00",
-  "timezone": "Asia/Jerusalem",
-  "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
-  "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
-  "shows": [
-    {
-      "id": "2027-01-01-tamir-bar-ramat-gan",
-      "title": "תמיר בר",
-      "subtitle": "סטנדאפ · מופעי סילבסטר",
-      "date": "2027-01-01",
-      "monthKey": "2027-01",
-      "showTime": "22:00",
-      "venue": "תיאטרון היהלום",
-      "city": "רמת גן",
-      "region": "center",
-      "category": "standup",
-      "headliners": [
-        "תמיר בר"
-      ],
-      "note": "כרטיסים אחרונים לפי הפוסטר · כרטיסים בקומי · מחיר לא צוין בפוסטר",
-      "instagramHandle": "tamirbar",
-      "storyUrl": "https://www.instagram.com/p/DhV0CxWo39v/",
-      "source": "post",
-      "addedAt": "2026-12-25T09:56:39+02:00",
-      "isNew": false,
-      "aliases": [
-        "תמיר בר",
-        "סילבסטר",
-        "תיאטרון היהלום",
-        "רמת גן"
-      ]
-    },
-    {
-      "id": "2027-01-02-tamir-bar-givat-brenner",
-      "title": "תמיר בר",
-      "subtitle": "סטנדאפ · מופעי סילבסטר",
-      "date": "2027-01-02",
-      "monthKey": "2027-01",
-      "showTime": "21:00",
-      "venue": "ברנרוק, גבעת ברנר",
-      "city": "גבעת ברנר",
-      "region": "center",
-      "category": "standup",
-      "headliners": [
-        "תמיר בר"
-      ],
-      "note": "כרטיסים אחרונים לפי הפוסטר · כרטיסים בקומי · מחיר לא צוין בפוסטר",
-      "instagramHandle": "tamirbar",
-      "storyUrl": "https://www.instagram.com/p/DhV0CxWo39v/",
-      "source": "post",
-      "addedAt": "2026-12-25T09:56:39+02:00",
-      "isNew": false,
-      "aliases": [
-        "תמיר בר",
-        "סילבסטר",
-        "גבעת ברנר",
-        "ברנרוק"
-      ]
-    },
-    {
-      "id": "2027-01-02-jane-bordeaux-modin",
-      "title": "ג׳יין בורדו",
-      "subtitle": "סיבוב הופעות",
-      "date": "2027-01-02",
-      "monthKey": "2027-01",
-      "venue": "גריי מודיעין",
-      "city": "מודיעין",
-      "region": "center",
-      "category": "music",
-      "headliners": [
-        "ג׳יין בורדו"
-      ],
-      "instagramHandle": "jb_band",
-      "storyUrl": "https://www.instagram.com/p/DgpCGRiiMxc/",
-      "source": "post",
-      "addedAt": "2026-12-19T12:10:00+02:00",
-      "isNew": false,
-      "aliases": [
-        "ג׳יין בורדו"
-      ],
-      "doorsTime": "19:30",
-      "showTime": "21:30",
-      "priceText": "₪164",
-      "priceMin": 164,
-      "ticketUrl": "https://muzi.co.il/event/%d7%92%d7%99%d7%99%d7%9f-%d7%91%d7%95%d7%a8%d7%93%d7%95-12/",
-      "ticketType": "ticket"
-    },
-    {
-      "id": "2027-01-04-standup-hameutar",
-      "title": "ערב הסטנדאפ המיותר",
-      "subtitle": "ערב #26 · בהנחיית טס השילוני",
-      "date": "2027-01-04",
-      "monthKey": "2027-01",
-      "venue": "כולי עלמא",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "standup",
-      "note": "יום שני פעם בשבועיים בכולי עלמא · כניסה חינם, 18+ · ההרשמה לבמה הפתוחה בלינק בביו",
-      "ticketUrl": "https://forms.gle/WokZ6wbmsqW4x4c88",
-      "ticketType": "registration",
-      "ticketLabel": "הרשמה לבמה הפתוחה",
-      "instagramHandle": "hameyutar",
-      "source": "story",
-      "addedAt": "2026-12-22T09:55:10+02:00",
-      "isNew": false,
-      "aliases": [
-        "המיותר",
-        "קולי עלמה",
-        "Kuli Alma"
-      ],
-      "showTime": "20:00",
-      "participants": [
-        "דור כאהן",
-        "הילה גבאי",
-        "גיא אדלר",
-        "יובל וינר",
-        "אור לוי ברגר",
-        "עמרי זהר",
-        "יעל עצמון",
-        "עומר כהן",
-        "איילה וולשטיין",
-        "מישה צ׳אליק"
-      ],
-      "participantsLabel": "עולים",
-      "priceText": "כניסה חינם (18+)",
-      "priceMin": 0,
-      "storyUrl": "https://www.instagram.com/stories/hameyutar/4064333958597084638"
-    },
-    {
-      "id": "2027-01-04-moedun-ktav-tzavta",
-      "title": "מועדון כתב 68",
-      "subtitle": "ספיישל עושים אמנות · מופע יחיד",
-      "date": "2027-01-04",
-      "monthKey": "2027-01",
-      "doorsTime": "19:30",
-      "showTime": "20:00",
-      "venue": "צוותא",
-      "address": "אבן גבירול 30, תל אביב",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "stage",
-      "headliners": [
-        "שיר ראובן",
-        "אלי ביתאן",
-        "לילך ברנט לשם",
-        "איתמר ארנברג",
-        "אביה פרחי",
-        "אסף אסולין"
-      ],
-      "priceText": "₪85 בהזמנה מראש בלבד",
-      "priceMin": 85,
-      "note": "שיר ראובן VS אלי ביתאן: להמציא או לרפרר · לילך ברנט לשם VS איתמר ארנברג: בוס או לקוח · אביה פרחי VS אסף אסולין: להתכלב או להתמסחר · כרטיסים בביו של שיר ראובן",
-      "instagramHandle": "shireuven",
-      "storyUrl": "https://www.instagram.com/p/DhSdkBkssnd/",
-      "source": "post",
-      "addedAt": "2026-12-24T09:53:16+02:00",
-      "isNew": false,
-      "aliases": [
-        "מועדון כתב",
-        "כתב ארטיסטי",
-        "צוותא"
-      ]
-    },
-    {
-      "address": "קינג ג׳ורג׳ 48, תל אביב",
-      "aliases": [
-        "סטנדאפ ובניו",
-        "יובל וינר",
-        "האוזן",
-        "OZEN"
-      ],
-      "category": "standup",
-      "city": "תל אביב",
-      "date": "2027-01-05",
-      "headliners": [
-        "יובל וינר"
-      ],
-      "id": "2027-01-05-standup-uvanav-ozen",
-      "instagramHandle": "yuval_vainer8",
-      "monthKey": "2027-01",
-      "note": "מחיר הושלם מעמוד בסלון · מדבקת כרטיסים בסטורי, היעד לא נחשף",
-      "participants": [
-        "טל ראשון",
-        "נועם אונגר",
-        "לאה לב",
-        "סהר חי",
-        "אביעד לוטבק",
-        "הפתעות נוספות"
-      ],
-      "participantsLabel": "בהשתתפות",
-      "region": "tlv",
-      "showTime": "20:00",
-      "source": "story",
-      "storyUrl": "https://www.instagram.com/stories/yuval_vainer8/4061316008431411600",
-      "subtitle": "בהנחיית יובל וינר",
-      "title": "סטנדאפ ובניו",
-      "venue": "האוזן (OZEN)",
-      "addedAt": "2026-12-28T09:58:41+02:00",
-      "isNew": false,
-      "priceMin": 58,
-      "priceText": "₪58"
-    },
-    {
-      "id": "2027-01-05-talya-danzig-mazkeka",
-      "title": "טליה דנציג",
-      "subtitle": "מופע סולו",
-      "date": "2027-01-05",
-      "monthKey": "2027-01",
-      "doorsTime": "21:00",
-      "showTime": "21:30",
-      "showTimeLabel": "מופע כ־",
-      "venue": "מזקקה",
-      "address": "שושן 3, ירושלים",
-      "city": "ירושלים",
-      "region": "jerusalem",
-      "category": "music",
-      "headliners": [
-        "טליה דנציג"
-      ],
-      "priceText": "₪60–70",
-      "priceMin": 60,
-      "ticketUrl": "https://mazkeka.com/event/4959/",
-      "ticketType": "ticket",
-      "instagramHandle": "talyadanzig",
-      "source": "web",
-      "sourceText": "נמצא בחיפוש ברשת באתר מזקקה, לא באינסטגרם",
-      "addedAt": "2026-12-19T10:55:00+02:00",
-      "isNew": false,
-      "aliases": [
-        "המזקקה",
-        "Mazkeka"
-      ]
-    },
-    {
-      "id": "2027-01-05-nunu-jerusalem",
-      "title": "נונו — 5 שנות קריירה",
-      "subtitle": "",
-      "date": "2027-01-05",
-      "monthKey": "2027-01",
-      "venue": "צוללת צהובה",
-      "city": "ירושלים",
-      "region": "jerusalem",
-      "category": "music",
-      "headliners": [
-        "נונו"
-      ],
-      "instagramHandle": "nunu.grl",
-      "storyUrl": "https://www.instagram.com/p/Dg95_qLyd7i/",
-      "source": "post",
-      "addedAt": "2026-12-19T12:10:00+02:00",
-      "isNew": false,
-      "aliases": [
-        "נונו — 5 שנות קריירה"
-      ],
-      "doorsTime": "20:30",
-      "showTime": "21:30",
-      "address": "הרכבים 13, ירושלים",
-      "priceText": "₪105",
-      "priceMin": 105,
-      "ticketUrl": "https://basalon.co.il/event/%d7%a0%d7%95%d7%a0%d7%95-%d7%97%d7%95%d7%92%d7%92%d7%aa-5-%d7%a9%d7%a0%d7%95%d7%aa-%d7%a7%d7%a8%d7%99%d7%99%d7%a8%d7%94-%d7%94%d7%a6%d7%95%d7%9c%d7%9c%d7%aa-%d7%94%d7%a6%d7%94%d7%95%d7%91%d7%94/",
-      "ticketType": "ticket"
-    },
-    {
-      "id": "2027-01-06-brainstorm-mehamasach-labamah",
-      "title": "בריינסטורם — מהמסך לבמה!",
-      "subtitle": "אבי ודני לראשונה מול קהל חי",
-      "date": "2027-01-06",
-      "monthKey": "2027-01",
-      "showTime": "19:00",
-      "venue": "עזריאלי שרונה",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "stage",
-      "headliners": [
-        "אבי",
-        "דני"
-      ],
-      "note": "כרטיסים במדבקה בסטורי · מחיר לא צוין בפוסטר",
-      "instagramHandle": "ask__dani",
-      "storyUrl": "https://www.instagram.com/stories/ask__dani/4057230298826497880",
-      "storyExpiresAt": "2026-12-22T12:59:22+02:00",
-      "source": "story",
-      "addedAt": "2026-12-22T09:55:10+02:00",
-      "isNew": false,
-      "aliases": [
-        "בריינסטורם",
-        "מהמסך לבמה",
-        "עזריאלי שרונה"
-      ]
-    },
-    {
-      "id": "2027-01-06-nunu-beersheba",
-      "title": "נונו — 5 שנות קריירה",
-      "subtitle": "",
-      "date": "2027-01-06",
-      "monthKey": "2027-01",
-      "venue": "החלוץ 33",
-      "city": "באר שבע",
-      "region": "south",
-      "category": "music",
-      "headliners": [
-        "נונו"
-      ],
-      "instagramHandle": "nunu.grl",
-      "storyUrl": "https://www.instagram.com/p/Dg95_qLyd7i/",
-      "source": "post",
-      "addedAt": "2026-12-19T12:10:00+02:00",
-      "isNew": false,
-      "aliases": [
-        "נונו — 5 שנות קריירה"
-      ],
-      "doorsTime": "20:30",
-      "showTime": "21:30",
-      "priceText": "₪115–125",
-      "priceMin": 115,
-      "ticketUrl": "https://muzi.co.il/event/%d7%a0%d7%95%d7%a0%d7%95-%d7%97%d7%95%d7%92%d7%92%d7%aa-5-%d7%a9%d7%a0%d7%95%d7%aa-%d7%a7%d7%a8%d7%99%d7%99%d7%a8%d7%94-%d7%91%d7%97%d7%9c%d7%95%d7%a5/",
-      "ticketType": "ticket"
-    },
-    {
-      "id": "2027-01-07-borerot-meshulash",
-      "title": "בוררות",
-      "subtitle": "שיר ראובן וגיתית פישר מחליטות מי צודק בריבים שלכן",
-      "date": "2027-01-07",
-      "monthKey": "2027-01",
-      "showTime": "20:00",
-      "venue": "תיאטרון המשולש",
-      "address": "רבנו תם 7, תל אביב",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "standup",
-      "headliners": [
-        "שיר ראובן",
-        "גיתית פישר"
-      ],
-      "priceText": "₪79",
-      "priceMin": 79,
-      "note": "כרטיסים בלינק בביו ובסטורי · המועד ב־29.12 אזל לפי ogo.co.il",
-      "instagramHandle": "shireuven",
-      "storyUrl": "https://www.instagram.com/p/DhQWd-gx_XP/",
-      "source": "post",
-      "addedAt": "2026-12-23T09:57:01+02:00",
-      "isNew": false,
-      "aliases": [
-        "בוררות",
-        "שיר וגיתית",
-        "המשולש"
-      ]
-    },
-    {
-      "id": "2027-01-07-amir-lev-salome-jerusalem",
-      "title": "עמיר לב — מופע חדש",
-      "subtitle": "סלומה בהרכב המלווה, בשירה ובכלי הקשה · פסטיבל ״אורות גבוהים״",
-      "date": "2027-01-07",
-      "monthKey": "2027-01",
-      "showTime": "22:30",
-      "venue": "הספרייה הלאומית",
-      "city": "ירושלים",
-      "region": "jerusalem",
-      "category": "music",
-      "headliners": [
-        "עמיר לב"
-      ],
-      "participantsLabel": "בהרכב",
-      "participants": [
-        "סלומה (שירה וכלי הקשה)"
-      ],
-      "priceText": "₪85–105",
-      "priceMin": 85,
-      "note": "סלומה משתתפת כחלק מהרכב סיבוב ההופעות",
-      "ticketUrl": "https://muzi.co.il/event/%d7%a2%d7%9e%d7%99%d7%a8-%d7%9c%d7%91-%d7%91%d7%9e%d7%95%d7%a4%d7%a2-%d7%97%d7%93%d7%a9/",
-      "ticketType": "ticket",
-      "instagramHandle": "salomemusica_",
-      "source": "web",
-      "sourceText": "נמצא בחיפוש ברשת: muzi ובלוג יובל אראל, לא באינסטגרם",
-      "aliases": [
-        "עמיר לב",
-        "סלומה",
-        "הספרייה הלאומית",
-        "אורות גבוהים"
-      ],
-      "addedAt": "2026-12-28T09:58:41+02:00",
-      "isNew": false
-    },
-    {
-      "id": "2027-01-12-zelda-rave-sapir",
-      "title": "זלדה רייב — גון בן ארי וסלומה",
-      "subtitle": "במסגרת ״שוטטות בפרס ספיר״ · שירי זלדה במוזיקה אלקטרונית",
-      "date": "2027-01-12",
-      "monthKey": "2027-01",
-      "timeText": "17:00–19:00 חלון האירוע · שעת המפגש לא צוינה",
-      "venue": "בית מפעל הפיס",
-      "address": "הפטמן 3, תל אביב",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "music",
-      "headliners": [
-        "גון בן ארי",
-        "סלומה"
-      ],
-      "priceText": "כניסה ללא עלות",
-      "priceMin": 0,
-      "note": "חלק מהמפגשים מותנים בהרשמה מראש · מספר המקומות מוגבל",
-      "ticketUrl": "https://sapirprize.forms-wizard.online/?_su=1&ref=email",
-      "ticketType": "registration",
-      "ticketLabel": "להרשמה",
-      "instagramHandle": "gonbenari",
-      "source": "web",
-      "sourceText": "נמצא ברשת: הודעת מפעל הפיס ב־nora.co.il",
-      "addedAt": "2026-12-22T09:55:10+02:00",
-      "isNew": false,
-      "aliases": [
-        "זלדה רייב",
-        "פרס ספיר",
-        "שוטטות"
-      ]
-    },
-    {
-      "id": "2027-01-13-nunu-haifa",
-      "title": "נונו — 5 שנות קריירה",
-      "subtitle": "",
-      "date": "2027-01-13",
-      "monthKey": "2027-01",
-      "timeText": "שעה לא צוינה בפוסט",
-      "venue": "זאפה חיפה",
-      "city": "חיפה",
-      "region": "north",
-      "category": "music",
-      "headliners": [
-        "נונו"
-      ],
-      "instagramHandle": "nunu.grl",
-      "storyUrl": "https://www.instagram.com/p/Dg95_qLyd7i/",
-      "source": "post",
-      "addedAt": "2026-12-19T12:10:00+02:00",
-      "isNew": false,
-      "aliases": [
-        "נונו — 5 שנות קריירה"
-      ]
-    },
-    {
-      "id": "2027-01-14-shir-reuven-la-familia",
-      "title": "שיר ראובן",
-      "subtitle": "״לה פמיליה״",
-      "date": "2027-01-14",
-      "monthKey": "2027-01",
-      "showTime": "21:00",
-      "venue": "תאו הרצליה",
-      "address": "וינגייט 168, הרצליה",
-      "city": "הרצליה",
-      "region": "center",
-      "category": "standup",
-      "headliners": [
-        "שיר ראובן"
-      ],
-      "instagramHandle": "shireuven",
-      "storyUrl": "https://www.instagram.com/stories/shireuven/4053423211598170098",
-      "storyExpiresAt": "2026-12-19T21:56:00+02:00",
-      "source": "story",
-      "addedAt": "2026-12-18T20:00:00+02:00",
-      "isNew": false
-    },
-    {
-      "id": "2027-01-14-hanoch-daum-drom-hasharon",
-      "title": "חנוך דאום",
-      "subtitle": "״החיים הם תקופה קשה״ · עם נח",
-      "date": "2027-01-14",
-      "monthKey": "2027-01",
-      "showTime": "21:00",
-      "locationText": "דרום השרון · אולם לא צוין במקור",
-      "city": "דרום השרון",
-      "region": "center",
-      "category": "standup",
-      "headliners": [
-        "חנוך דאום"
-      ],
-      "note": "הוכרז בסטורי; התאריך מאגרגטור, קישור כרטיסים לא נמצא",
-      "instagramHandle": "hanoch.daum",
-      "storyUrl": "https://www.instagram.com/stories/hanoch.daum/4055680888975253823",
-      "storyExpiresAt": "2026-12-20T09:41:00+02:00",
-      "source": "story",
-      "addedAt": "2026-12-20T09:58:31+02:00",
-      "isNew": false,
-      "aliases": [
-        "חנוך דאום",
-        "דרום השרון"
-      ]
-    },
-    {
-      "id": "2027-01-14-lama-lo-lehitabed-radical",
-      "title": "למה לא להתאבד",
-      "subtitle": "ד״ר ג׳רמי פוגל נגד האבסורד",
-      "date": "2027-01-14",
-      "monthKey": "2027-01",
-      "timeText": "סבב א׳ 19:00 · סבב ב׳ 21:00",
-      "venue": "בית רדיקל",
-      "address": "התחייה פינת הרצל, תל אביב",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "stage",
-      "headliners": [
-        "ד״ר ג׳רמי פוגל"
-      ],
-      "note": "שתי הרצאות: שופנהאואר וקאמי · דור כאהן שיתף את הפוסטר בסטורי · מחיר לא צוין בפוסטר",
-      "ticketUrl": "https://radical.org.il/product/why-not-commit-suicide/",
-      "ticketType": "ticket",
-      "instagramHandle": "dorkahn",
-      "storyUrl": "https://www.instagram.com/stories/dorkahn/4057874162301447135",
-      "storyExpiresAt": "2026-12-23T10:18:37+02:00",
-      "source": "story",
-      "addedAt": "2026-12-23T09:57:01+02:00",
-      "isNew": false,
-      "aliases": [
-        "למה לא להתאבד",
-        "ג׳רמי פוגל",
-        "בית רדיקל"
-      ]
-    },
-    {
-      "address": "רבנו תם 7, תל אביב",
-      "aliases": [
-        "הומואים ולסביות",
-        "שיר ראובן",
-        "אלעד בר נוי",
-        "המשולש",
-        "גיל ההתבגרות"
-      ],
-      "category": "standup",
-      "city": "תל אביב",
-      "date": "2027-01-18",
-      "headliners": [
-        "שיר ראובן",
-        "אלעד בר־נוי"
-      ],
-      "id": "2027-01-18-homoim-lesbiot-meshulash",
-      "instagramHandle": "shireuven",
-      "monthKey": "2027-01",
-      "note": "כרטיסים בסטורי ובביו לפי הפוסט · מחיר לא צוין במקור",
-      "region": "tlv",
-      "showTime": "20:00",
-      "source": "post",
-      "storyUrl": "https://www.instagram.com/p/Dhc3Z9KxU4-/",
-      "subtitle": "בנושא גיל ההתבגרות · שיר ראובן מול אלעד בר־נוי",
-      "title": "הומואים ולסביות מסרבים להיות אויבות",
-      "venue": "תיאטרון המשולש",
-      "addedAt": "2026-12-28T09:58:41+02:00",
-      "isNew": false
-    },
-    {
-      "id": "2027-01-19-talya-danzig-ashan-hazman",
-      "title": "טליה דנציג",
-      "subtitle": "מופע סולו",
-      "date": "2027-01-19",
-      "monthKey": "2027-01",
-      "timeText": "שעה לא צוינה בפוסטר",
-      "venue": "עשן הזמן",
-      "city": "באר שבע",
-      "region": "south",
-      "category": "music",
-      "headliners": [
-        "טליה דנציג"
-      ],
-      "note": "שעה ומחיר לא צוינו בפוסטר · לא נמצא קישור כרטיסים בחיפוש רשת",
-      "instagramHandle": "talyadanzig",
-      "storyUrl": "https://www.instagram.com/stories/talyadanzig/4064318504749653580",
-      "source": "story",
-      "addedAt": "2027-01-01T09:59:00+02:00",
-      "isNew": true,
-      "aliases": [
-        "טליה דנציג",
-        "עשן הזמן",
-        "באר שבע"
-      ]
-    },
-    {
-      "id": "2027-01-21-al-sfat-hayareach-avi-chai",
-      "title": "על שפת הירח",
-      "subtitle": "מחווה לשירת זלדה · גון בן ארי וסלומה",
-      "date": "2027-01-21",
-      "monthKey": "2027-01",
-      "timeText": "20:00–22:30",
-      "venue": "חצר בית אבי חי",
-      "city": "ירושלים",
-      "region": "jerusalem",
-      "category": "music",
-      "headliners": [
-        "גון בן ארי",
-        "סלומה"
-      ],
-      "participantsLabel": "עוד משתתפים",
-      "participants": [
-        "עודד כרמלי",
-        "שחר מריו מרדכי",
-        "אודיה רוזנק",
-        "בתאל קולמן"
-      ],
-      "priceText": "₪40",
-      "priceMin": 40,
-      "note": "פרשנות אלקטרונית לשירי זלדה · שעה ועמוד אירוע רשמי הושלמו 28.12 מבית אבי חי",
-      "ticketUrl": "https://www.bac.org.il/events/?eventID=26473",
-      "instagramHandle": "gonbenari",
-      "source": "web",
-      "sourceText": "נמצא בחיפוש ברשת: מעריב, תוכנית ינואר בבית אבי חי",
-      "addedAt": "2026-12-23T09:57:01+02:00",
-      "isNew": false,
-      "aliases": [
-        "על שפת הירח",
-        "זלדה",
-        "בית אבי חי"
-      ],
-      "showTime": "20:00",
-      "ticketType": "ticket"
-    },
-    {
-      "id": "2027-01-21-ofna-unplugged",
-      "title": "״אופנה אנפלגד״",
-      "date": "2027-01-21",
-      "monthKey": "2027-01",
-      "showTime": "20:00",
-      "venue": "לבונטין 7",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "music",
-      "participantsLabel": "אורח מיוחד",
-      "participants": [
-        "מיכאל סוויסה"
-      ],
-      "instagramHandle": "coolmanswissa",
-      "storyUrl": "https://www.instagram.com/stories/coolmanswissa/4054211406760032947",
-      "storyExpiresAt": "2026-12-19T21:56:00+02:00",
-      "source": "story",
-      "note": "הקישור לכרטיסים לא הופיע בסטורי",
-      "addedAt": "2026-12-18T20:00:00+02:00",
-      "isNew": false
-    },
-    {
-      "id": "2027-01-21-podcast-2000-live",
-      "title": "״פודקאסט 2000 לייב״",
-      "subtitle": "עם דור כאהן וגיא אדלר",
-      "date": "2027-01-21",
-      "monthKey": "2027-01",
-      "venue": "בר גיורא",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "podcast",
-      "headliners": [
-        "דור כאהן",
-        "גיא אדלר"
-      ],
-      "priceText": "כרטיס בקופה ₪70",
-      "priceMin": 70,
-      "status": "low",
-      "statusText": "אזל במלאי",
-      "ticketUrl": "https://bar-giyora.co.il/product/pvdkast-2000-lyyb-bbr-gyvra-16-01-2027/",
-      "ticketType": "ticket",
-      "instagramHandle": "dorkahn",
-      "source": "story",
-      "sourceText": "נמצא בביו של @dorkahn",
-      "addedAt": "2026-12-18T20:00:00+02:00",
-      "isNew": false,
-      "note": "הלייב זז מ־16.1 ל־21.1 לפי סטורי של דור כאהן ואתר dorkahn.com · הכרטיסים עברו אוטומטית, מי שלא מתאים לו יקבל החזר · עמוד בר גיורא עדיין מציג את התאריך הישן ואזל במלאי",
-      "doorsTime": "19:30",
-      "showTime": "20:30",
-      "storyUrl": "https://www.instagram.com/stories/dorkahn/4063562533766356388",
-      "storyExpiresAt": "2026-12-22T02:14:46+02:00"
-    },
-    {
-      "id": "2027-01-21-shay-tra-litman-haifa",
-      "title": "שי טרא ליטמן",
-      "subtitle": "השקת האלבום ״על תענוג תענש״ · חיפה",
-      "date": "2027-01-21",
-      "monthKey": "2027-01",
-      "doorsTime": "20:00",
-      "showTime": "21:00",
-      "venue": "סינמה רשת",
-      "address": "הרצל 46, חיפה",
-      "city": "חיפה",
-      "region": "north",
-      "category": "music",
-      "headliners": [
-        "שי טרא ליטמן"
-      ],
-      "priceText": "₪70 מכירה מוקדמת",
-      "priceMin": 70,
-      "note": "מעט כרטיסים לפי הפוסט · אורחים יפורסמו בהמשך",
-      "ticketUrl": "https://tickchak.co.il/119715?ref=nwc",
-      "ticketType": "ticket",
-      "instagramHandle": "shaytralitman",
-      "storyUrl": "https://www.instagram.com/p/DhU8unMILjk/",
-      "source": "post",
-      "addedAt": "2026-12-25T09:56:39+02:00",
-      "isNew": false,
-      "aliases": [
-        "שי טרא ליטמן",
-        "השקת אלבום",
-        "סינמה רשת",
-        "חיפה"
-      ]
-    },
-    {
-      "id": "2027-01-23-festiguy-23-uptown",
-      "title": "פסטיגיא 23 — FESTIGUY",
-      "subtitle": "מסיבת הנצחה · אופן בר · כל הרווחים לקרן הנצחה לזכרו של גיא בזק ז״ל",
-      "date": "2027-01-23",
-      "monthKey": "2027-01",
-      "doorsTime": "16:00",
-      "venue": "UpTown Music Club",
-      "address": "פארק עתידים, בניין 8, קומה 1-, תל אביב",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "music",
-      "headliners": [
-        "Rising Dust",
-        "Libaax",
-        "Eran Gordon",
-        "Tomer Kaganas"
-      ],
-      "priceText": "₪120",
-      "priceMin": 120,
-      "note": "אירוע בעמידה · פרטים הושלמו מ־to-mix ו־muzi",
-      "ticketUrl": "https://www.to-mix.co.il/product/festiguy",
-      "ticketType": "ticket",
-      "instagramHandle": "hanoch.daum",
-      "storyUrl": "https://www.instagram.com/stories/hanoch.daum/4064205766807345737",
-      "source": "story",
-      "addedAt": "2027-01-01T09:59:00+02:00",
-      "isNew": true,
-      "aliases": [
-        "FESTIGUY",
-        "פסטיגיא",
-        "Rising Dust",
-        "UpTown"
-      ]
-    },
-    {
-      "id": "2027-01-23-eleanor-network-star",
-      "title": "אלינור כוכבת רשת",
-      "subtitle": "״משביעים את התדרים״",
-      "date": "2027-01-23",
-      "monthKey": "2027-01",
-      "doorsTime": "20:00",
-      "showTime": "21:00",
-      "venue": "אולם סלע, היכל התרבות",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "stage",
-      "headliners": [
-        "אלינור כוכבת רשת"
-      ],
-      "priceText": "₪85–95",
-      "priceMin": 85,
-      "priceCheckedAt": "18.12",
-      "ticketUrl": "https://tickchak.co.il/118653",
-      "ticketType": "ticket",
-      "instagramHandle": "eleanor_network_star__",
-      "storyUrl": "https://www.instagram.com/stories/eleanor_network_star__/4053683528836198266",
-      "storyExpiresAt": "2026-12-19T21:56:00+02:00",
-      "source": "story",
-      "addedAt": "2026-12-18T20:00:00+02:00",
-      "isNew": false
-    },
-    {
-      "address": "אבן גבירול 30, תל אביב",
-      "aliases": [
-        "שיר ראובן",
-        "לה פמיליה",
-        "צוותא"
-      ],
-      "category": "standup",
-      "city": "תל אביב",
-      "date": "2027-01-26",
-      "headliners": [
-        "שיר ראובן"
-      ],
-      "id": "2027-01-26-shir-reuven-la-familia-tzavta",
-      "instagramHandle": "shireuven",
-      "monthKey": "2027-01",
-      "note": "בסטורי כתבה שבעוד חודש מופיעה עם המופע החדש בצוותא · בעמוד הכרטיסים המופע נקרא ״שיר ראובן סטנדאפ״",
-      "priceMin": 120,
-      "priceText": "₪120–130",
-      "region": "tlv",
-      "showTime": "21:00",
-      "source": "story",
-      "storyUrl": "https://www.instagram.com/stories/shireuven/4063483186375273463",
-      "subtitle": "״לה פמיליה״ · המופע החדש",
-      "ticketType": "ticket",
-      "ticketUrl": "https://tzavta.smarticket.co.il/%D7%A9%D7%99%D7%A8_%D7%A8%D7%90%D7%95%D7%91%D7%9F_%D7%A1%D7%98%D7%A0%D7%93%D7%90%D7%A4",
-      "title": "שיר ראובן",
-      "venue": "צוותא 1",
-      "addedAt": "2026-12-31T09:59:43+02:00",
-      "isNew": false
-    },
-    {
-      "id": "2027-01-28-talya-danzig-harechem-mitzpe-ramon",
-      "title": "טליה דנציג",
-      "subtitle": "מופע סולו",
-      "date": "2027-01-28",
-      "monthKey": "2027-01",
-      "timeText": "שעה לא צוינה בפוסטר",
-      "venue": "הרחם",
-      "city": "מצפה רמון",
-      "region": "south",
-      "category": "music",
-      "headliners": [
-        "טליה דנציג"
-      ],
-      "note": "שעה ומחיר לא צוינו בפוסטר · לא נמצא קישור כרטיסים בחיפוש רשת",
-      "instagramHandle": "talyadanzig",
-      "storyUrl": "https://www.instagram.com/stories/talyadanzig/4064318504749653580",
-      "source": "story",
-      "addedAt": "2027-01-01T09:59:00+02:00",
-      "isNew": true,
-      "aliases": [
-        "טליה דנציג",
-        "הרחם",
-        "מצפה רמון"
-      ]
-    },
-    {
-      "id": "2027-02-03-hanoch-daum-yehud",
-      "title": "חנוך דאום",
-      "subtitle": "״החיים הם תקופה קשה״ · עם נח",
-      "date": "2027-02-03",
-      "monthKey": "2027-02",
-      "doorsTime": "19:30",
-      "showTime": "21:30",
-      "venue": "מועדון הגריי",
-      "city": "יהוד",
-      "region": "center",
-      "category": "standup",
-      "headliners": [
-        "חנוך דאום"
-      ],
-      "ticketUrl": "https://grayclub.co.il/event/200/22837/",
-      "ticketType": "ticket",
-      "instagramHandle": "hanoch.daum",
-      "storyUrl": "https://www.instagram.com/stories/hanoch.daum/4055680888975253823",
-      "storyExpiresAt": "2026-12-20T09:41:00+02:00",
-      "source": "story",
-      "addedAt": "2026-12-20T09:58:31+02:00",
-      "isNew": false,
-      "aliases": [
-        "חנוך דאום",
-        "גריי יהוד"
-      ]
-    },
-    {
-      "id": "2027-02-03-pas-de-deux",
-      "title": "PAS DE DEUX",
-      "titleDir": "ltr",
-      "subtitle": "של חני סירקיס, תאריכים נוספים",
-      "date": "2027-02-03",
-      "endDate": "2027-02-05",
-      "monthKey": "2027-02",
-      "locationText": "שעה ומיקום לא צוינו בסטורי",
-      "category": "dance",
-      "headliners": [
-        "חני סירקיס"
-      ],
-      "note": "שיתף עמרי בר",
-      "instagramHandle": "itsabear",
-      "storyUrl": "https://www.instagram.com/stories/itsabear/4054193597038248445",
-      "storyExpiresAt": "2026-12-19T21:56:00+02:00",
-      "source": "story",
-      "addedAt": "2026-12-18T20:00:00+02:00",
-      "isNew": false,
-      "aliases": [
-        "עמרי בר"
-      ]
-    },
-    {
-      "address": "אבן גבירול 71, תל אביב",
-      "aliases": [
-        "רוח מן הים",
-        "טליה דנציג",
-        "פסטיבל חשוף",
-        "מרכז ענב"
-      ],
-      "category": "music",
-      "city": "תל אביב",
-      "date": "2027-02-04",
-      "headliners": [
-        "טליה דנציג",
-        "רוני בר הדס",
-        "יובל מנשה",
-        "שרי זק לוי"
-      ],
-      "id": "2027-02-04-ruh-min-hayam-festival-hasuf-enav",
-      "instagramHandle": "talyadanzig",
-      "monthKey": "2027-02",
-      "note": "ערב משותף במסגרת פסטיבל חשוף, 3–6.2 במרכז ענב לתרבות",
-      "priceMin": 89,
-      "priceText": "₪89",
-      "region": "tlv",
-      "showTime": "22:00",
-      "source": "story",
-      "storyUrl": "https://www.instagram.com/stories/talyadanzig/4063525566645922001",
-      "subtitle": "פסטיבל חשוף · טליה דנציג, רוני בר הדס, יובל מנשה ושרי זק לוי",
-      "ticketType": "ticket",
-      "ticketUrl": "https://www.goshow.co.il/event/22566/58587/%D7%97%D7%A9%D7%95%D7%A3-%D7%A8%D7%95%D7%97-%D7%9E%D7%9F-%D7%94%D7%99%D7%9D",
-      "title": "רוח מן הים",
-      "venue": "מרכז ענב לתרבות",
-      "addedAt": "2026-12-31T09:59:43+02:00",
-      "isNew": false
-    },
-    {
-      "id": "2027-02-05-jane-bordeaux-megiddo",
-      "title": "ג׳יין בורדו",
-      "subtitle": "סיבוב הופעות",
-      "date": "2027-02-05",
-      "monthKey": "2027-02",
-      "venue": "מרכז תרבות מגידו",
-      "city": "מגידו",
-      "region": "north",
-      "category": "music",
-      "headliners": [
-        "ג׳יין בורדו"
-      ],
-      "instagramHandle": "jb_band",
-      "storyUrl": "https://www.instagram.com/p/DgpCGRiiMxc/",
-      "source": "post",
-      "addedAt": "2026-12-19T12:10:00+02:00",
-      "isNew": false,
-      "aliases": [
-        "ג׳יין בורדו"
-      ],
-      "showTime": "21:00",
-      "priceText": "₪139–159",
-      "priceMin": 139,
-      "ticketUrl": "https://muzi.co.il/event/%d7%92%d7%99%d7%99%d7%9f-%d7%91%d7%95%d7%a8%d7%93%d7%95-%d7%9e%d7%95%d7%a4%d7%a2-%d7%9c%d7%94%d7%a7%d7%94-2/",
-      "ticketType": "ticket"
-    },
-    {
-      "id": "2027-02-09-layla-tomer-gray",
-      "title": "לילה תומר",
-      "subtitle": "עם תומר פישמן ואורחת מסתורית שתיחשף בהמשך",
-      "date": "2027-02-09",
-      "monthKey": "2027-02",
-      "doorsTime": "19:00",
-      "showTime": "21:00",
-      "venue": "גריי תל אביב",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "standup",
-      "headliners": [
-        "תומר פישמן"
-      ],
-      "participantsLabel": "עם",
-      "participants": [
-        "טל טירנגל",
-        "עמרי בר",
-        "גדי פורטנוי"
-      ],
-      "note": "מחיר לפי אתר הגריי, נבדק 30.12",
-      "ticketUrl": "https://grayclub.co.il/event/626/22958/",
-      "ticketType": "ticket",
-      "instagramHandle": "tomer_fish",
-      "storyUrl": "https://www.instagram.com/p/DhKnJDrNPR7/",
-      "source": "post",
-      "addedAt": "2026-12-21T09:57:23+02:00",
-      "isNew": false,
-      "aliases": [
-        "לילה תומר",
-        "תומר פישמן",
-        "גריי"
-      ],
-      "priceText": "₪99",
-      "priceMin": 99
-    },
-    {
-      "id": "2027-02-10-hastandapistim-tzavta",
-      "title": "הסטנדאפיסטים בצוותא",
-      "subtitle": "ערב במה פתוחה",
-      "date": "2027-02-10",
-      "monthKey": "2027-02",
-      "venue": "צוותא",
-      "address": "אבן גבירול 30, תל אביב",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "standup",
-      "headliners": [
-        "יובל וינר",
-        "עומר קולי",
-        "מיכאל זילבר"
-      ],
-      "participantsLabel": "עוד בליינאפ",
-      "participants": [
-        "רועי שילה",
-        "כרמל צאיג",
-        "עידו קציר",
-        "יוגב מיכל"
-      ],
-      "note": "שעה ומחיר לא צוינו במקור שנבדק · 18+ · כ־80 דקות",
-      "ticketUrl": "https://www.tzavta.co.il/event/43/",
-      "ticketType": "ticket",
-      "instagramHandle": "yuval_vainer8",
-      "storyUrl": "https://www.instagram.com/stories/yuval_vainer8/4062698995215575525",
-      "source": "story",
-      "aliases": [
-        "הסטנדאפיסטים",
-        "צוותא",
-        "יובל וינר",
-        "מיכאל זילבר"
-      ],
-      "addedAt": "2026-12-30T09:55:37+02:00",
-      "isNew": false
-    },
-    {
-      "id": "2027-02-11-jane-bordeaux-country-night",
-      "title": "ג׳יין בורדו",
-      "subtitle": "״Country Night״",
-      "date": "2027-02-11",
-      "monthKey": "2027-02",
-      "doorsTime": "19:30",
-      "showTime": "21:30",
-      "venue": "tox",
-      "city": "ראשון לציון",
-      "region": "center",
-      "category": "music",
-      "headliners": [
-        "ג׳יין בורדו"
-      ],
-      "participantsLabel": "עם",
-      "participants": [
-        "טהר",
-        "RedBand",
-        "גל דה פז",
-        "רטרובנד"
-      ],
-      "ticketUrl": "https://www.to-mix.co.il/product/janebordotox/",
-      "ticketType": "ticket",
-      "instagramHandle": "jb_band",
-      "storyUrl": "https://www.instagram.com/stories/jb_band/4053337734979493314",
-      "storyExpiresAt": "2026-12-19T21:56:00+02:00",
-      "source": "story",
-      "addedAt": "2026-12-18T20:00:00+02:00",
-      "isNew": false,
-      "aliases": [
-        "ראשל״צ",
-        "ראשון"
-      ]
-    },
-    {
-      "id": "2027-02-11-swissa-gray-tlv",
-      "title": "מיכאל סוויסה",
-      "subtitle": "הופעה מלאה + אורחים",
-      "date": "2027-02-11",
-      "monthKey": "2027-02",
-      "doorsTime": "20:30",
-      "showTime": "21:30",
-      "venue": "גריי תל אביב",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "music",
-      "headliners": [
-        "מיכאל סוויסה"
-      ],
-      "note": "מופע עמידה · מחיר לא צוין בפוסט, שעות לפי אתר הגריי",
-      "ticketUrl": "https://grayclub.co.il/event/776/23271/",
-      "ticketType": "ticket",
-      "instagramHandle": "coolmanswissa",
-      "storyUrl": "https://www.instagram.com/p/DhQrpWpka0v/",
-      "source": "post",
-      "addedAt": "2026-12-23T09:57:01+02:00",
-      "isNew": false,
-      "aliases": [
-        "מיכאל סוויסה",
-        "סוויסה",
-        "גריי"
-      ]
-    },
-    {
-      "id": "2027-02-11-shay-tra-litman-mazkeka",
-      "title": "שי טרא ליטמן",
-      "subtitle": "השקת האלבום ״על תענוג תענש״ · ירושלים",
-      "date": "2027-02-11",
-      "monthKey": "2027-02",
-      "doorsTime": "21:00",
-      "showTime": "21:30",
-      "venue": "המזקקה",
-      "address": "שושן 3, ירושלים",
-      "city": "ירושלים",
-      "region": "jerusalem",
-      "category": "music",
-      "headliners": [
-        "שי טרא ליטמן"
-      ],
-      "priceText": "₪65 מוקדמות · ₪80 מלא",
-      "priceMin": 65,
-      "note": "ההופעה מתחילה כחצי שעה מפתיחת הדלתות לפי איוונטר · מעט כרטיסים לפי הפוסט · אורחים יפורסמו בהמשך",
-      "ticketUrl": "https://www.eventer.co.il/shaytralitman_2027_mazkeka",
-      "ticketType": "ticket",
-      "instagramHandle": "shaytralitman",
-      "storyUrl": "https://www.instagram.com/p/DhU8unMILjk/",
-      "source": "post",
-      "addedAt": "2026-12-25T09:56:39+02:00",
-      "isNew": false,
-      "aliases": [
-        "שי טרא ליטמן",
-        "השקת אלבום",
-        "מזקקה",
-        "ירושלים"
-      ]
-    },
-    {
-      "id": "2027-02-13-hiphop-israel-festival-gagarin",
-      "title": "היפהופ ישראל: הפסטיבל",
-      "subtitle": "מיכאל סוויסה מתארח · על העמדה אורי שוחט",
-      "date": "2027-02-13",
-      "monthKey": "2027-02",
-      "doorsTime": "20:00",
-      "showTime": "20:00",
-      "timeText": "20:00–23:30",
-      "venue": "גגרין",
-      "address": "דרך קיבוץ גלויות 13, תל אביב",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "music",
-      "headliners": [
-        "מיכאל סוויסה"
-      ],
-      "participantsLabel": "על העמדה",
-      "participants": [
-        "אורי שוחט"
-      ],
-      "priceText": "₪115",
-      "priceMin": 115,
-      "note": "הליינאפ המלא יפורסם בהמשך לפי muzi",
-      "ticketUrl": "https://muzi.co.il/event/%d7%94%d7%99%d7%a4%d7%94%d7%95%d7%a4-%d7%99%d7%a9%d7%a8%d7%90%d7%9c-%d7%94%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c/",
-      "ticketType": "ticket",
-      "instagramHandle": "coolmanswissa",
-      "storyUrl": "https://www.instagram.com/stories/coolmanswissa/4063021776411170555",
-      "source": "story",
-      "aliases": [
-        "היפ הופ ישראל",
-        "גגרין",
-        "מיכאל סוויסה",
-        "סוויסה"
-      ],
-      "addedAt": "2026-12-30T09:55:37+02:00",
-      "isNew": false
-    },
-    {
-      "id": "2027-02-13-michael-zilber-ozen",
-      "title": "מיכאל זילבר",
-      "subtitle": "סטנדאפ",
-      "date": "2027-02-13",
-      "monthKey": "2027-02",
-      "showTime": "21:00",
-      "venue": "האוזן",
-      "address": "קינג ג׳ורג׳ 48, תל אביב",
-      "city": "תל אביב",
-      "region": "tlv",
-      "category": "standup",
-      "headliners": [
-        "מיכאל זילבר"
-      ],
-      "instagramHandle": "michazilber",
-      "storyUrl": "https://www.instagram.com/stories/michazilber/4054240754305226838",
-      "storyExpiresAt": "2026-12-19T21:56:00+02:00",
-      "source": "story",
-      "addedAt": "2026-12-18T20:00:00+02:00",
-      "isNew": false,
-      "aliases": [
-        "אוזן",
-        "אוזןבר"
-      ]
-    },
-    {
-      "id": "2027-02-19-tamir-bar-pitriya",
-      "title": "תמיר בר",
-      "subtitle": "מופע להקה · שישי צהריים",
-      "date": "2027-02-19",
-      "monthKey": "2027-02",
-      "venue": "פאב הפטריה",
-      "city": "קיבוץ דן",
-      "region": "north",
-      "category": "music",
-      "headliners": [
-        "תמיר בר"
-      ],
-      "note": "מופע להקה שישי צהריים · פרטי שעה ומחיר הושלמו מ־muzi ב־25.12",
-      "instagramHandle": "tamirbar",
-      "storyUrl": "https://www.instagram.com/stories/tamirbar/4056429730749012049",
-      "storyExpiresAt": "2026-12-21T10:28:47+02:00",
-      "source": "story",
-      "addedAt": "2026-12-21T09:57:23+02:00",
-      "isNew": false,
-      "aliases": [
-        "תמיר בר",
-        "פאב הפטריה",
-        "קיבוץ דן"
-      ],
-      "doorsTime": "13:30",
-      "showTime": "15:00",
-      "priceText": "₪149",
-      "priceMin": 149,
-      "ticketUrl": "https://muzi.co.il/event/%d7%aa%d7%9e%d7%99%d7%a8-%d7%91%d7%a8-%d7%9e%d7%95%d7%a4%d7%a2-%d7%9c%d7%94%d7%a7%d7%94-%d7%a9%d7%99%d7%a9%d7%99-%d7%a6%d7%94%d7%a8%d7%99%d7%9d/",
-      "ticketType": "ticket"
-    },
-    {
-      "id": "2026-12-gon-ben-ari-workshop",
-      "title": "גון בן ארי",
-      "subtitle": "סדנת יצירה, מחזור 22",
-      "date": null,
-      "monthKey": "2027-01",
-      "dateLabel": "מתחילה בשבוע הבא · תאריך מדויק לא צוין",
-      "venue": "פרדס חנה",
-      "city": "פרדס חנה",
-      "region": "north",
-      "category": "workshop",
-      "headliners": [
-        "גון בן ארי"
-      ],
-      "note": "לפי סטוריז של גון בן ארי מ־31.12: הסדנה הקרובה סולדאאוט, ובשבוע הבא מתחילה סדנת ספר יצירה בפרדס חנה · לסדנאות הבאות לדבר עם ליה",
-      "instagramHandle": "gonbenari",
-      "storyUrl": "https://www.instagram.com/stories/gonbenari/4064385978995892485",
-      "source": "story",
-      "addedAt": "2026-12-18T20:00:00+02:00",
-      "isNew": false,
-      "aliases": [
-        "פרדס חנה כרכור"
-      ]
-    }
-  ]
+ "schemaVersion": 1,
+ "updatedAt": "2027-01-02T09:58:00+02:00",
+ "timezone": "Asia/Jerusalem",
+ "sourceNote": "סריקה יומית של הסטוריז והביו של האמנים, וחיפוש ברשת באתרי כרטיסים ומקומות — כולל קומי. לכל הופעה שנתגלתה בסטורי מצורף גם קישור לסטורי וגיבוי לפרופיל האמן.",
+ "disclaimer": "מחירים וזמינות כרטיסים נכונים למועד הבדיקה ועשויים להשתנות. סטוריז באינסטגרם נעלמים אחרי 24 שעות, ולאחר מכן הכפתור עובר אוטומטית לפרופיל האמן.",
+ "shows": [
+  {
+   "id": "2027-01-02-tamir-bar-givat-brenner",
+   "title": "תמיר בר",
+   "subtitle": "בוטל — הנחיות פיקוד העורף · סטנדאפ · מופעי סילבסטר",
+   "date": "2027-01-02",
+   "monthKey": "2027-01",
+   "showTime": "21:00",
+   "venue": "ברנרוק, גבעת ברנר",
+   "city": "גבעת ברנר",
+   "region": "center",
+   "category": "standup",
+   "headliners": [
+    "תמיר בר"
+   ],
+   "note": "בוטל היום (2.1) בעקבות הנחיות פיקוד העורף וביטול כל אירועי התרבות עד 3.1 ב־20:00, לפי הארץ",
+   "instagramHandle": "tamirbar",
+   "storyUrl": "https://www.instagram.com/p/DhV0CxWo39v/",
+   "source": "post",
+   "addedAt": "2026-12-25T09:56:39+02:00",
+   "isNew": false,
+   "aliases": [
+    "תמיר בר",
+    "סילבסטר",
+    "גבעת ברנר",
+    "ברנרוק"
+   ]
+  },
+  {
+   "id": "2027-01-02-jane-bordeaux-modin",
+   "title": "ג׳יין בורדו",
+   "subtitle": "בוטל — הנחיות פיקוד העורף · סיבוב הופעות",
+   "date": "2027-01-02",
+   "monthKey": "2027-01",
+   "venue": "גריי מודיעין",
+   "city": "מודיעין",
+   "region": "center",
+   "category": "music",
+   "headliners": [
+    "ג׳יין בורדו"
+   ],
+   "instagramHandle": "jb_band",
+   "storyUrl": "https://www.instagram.com/p/DgpCGRiiMxc/",
+   "source": "post",
+   "addedAt": "2026-12-19T12:10:00+02:00",
+   "isNew": false,
+   "aliases": [
+    "ג׳יין בורדו"
+   ],
+   "doorsTime": "19:30",
+   "showTime": "21:30",
+   "priceText": "₪164",
+   "priceMin": 164,
+   "note": "בוטל היום (2.1) בעקבות הנחיות פיקוד העורף וביטול כל אירועי התרבות עד 3.1 ב־20:00, לפי הארץ"
+  },
+  {
+   "id": "2027-01-04-standup-hameutar",
+   "title": "ערב הסטנדאפ המיותר",
+   "subtitle": "ערב #26 · בהנחיית טס השילוני",
+   "date": "2027-01-04",
+   "monthKey": "2027-01",
+   "venue": "כולי עלמא",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "standup",
+   "note": "יום שני פעם בשבועיים בכולי עלמא · כניסה חינם, 18+ · ההרשמה לבמה הפתוחה בלינק בביו",
+   "ticketUrl": "https://forms.gle/WokZ6wbmsqW4x4c88",
+   "ticketType": "registration",
+   "ticketLabel": "הרשמה לבמה הפתוחה",
+   "instagramHandle": "hameyutar",
+   "source": "story",
+   "addedAt": "2026-12-22T09:55:10+02:00",
+   "isNew": false,
+   "aliases": [
+    "המיותר",
+    "קולי עלמה",
+    "Kuli Alma"
+   ],
+   "showTime": "20:00",
+   "participants": [
+    "דור כאהן",
+    "הילה גבאי",
+    "גיא אדלר",
+    "יובל וינר",
+    "אור לוי ברגר",
+    "עמרי זהר",
+    "יעל עצמון",
+    "עומר כהן",
+    "איילה וולשטיין",
+    "מישה צ׳אליק"
+   ],
+   "participantsLabel": "עולים",
+   "priceText": "כניסה חינם (18+)",
+   "priceMin": 0,
+   "storyUrl": "https://www.instagram.com/stories/hameyutar/4064333958597084638"
+  },
+  {
+   "id": "2027-01-04-moedun-ktav-tzavta",
+   "title": "מועדון כתב 68",
+   "subtitle": "ספיישל עושים אמנות · מופע יחיד",
+   "date": "2027-01-04",
+   "monthKey": "2027-01",
+   "doorsTime": "19:30",
+   "showTime": "20:00",
+   "venue": "צוותא",
+   "address": "אבן גבירול 30, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "stage",
+   "headliners": [
+    "שיר ראובן",
+    "אלי ביתאן",
+    "לילך ברנט לשם",
+    "איתמר ארנברג",
+    "אביה פרחי",
+    "אסף אסולין"
+   ],
+   "priceText": "₪85 בהזמנה מראש בלבד",
+   "priceMin": 85,
+   "note": "שיר ראובן VS אלי ביתאן: להמציא או לרפרר · לילך ברנט לשם VS איתמר ארנברג: בוס או לקוח · אביה פרחי VS אסף אסולין: להתכלב או להתמסחר · כרטיסים בביו של שיר ראובן",
+   "instagramHandle": "shireuven",
+   "storyUrl": "https://www.instagram.com/p/DhSdkBkssnd/",
+   "source": "post",
+   "addedAt": "2026-12-24T09:53:16+02:00",
+   "isNew": false,
+   "aliases": [
+    "מועדון כתב",
+    "כתב ארטיסטי",
+    "צוותא"
+   ]
+  },
+  {
+   "address": "קינג ג׳ורג׳ 48, תל אביב",
+   "aliases": [
+    "סטנדאפ ובניו",
+    "יובל וינר",
+    "האוזן",
+    "OZEN"
+   ],
+   "category": "standup",
+   "city": "תל אביב",
+   "date": "2027-01-05",
+   "headliners": [
+    "יובל וינר"
+   ],
+   "id": "2027-01-05-standup-uvanav-ozen",
+   "instagramHandle": "yuval_vainer8",
+   "monthKey": "2027-01",
+   "note": "מחיר הושלם מעמוד בסלון · מדבקת כרטיסים בסטורי, היעד לא נחשף",
+   "participants": [
+    "טל ראשון",
+    "נועם אונגר",
+    "לאה לב",
+    "סהר חי",
+    "אביעד לוטבק",
+    "הפתעות נוספות"
+   ],
+   "participantsLabel": "בהשתתפות",
+   "region": "tlv",
+   "showTime": "20:00",
+   "source": "story",
+   "storyUrl": "https://www.instagram.com/stories/yuval_vainer8/4061316008431411600",
+   "subtitle": "בהנחיית יובל וינר",
+   "title": "סטנדאפ ובניו",
+   "venue": "האוזן (OZEN)",
+   "addedAt": "2026-12-28T09:58:41+02:00",
+   "isNew": false,
+   "priceMin": 58,
+   "priceText": "₪58"
+  },
+  {
+   "id": "2027-01-05-talya-danzig-mazkeka",
+   "title": "טליה דנציג",
+   "subtitle": "מופע סולו",
+   "date": "2027-01-05",
+   "monthKey": "2027-01",
+   "doorsTime": "21:00",
+   "showTime": "21:30",
+   "showTimeLabel": "מופע כ־",
+   "venue": "מזקקה",
+   "address": "שושן 3, ירושלים",
+   "city": "ירושלים",
+   "region": "jerusalem",
+   "category": "music",
+   "headliners": [
+    "טליה דנציג"
+   ],
+   "priceText": "₪60–70",
+   "priceMin": 60,
+   "ticketUrl": "https://mazkeka.com/event/4959/",
+   "ticketType": "ticket",
+   "instagramHandle": "talyadanzig",
+   "source": "web",
+   "sourceText": "נמצא בחיפוש ברשת באתר מזקקה, לא באינסטגרם",
+   "addedAt": "2026-12-19T10:55:00+02:00",
+   "isNew": false,
+   "aliases": [
+    "המזקקה",
+    "Mazkeka"
+   ]
+  },
+  {
+   "id": "2027-01-05-nunu-jerusalem",
+   "title": "נונו — 5 שנות קריירה",
+   "subtitle": "",
+   "date": "2027-01-05",
+   "monthKey": "2027-01",
+   "venue": "צוללת צהובה",
+   "city": "ירושלים",
+   "region": "jerusalem",
+   "category": "music",
+   "headliners": [
+    "נונו"
+   ],
+   "instagramHandle": "nunu.grl",
+   "storyUrl": "https://www.instagram.com/p/Dg95_qLyd7i/",
+   "source": "post",
+   "addedAt": "2026-12-19T12:10:00+02:00",
+   "isNew": false,
+   "aliases": [
+    "נונו — 5 שנות קריירה"
+   ],
+   "doorsTime": "20:30",
+   "showTime": "21:30",
+   "address": "הרכבים 13, ירושלים",
+   "priceText": "₪105",
+   "priceMin": 105,
+   "ticketUrl": "https://basalon.co.il/event/%d7%a0%d7%95%d7%a0%d7%95-%d7%97%d7%95%d7%92%d7%92%d7%aa-5-%d7%a9%d7%a0%d7%95%d7%aa-%d7%a7%d7%a8%d7%99%d7%99%d7%a8%d7%94-%d7%94%d7%a6%d7%95%d7%9c%d7%9c%d7%aa-%d7%94%d7%a6%d7%94%d7%95%d7%91%d7%94/",
+   "ticketType": "ticket"
+  },
+  {
+   "id": "2027-01-06-brainstorm-mehamasach-labamah",
+   "title": "בריינסטורם — מהמסך לבמה!",
+   "subtitle": "אבי ודני לראשונה מול קהל חי",
+   "date": "2027-01-06",
+   "monthKey": "2027-01",
+   "showTime": "19:00",
+   "venue": "עזריאלי שרונה",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "stage",
+   "headliners": [
+    "אבי",
+    "דני"
+   ],
+   "note": "כרטיסים במדבקה בסטורי · מחיר לא צוין בפוסטר",
+   "instagramHandle": "ask__dani",
+   "storyUrl": "https://www.instagram.com/stories/ask__dani/4057230298826497880",
+   "storyExpiresAt": "2026-12-22T12:59:22+02:00",
+   "source": "story",
+   "addedAt": "2026-12-22T09:55:10+02:00",
+   "isNew": false,
+   "aliases": [
+    "בריינסטורם",
+    "מהמסך לבמה",
+    "עזריאלי שרונה"
+   ]
+  },
+  {
+   "id": "2027-01-06-nunu-beersheba",
+   "title": "נונו — 5 שנות קריירה",
+   "subtitle": "",
+   "date": "2027-01-06",
+   "monthKey": "2027-01",
+   "venue": "החלוץ 33",
+   "city": "באר שבע",
+   "region": "south",
+   "category": "music",
+   "headliners": [
+    "נונו"
+   ],
+   "instagramHandle": "nunu.grl",
+   "storyUrl": "https://www.instagram.com/p/Dg95_qLyd7i/",
+   "source": "post",
+   "addedAt": "2026-12-19T12:10:00+02:00",
+   "isNew": false,
+   "aliases": [
+    "נונו — 5 שנות קריירה"
+   ],
+   "doorsTime": "20:30",
+   "showTime": "21:30",
+   "priceText": "₪115–125",
+   "priceMin": 115,
+   "ticketUrl": "https://muzi.co.il/event/%d7%a0%d7%95%d7%a0%d7%95-%d7%97%d7%95%d7%92%d7%92%d7%aa-5-%d7%a9%d7%a0%d7%95%d7%aa-%d7%a7%d7%a8%d7%99%d7%99%d7%a8%d7%94-%d7%91%d7%97%d7%9c%d7%95%d7%a5/",
+   "ticketType": "ticket"
+  },
+  {
+   "id": "2027-01-07-borerot-meshulash",
+   "title": "בוררות",
+   "subtitle": "שיר ראובן וגיתית פישר מחליטות מי צודק בריבים שלכן",
+   "date": "2027-01-07",
+   "monthKey": "2027-01",
+   "showTime": "20:00",
+   "venue": "תיאטרון המשולש",
+   "address": "רבנו תם 7, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "standup",
+   "headliners": [
+    "שיר ראובן",
+    "גיתית פישר"
+   ],
+   "priceText": "₪79",
+   "priceMin": 79,
+   "note": "כרטיסים בלינק בביו ובסטורי · המועד ב־29.12 אזל לפי ogo.co.il",
+   "instagramHandle": "shireuven",
+   "storyUrl": "https://www.instagram.com/p/DhQWd-gx_XP/",
+   "source": "post",
+   "addedAt": "2026-12-23T09:57:01+02:00",
+   "isNew": false,
+   "aliases": [
+    "בוררות",
+    "שיר וגיתית",
+    "המשולש"
+   ]
+  },
+  {
+   "id": "2027-01-07-amir-lev-salome-jerusalem",
+   "title": "עמיר לב — מופע חדש",
+   "subtitle": "סלומה בהרכב המלווה, בשירה ובכלי הקשה · פסטיבל ״אורות גבוהים״",
+   "date": "2027-01-07",
+   "monthKey": "2027-01",
+   "showTime": "22:30",
+   "venue": "הספרייה הלאומית",
+   "city": "ירושלים",
+   "region": "jerusalem",
+   "category": "music",
+   "headliners": [
+    "עמיר לב"
+   ],
+   "participantsLabel": "בהרכב",
+   "participants": [
+    "סלומה (שירה וכלי הקשה)"
+   ],
+   "priceText": "₪85–105",
+   "priceMin": 85,
+   "note": "סלומה משתתפת כחלק מהרכב סיבוב ההופעות",
+   "ticketUrl": "https://muzi.co.il/event/%d7%a2%d7%9e%d7%99%d7%a8-%d7%9c%d7%91-%d7%91%d7%9e%d7%95%d7%a4%d7%a2-%d7%97%d7%93%d7%a9/",
+   "ticketType": "ticket",
+   "instagramHandle": "salomemusica_",
+   "source": "web",
+   "sourceText": "נמצא בחיפוש ברשת: muzi ובלוג יובל אראל, לא באינסטגרם",
+   "aliases": [
+    "עמיר לב",
+    "סלומה",
+    "הספרייה הלאומית",
+    "אורות גבוהים"
+   ],
+   "addedAt": "2026-12-28T09:58:41+02:00",
+   "isNew": false
+  },
+  {
+   "id": "2027-01-12-zelda-rave-sapir",
+   "title": "זלדה רייב — גון בן ארי וסלומה",
+   "subtitle": "במסגרת ״שוטטות בפרס ספיר״ · שירי זלדה במוזיקה אלקטרונית",
+   "date": "2027-01-12",
+   "monthKey": "2027-01",
+   "timeText": "17:00–19:00 חלון האירוע · שעת המפגש לא צוינה",
+   "venue": "בית מפעל הפיס",
+   "address": "הפטמן 3, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "music",
+   "headliners": [
+    "גון בן ארי",
+    "סלומה"
+   ],
+   "priceText": "כניסה ללא עלות",
+   "priceMin": 0,
+   "note": "חלק מהמפגשים מותנים בהרשמה מראש · מספר המקומות מוגבל",
+   "ticketUrl": "https://sapirprize.forms-wizard.online/?_su=1&ref=email",
+   "ticketType": "registration",
+   "ticketLabel": "להרשמה",
+   "instagramHandle": "gonbenari",
+   "source": "web",
+   "sourceText": "נמצא ברשת: הודעת מפעל הפיס ב־nora.co.il",
+   "addedAt": "2026-12-22T09:55:10+02:00",
+   "isNew": false,
+   "aliases": [
+    "זלדה רייב",
+    "פרס ספיר",
+    "שוטטות"
+   ]
+  },
+  {
+   "id": "2027-01-13-nunu-haifa",
+   "title": "נונו — 5 שנות קריירה",
+   "subtitle": "",
+   "date": "2027-01-13",
+   "monthKey": "2027-01",
+   "timeText": "שעה לא צוינה בפוסט",
+   "venue": "זאפה חיפה",
+   "city": "חיפה",
+   "region": "north",
+   "category": "music",
+   "headliners": [
+    "נונו"
+   ],
+   "instagramHandle": "nunu.grl",
+   "storyUrl": "https://www.instagram.com/p/Dg95_qLyd7i/",
+   "source": "post",
+   "addedAt": "2026-12-19T12:10:00+02:00",
+   "isNew": false,
+   "aliases": [
+    "נונו — 5 שנות קריירה"
+   ]
+  },
+  {
+   "id": "2027-01-14-lama-lo-lehitabed-radical",
+   "title": "למה לא להתאבד",
+   "subtitle": "ד״ר ג׳רמי פוגל נגד האבסורד",
+   "date": "2027-01-14",
+   "monthKey": "2027-01",
+   "timeText": "סבב א׳ 19:00 · סבב ב׳ 21:00",
+   "venue": "בית רדיקל",
+   "address": "התחייה פינת הרצל, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "stage",
+   "headliners": [
+    "ד״ר ג׳רמי פוגל"
+   ],
+   "note": "שתי הרצאות: שופנהאואר וקאמי · דור כאהן שיתף את הפוסטר בסטורי · מחיר לא צוין בפוסטר",
+   "ticketUrl": "https://radical.org.il/product/why-not-commit-suicide/",
+   "ticketType": "ticket",
+   "instagramHandle": "dorkahn",
+   "storyUrl": "https://www.instagram.com/stories/dorkahn/4057874162301447135",
+   "storyExpiresAt": "2026-12-23T10:18:37+02:00",
+   "source": "story",
+   "addedAt": "2026-12-23T09:57:01+02:00",
+   "isNew": false,
+   "aliases": [
+    "למה לא להתאבד",
+    "ג׳רמי פוגל",
+    "בית רדיקל"
+   ]
+  },
+  {
+   "id": "2027-01-14-shir-reuven-la-familia",
+   "title": "שיר ראובן",
+   "subtitle": "״לה פמיליה״",
+   "date": "2027-01-14",
+   "monthKey": "2027-01",
+   "showTime": "21:00",
+   "venue": "תאו הרצליה",
+   "address": "וינגייט 168, הרצליה",
+   "city": "הרצליה",
+   "region": "center",
+   "category": "standup",
+   "headliners": [
+    "שיר ראובן"
+   ],
+   "instagramHandle": "shireuven",
+   "storyUrl": "https://www.instagram.com/stories/shireuven/4053423211598170098",
+   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
+   "source": "story",
+   "addedAt": "2026-12-18T20:00:00+02:00",
+   "isNew": false
+  },
+  {
+   "id": "2027-01-14-hanoch-daum-drom-hasharon",
+   "title": "חנוך דאום",
+   "subtitle": "״החיים הם תקופה קשה״ · עם נח",
+   "date": "2027-01-14",
+   "monthKey": "2027-01",
+   "showTime": "21:00",
+   "locationText": "דרום השרון · אולם לא צוין במקור",
+   "city": "דרום השרון",
+   "region": "center",
+   "category": "standup",
+   "headliners": [
+    "חנוך דאום"
+   ],
+   "note": "הוכרז בסטורי; התאריך מאגרגטור, קישור כרטיסים לא נמצא",
+   "instagramHandle": "hanoch.daum",
+   "storyUrl": "https://www.instagram.com/stories/hanoch.daum/4055680888975253823",
+   "storyExpiresAt": "2026-12-20T09:41:00+02:00",
+   "source": "story",
+   "addedAt": "2026-12-20T09:58:31+02:00",
+   "isNew": false,
+   "aliases": [
+    "חנוך דאום",
+    "דרום השרון"
+   ]
+  },
+  {
+   "address": "רבנו תם 7, תל אביב",
+   "aliases": [
+    "הומואים ולסביות",
+    "שיר ראובן",
+    "אלעד בר נוי",
+    "המשולש",
+    "גיל ההתבגרות"
+   ],
+   "category": "standup",
+   "city": "תל אביב",
+   "date": "2027-01-18",
+   "headliners": [
+    "שיר ראובן",
+    "אלעד בר־נוי"
+   ],
+   "id": "2027-01-18-homoim-lesbiot-meshulash",
+   "instagramHandle": "shireuven",
+   "monthKey": "2027-01",
+   "note": "כרטיסים בסטורי ובביו לפי הפוסט · מחיר לא צוין במקור",
+   "region": "tlv",
+   "showTime": "20:00",
+   "source": "post",
+   "storyUrl": "https://www.instagram.com/p/Dhc3Z9KxU4-/",
+   "subtitle": "בנושא גיל ההתבגרות · שיר ראובן מול אלעד בר־נוי",
+   "title": "הומואים ולסביות מסרבים להיות אויבות",
+   "venue": "תיאטרון המשולש",
+   "addedAt": "2026-12-28T09:58:41+02:00",
+   "isNew": false
+  },
+  {
+   "id": "2027-01-19-talya-danzig-ashan-hazman",
+   "title": "טליה דנציג",
+   "subtitle": "מופע סולו",
+   "date": "2027-01-19",
+   "monthKey": "2027-01",
+   "timeText": "שעה לא צוינה בפוסטר",
+   "venue": "עשן הזמן",
+   "city": "באר שבע",
+   "region": "south",
+   "category": "music",
+   "headliners": [
+    "טליה דנציג"
+   ],
+   "note": "שעה ומחיר לא צוינו בפוסטר · לא נמצא קישור כרטיסים בחיפוש רשת",
+   "instagramHandle": "talyadanzig",
+   "storyUrl": "https://www.instagram.com/stories/talyadanzig/4064318504749653580",
+   "source": "story",
+   "addedAt": "2027-01-01T09:59:00+02:00",
+   "isNew": false,
+   "aliases": [
+    "טליה דנציג",
+    "עשן הזמן",
+    "באר שבע"
+   ]
+  },
+  {
+   "id": "2027-01-21-al-sfat-hayareach-avi-chai",
+   "title": "על שפת הירח",
+   "subtitle": "מחווה לשירת זלדה · גון בן ארי וסלומה",
+   "date": "2027-01-21",
+   "monthKey": "2027-01",
+   "timeText": "20:00–22:30",
+   "venue": "חצר בית אבי חי",
+   "city": "ירושלים",
+   "region": "jerusalem",
+   "category": "music",
+   "headliners": [
+    "גון בן ארי",
+    "סלומה"
+   ],
+   "participantsLabel": "עוד משתתפים",
+   "participants": [
+    "עודד כרמלי",
+    "שחר מריו מרדכי",
+    "אודיה רוזנק",
+    "בתאל קולמן"
+   ],
+   "priceText": "₪40",
+   "priceMin": 40,
+   "note": "פרשנות אלקטרונית לשירי זלדה · שעה ועמוד אירוע רשמי הושלמו 28.12 מבית אבי חי",
+   "ticketUrl": "https://www.bac.org.il/events/?eventID=26473",
+   "instagramHandle": "gonbenari",
+   "source": "web",
+   "sourceText": "נמצא בחיפוש ברשת: מעריב, תוכנית ינואר בבית אבי חי",
+   "addedAt": "2026-12-23T09:57:01+02:00",
+   "isNew": false,
+   "aliases": [
+    "על שפת הירח",
+    "זלדה",
+    "בית אבי חי"
+   ],
+   "showTime": "20:00",
+   "ticketType": "ticket"
+  },
+  {
+   "id": "2027-01-21-ofna-unplugged",
+   "title": "״אופנה אנפלגד״",
+   "date": "2027-01-21",
+   "monthKey": "2027-01",
+   "showTime": "20:00",
+   "venue": "לבונטין 7",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "music",
+   "participantsLabel": "אורח מיוחד",
+   "participants": [
+    "מיכאל סוויסה"
+   ],
+   "instagramHandle": "coolmanswissa",
+   "storyUrl": "https://www.instagram.com/stories/coolmanswissa/4054211406760032947",
+   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
+   "source": "story",
+   "note": "הקישור לכרטיסים לא הופיע בסטורי",
+   "addedAt": "2026-12-18T20:00:00+02:00",
+   "isNew": false
+  },
+  {
+   "id": "2027-01-21-podcast-2000-live",
+   "title": "״פודקאסט 2000 לייב״",
+   "subtitle": "עם דור כאהן וגיא אדלר",
+   "date": "2027-01-21",
+   "monthKey": "2027-01",
+   "venue": "בר גיורא",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "podcast",
+   "headliners": [
+    "דור כאהן",
+    "גיא אדלר"
+   ],
+   "priceText": "כרטיס בקופה ₪70",
+   "priceMin": 70,
+   "status": "low",
+   "statusText": "אזל במלאי",
+   "ticketUrl": "https://bar-giyora.co.il/product/pvdkast-2000-lyyb-bbr-gyvra-16-01-2027/",
+   "ticketType": "ticket",
+   "instagramHandle": "dorkahn",
+   "source": "story",
+   "sourceText": "נמצא בביו של @dorkahn",
+   "addedAt": "2026-12-18T20:00:00+02:00",
+   "isNew": false,
+   "note": "הלייב זז מ־16.1 ל־21.1 לפי סטורי של דור כאהן ואתר dorkahn.com · הכרטיסים עברו אוטומטית, מי שלא מתאים לו יקבל החזר · עמוד בר גיורא עדיין מציג את התאריך הישן ואזל במלאי",
+   "doorsTime": "19:30",
+   "showTime": "20:30",
+   "storyUrl": "https://www.instagram.com/stories/dorkahn/4063562533766356388",
+   "storyExpiresAt": "2026-12-22T02:14:46+02:00"
+  },
+  {
+   "id": "2027-01-21-shay-tra-litman-haifa",
+   "title": "שי טרא ליטמן",
+   "subtitle": "השקת האלבום ״על תענוג תענש״ · חיפה",
+   "date": "2027-01-21",
+   "monthKey": "2027-01",
+   "doorsTime": "20:00",
+   "showTime": "21:00",
+   "venue": "סינמה רשת",
+   "address": "הרצל 46, חיפה",
+   "city": "חיפה",
+   "region": "north",
+   "category": "music",
+   "headliners": [
+    "שי טרא ליטמן"
+   ],
+   "priceText": "₪70 מכירה מוקדמת",
+   "priceMin": 70,
+   "note": "מעט כרטיסים לפי הפוסט · אורחים יפורסמו בהמשך",
+   "ticketUrl": "https://tickchak.co.il/119715?ref=nwc",
+   "ticketType": "ticket",
+   "instagramHandle": "shaytralitman",
+   "storyUrl": "https://www.instagram.com/p/DhU8unMILjk/",
+   "source": "post",
+   "addedAt": "2026-12-25T09:56:39+02:00",
+   "isNew": false,
+   "aliases": [
+    "שי טרא ליטמן",
+    "השקת אלבום",
+    "סינמה רשת",
+    "חיפה"
+   ]
+  },
+  {
+   "id": "2027-01-23-festiguy-23-uptown",
+   "title": "פסטיגיא 23 — FESTIGUY",
+   "subtitle": "מסיבת הנצחה · אופן בר · כל הרווחים לקרן הנצחה לזכרו של גיא בזק ז״ל",
+   "date": "2027-01-23",
+   "monthKey": "2027-01",
+   "doorsTime": "16:00",
+   "venue": "UpTown Music Club",
+   "address": "פארק עתידים, בניין 8, קומה 1-, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "music",
+   "headliners": [
+    "Rising Dust",
+    "Libaax",
+    "Eran Gordon",
+    "Tomer Kaganas"
+   ],
+   "priceText": "₪120",
+   "priceMin": 120,
+   "note": "אירוע בעמידה · פרטים הושלמו מ־to-mix ו־muzi",
+   "ticketUrl": "https://www.to-mix.co.il/product/festiguy",
+   "ticketType": "ticket",
+   "instagramHandle": "hanoch.daum",
+   "storyUrl": "https://www.instagram.com/stories/hanoch.daum/4064205766807345737",
+   "source": "story",
+   "addedAt": "2027-01-01T09:59:00+02:00",
+   "isNew": false,
+   "aliases": [
+    "FESTIGUY",
+    "פסטיגיא",
+    "Rising Dust",
+    "UpTown"
+   ]
+  },
+  {
+   "id": "2027-01-23-eleanor-network-star",
+   "title": "אלינור כוכבת רשת",
+   "subtitle": "״משביעים את התדרים״",
+   "date": "2027-01-23",
+   "monthKey": "2027-01",
+   "doorsTime": "20:00",
+   "showTime": "21:00",
+   "venue": "אולם סלע, היכל התרבות",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "stage",
+   "headliners": [
+    "אלינור כוכבת רשת"
+   ],
+   "priceText": "₪85–95",
+   "priceMin": 85,
+   "priceCheckedAt": "18.12",
+   "ticketUrl": "https://tickchak.co.il/118653",
+   "ticketType": "ticket",
+   "instagramHandle": "eleanor_network_star__",
+   "storyUrl": "https://www.instagram.com/stories/eleanor_network_star__/4053683528836198266",
+   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
+   "source": "story",
+   "addedAt": "2026-12-18T20:00:00+02:00",
+   "isNew": false
+  },
+  {
+   "address": "אבן גבירול 30, תל אביב",
+   "aliases": [
+    "שיר ראובן",
+    "לה פמיליה",
+    "צוותא"
+   ],
+   "category": "standup",
+   "city": "תל אביב",
+   "date": "2027-01-26",
+   "headliners": [
+    "שיר ראובן"
+   ],
+   "id": "2027-01-26-shir-reuven-la-familia-tzavta",
+   "instagramHandle": "shireuven",
+   "monthKey": "2027-01",
+   "note": "בסטורי כתבה שבעוד חודש מופיעה עם המופע החדש בצוותא · בעמוד הכרטיסים המופע נקרא ״שיר ראובן סטנדאפ״",
+   "priceMin": 120,
+   "priceText": "₪120–130",
+   "region": "tlv",
+   "showTime": "21:00",
+   "source": "story",
+   "storyUrl": "https://www.instagram.com/stories/shireuven/4063483186375273463",
+   "subtitle": "״לה פמיליה״ · המופע החדש",
+   "ticketType": "ticket",
+   "ticketUrl": "https://tzavta.smarticket.co.il/%D7%A9%D7%99%D7%A8_%D7%A8%D7%90%D7%95%D7%91%D7%9F_%D7%A1%D7%98%D7%A0%D7%93%D7%90%D7%A4",
+   "title": "שיר ראובן",
+   "venue": "צוותא 1",
+   "addedAt": "2026-12-31T09:59:43+02:00",
+   "isNew": false
+  },
+  {
+   "id": "2027-01-28-talya-danzig-harechem-mitzpe-ramon",
+   "title": "טליה דנציג",
+   "subtitle": "מופע סולו",
+   "date": "2027-01-28",
+   "monthKey": "2027-01",
+   "timeText": "שעה לא צוינה בפוסטר",
+   "venue": "הרחם",
+   "city": "מצפה רמון",
+   "region": "south",
+   "category": "music",
+   "headliners": [
+    "טליה דנציג"
+   ],
+   "note": "שעה ומחיר לא צוינו בפוסטר · לא נמצא קישור כרטיסים בחיפוש רשת",
+   "instagramHandle": "talyadanzig",
+   "storyUrl": "https://www.instagram.com/stories/talyadanzig/4064318504749653580",
+   "source": "story",
+   "addedAt": "2027-01-01T09:59:00+02:00",
+   "isNew": false,
+   "aliases": [
+    "טליה דנציג",
+    "הרחם",
+    "מצפה רמון"
+   ]
+  },
+  {
+   "id": "2027-02-03-pas-de-deux",
+   "title": "PAS DE DEUX",
+   "titleDir": "ltr",
+   "subtitle": "של חני סירקיס, תאריכים נוספים",
+   "date": "2027-02-03",
+   "endDate": "2027-02-05",
+   "monthKey": "2027-02",
+   "locationText": "שעה ומיקום לא צוינו בסטורי",
+   "category": "dance",
+   "headliners": [
+    "חני סירקיס"
+   ],
+   "note": "שיתף עמרי בר",
+   "instagramHandle": "itsabear",
+   "storyUrl": "https://www.instagram.com/stories/itsabear/4054193597038248445",
+   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
+   "source": "story",
+   "addedAt": "2026-12-18T20:00:00+02:00",
+   "isNew": false,
+   "aliases": [
+    "עמרי בר"
+   ]
+  },
+  {
+   "id": "2027-02-03-hanoch-daum-yehud",
+   "title": "חנוך דאום",
+   "subtitle": "״החיים הם תקופה קשה״ · עם נח",
+   "date": "2027-02-03",
+   "monthKey": "2027-02",
+   "doorsTime": "19:30",
+   "showTime": "21:30",
+   "venue": "מועדון הגריי",
+   "city": "יהוד",
+   "region": "center",
+   "category": "standup",
+   "headliners": [
+    "חנוך דאום"
+   ],
+   "ticketUrl": "https://grayclub.co.il/event/200/22837/",
+   "ticketType": "ticket",
+   "instagramHandle": "hanoch.daum",
+   "storyUrl": "https://www.instagram.com/stories/hanoch.daum/4055680888975253823",
+   "storyExpiresAt": "2026-12-20T09:41:00+02:00",
+   "source": "story",
+   "addedAt": "2026-12-20T09:58:31+02:00",
+   "isNew": false,
+   "aliases": [
+    "חנוך דאום",
+    "גריי יהוד"
+   ]
+  },
+  {
+   "address": "אבן גבירול 71, תל אביב",
+   "aliases": [
+    "רוח מן הים",
+    "טליה דנציג",
+    "פסטיבל חשוף",
+    "מרכז ענב"
+   ],
+   "category": "music",
+   "city": "תל אביב",
+   "date": "2027-02-04",
+   "headliners": [
+    "טליה דנציג",
+    "רוני בר הדס",
+    "יובל מנשה",
+    "שרי זק לוי"
+   ],
+   "id": "2027-02-04-ruh-min-hayam-festival-hasuf-enav",
+   "instagramHandle": "talyadanzig",
+   "monthKey": "2027-02",
+   "note": "ערב משותף במסגרת פסטיבל חשוף, 3–6.2 במרכז ענב לתרבות",
+   "priceMin": 89,
+   "priceText": "₪89",
+   "region": "tlv",
+   "showTime": "22:00",
+   "source": "story",
+   "storyUrl": "https://www.instagram.com/stories/talyadanzig/4063525566645922001",
+   "subtitle": "פסטיבל חשוף · טליה דנציג, רוני בר הדס, יובל מנשה ושרי זק לוי",
+   "ticketType": "ticket",
+   "ticketUrl": "https://www.goshow.co.il/event/22566/58587/%D7%97%D7%A9%D7%95%D7%A3-%D7%A8%D7%95%D7%97-%D7%9E%D7%9F-%D7%94%D7%99%D7%9D",
+   "title": "רוח מן הים",
+   "venue": "מרכז ענב לתרבות",
+   "addedAt": "2026-12-31T09:59:43+02:00",
+   "isNew": false
+  },
+  {
+   "id": "2027-02-05-jane-bordeaux-megiddo",
+   "title": "ג׳יין בורדו",
+   "subtitle": "סיבוב הופעות",
+   "date": "2027-02-05",
+   "monthKey": "2027-02",
+   "venue": "מרכז תרבות מגידו",
+   "city": "מגידו",
+   "region": "north",
+   "category": "music",
+   "headliners": [
+    "ג׳יין בורדו"
+   ],
+   "instagramHandle": "jb_band",
+   "storyUrl": "https://www.instagram.com/p/DgpCGRiiMxc/",
+   "source": "post",
+   "addedAt": "2026-12-19T12:10:00+02:00",
+   "isNew": false,
+   "aliases": [
+    "ג׳יין בורדו"
+   ],
+   "showTime": "21:00",
+   "priceText": "₪139–159",
+   "priceMin": 139,
+   "ticketUrl": "https://muzi.co.il/event/%d7%92%d7%99%d7%99%d7%9f-%d7%91%d7%95%d7%a8%d7%93%d7%95-%d7%9e%d7%95%d7%a4%d7%a2-%d7%9c%d7%94%d7%a7%d7%94-2/",
+   "ticketType": "ticket"
+  },
+  {
+   "id": "2027-02-09-layla-tomer-gray",
+   "title": "לילה תומר",
+   "subtitle": "עם תומר פישמן ואורחת מסתורית שתיחשף בהמשך",
+   "date": "2027-02-09",
+   "monthKey": "2027-02",
+   "doorsTime": "19:00",
+   "showTime": "21:00",
+   "venue": "גריי תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "standup",
+   "headliners": [
+    "תומר פישמן"
+   ],
+   "participantsLabel": "עם",
+   "participants": [
+    "טל טירנגל",
+    "עמרי בר",
+    "גדי פורטנוי"
+   ],
+   "note": "מחיר לפי אתר הגריי, נבדק 30.12",
+   "ticketUrl": "https://grayclub.co.il/event/626/22958/",
+   "ticketType": "ticket",
+   "instagramHandle": "tomer_fish",
+   "storyUrl": "https://www.instagram.com/p/DhKnJDrNPR7/",
+   "source": "post",
+   "addedAt": "2026-12-21T09:57:23+02:00",
+   "isNew": false,
+   "aliases": [
+    "לילה תומר",
+    "תומר פישמן",
+    "גריי"
+   ],
+   "priceText": "₪99",
+   "priceMin": 99
+  },
+  {
+   "id": "2027-02-10-hastandapistim-tzavta",
+   "title": "הסטנדאפיסטים בצוותא",
+   "subtitle": "ערב במה פתוחה",
+   "date": "2027-02-10",
+   "monthKey": "2027-02",
+   "venue": "צוותא",
+   "address": "אבן גבירול 30, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "standup",
+   "headliners": [
+    "יובל וינר",
+    "עומר קולי",
+    "מיכאל זילבר"
+   ],
+   "participantsLabel": "עוד בליינאפ",
+   "participants": [
+    "רועי שילה",
+    "כרמל צאיג",
+    "עידו קציר",
+    "יוגב מיכל"
+   ],
+   "note": "שעה ומחיר לא צוינו במקור שנבדק · 18+ · כ־80 דקות",
+   "ticketUrl": "https://www.tzavta.co.il/event/43/",
+   "ticketType": "ticket",
+   "instagramHandle": "yuval_vainer8",
+   "storyUrl": "https://www.instagram.com/stories/yuval_vainer8/4062698995215575525",
+   "source": "story",
+   "aliases": [
+    "הסטנדאפיסטים",
+    "צוותא",
+    "יובל וינר",
+    "מיכאל זילבר"
+   ],
+   "addedAt": "2026-12-30T09:55:37+02:00",
+   "isNew": false
+  },
+  {
+   "id": "2027-02-11-jane-bordeaux-country-night",
+   "title": "ג׳יין בורדו",
+   "subtitle": "״Country Night״",
+   "date": "2027-02-11",
+   "monthKey": "2027-02",
+   "doorsTime": "19:30",
+   "showTime": "21:30",
+   "venue": "tox",
+   "city": "ראשון לציון",
+   "region": "center",
+   "category": "music",
+   "headliners": [
+    "ג׳יין בורדו"
+   ],
+   "participantsLabel": "עם",
+   "participants": [
+    "טהר",
+    "RedBand",
+    "גל דה פז",
+    "רטרובנד"
+   ],
+   "ticketUrl": "https://www.to-mix.co.il/product/janebordotox/",
+   "ticketType": "ticket",
+   "instagramHandle": "jb_band",
+   "storyUrl": "https://www.instagram.com/stories/jb_band/4053337734979493314",
+   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
+   "source": "story",
+   "addedAt": "2026-12-18T20:00:00+02:00",
+   "isNew": false,
+   "aliases": [
+    "ראשל״צ",
+    "ראשון"
+   ]
+  },
+  {
+   "id": "2027-02-11-swissa-gray-tlv",
+   "title": "מיכאל סוויסה",
+   "subtitle": "הופעה מלאה + אורחים",
+   "date": "2027-02-11",
+   "monthKey": "2027-02",
+   "doorsTime": "20:30",
+   "showTime": "21:30",
+   "venue": "גריי תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "music",
+   "headliners": [
+    "מיכאל סוויסה"
+   ],
+   "note": "מופע עמידה · מחיר לא צוין בפוסט, שעות לפי אתר הגריי",
+   "ticketUrl": "https://grayclub.co.il/event/776/23271/",
+   "ticketType": "ticket",
+   "instagramHandle": "coolmanswissa",
+   "storyUrl": "https://www.instagram.com/p/DhQrpWpka0v/",
+   "source": "post",
+   "addedAt": "2026-12-23T09:57:01+02:00",
+   "isNew": false,
+   "aliases": [
+    "מיכאל סוויסה",
+    "סוויסה",
+    "גריי"
+   ]
+  },
+  {
+   "id": "2027-02-11-shay-tra-litman-mazkeka",
+   "title": "שי טרא ליטמן",
+   "subtitle": "השקת האלבום ״על תענוג תענש״ · ירושלים",
+   "date": "2027-02-11",
+   "monthKey": "2027-02",
+   "doorsTime": "21:00",
+   "showTime": "21:30",
+   "venue": "המזקקה",
+   "address": "שושן 3, ירושלים",
+   "city": "ירושלים",
+   "region": "jerusalem",
+   "category": "music",
+   "headliners": [
+    "שי טרא ליטמן"
+   ],
+   "priceText": "₪65 מוקדמות · ₪80 מלא",
+   "priceMin": 65,
+   "note": "ההופעה מתחילה כחצי שעה מפתיחת הדלתות לפי איוונטר · מעט כרטיסים לפי הפוסט · אורחים יפורסמו בהמשך",
+   "ticketUrl": "https://www.eventer.co.il/shaytralitman_2027_mazkeka",
+   "ticketType": "ticket",
+   "instagramHandle": "shaytralitman",
+   "storyUrl": "https://www.instagram.com/p/DhU8unMILjk/",
+   "source": "post",
+   "addedAt": "2026-12-25T09:56:39+02:00",
+   "isNew": false,
+   "aliases": [
+    "שי טרא ליטמן",
+    "השקת אלבום",
+    "מזקקה",
+    "ירושלים"
+   ]
+  },
+  {
+   "id": "2027-02-13-hiphop-israel-festival-gagarin",
+   "title": "היפהופ ישראל: הפסטיבל",
+   "subtitle": "מיכאל סוויסה מתארח · על העמדה אורי שוחט",
+   "date": "2027-02-13",
+   "monthKey": "2027-02",
+   "doorsTime": "20:00",
+   "showTime": "20:00",
+   "timeText": "20:00–23:30",
+   "venue": "גגרין",
+   "address": "דרך קיבוץ גלויות 13, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "music",
+   "headliners": [
+    "מיכאל סוויסה"
+   ],
+   "participantsLabel": "על העמדה",
+   "participants": [
+    "אורי שוחט"
+   ],
+   "priceText": "₪115",
+   "priceMin": 115,
+   "note": "הליינאפ המלא יפורסם בהמשך לפי muzi",
+   "ticketUrl": "https://muzi.co.il/event/%d7%94%d7%99%d7%a4%d7%94%d7%95%d7%a4-%d7%99%d7%a9%d7%a8%d7%90%d7%9c-%d7%94%d7%a4%d7%a1%d7%98%d7%99%d7%91%d7%9c/",
+   "ticketType": "ticket",
+   "instagramHandle": "coolmanswissa",
+   "storyUrl": "https://www.instagram.com/stories/coolmanswissa/4063021776411170555",
+   "source": "story",
+   "aliases": [
+    "היפ הופ ישראל",
+    "גגרין",
+    "מיכאל סוויסה",
+    "סוויסה"
+   ],
+   "addedAt": "2026-12-30T09:55:37+02:00",
+   "isNew": false
+  },
+  {
+   "id": "2027-02-13-michael-zilber-ozen",
+   "title": "מיכאל זילבר",
+   "subtitle": "סטנדאפ",
+   "date": "2027-02-13",
+   "monthKey": "2027-02",
+   "showTime": "21:00",
+   "venue": "האוזן",
+   "address": "קינג ג׳ורג׳ 48, תל אביב",
+   "city": "תל אביב",
+   "region": "tlv",
+   "category": "standup",
+   "headliners": [
+    "מיכאל זילבר"
+   ],
+   "instagramHandle": "michazilber",
+   "storyUrl": "https://www.instagram.com/stories/michazilber/4054240754305226838",
+   "storyExpiresAt": "2026-12-19T21:56:00+02:00",
+   "source": "story",
+   "addedAt": "2026-12-18T20:00:00+02:00",
+   "isNew": false,
+   "aliases": [
+    "אוזן",
+    "אוזןבר"
+   ]
+  },
+  {
+   "id": "2027-02-19-tamir-bar-pitriya",
+   "title": "תמיר בר",
+   "subtitle": "מופע להקה · שישי צהריים",
+   "date": "2027-02-19",
+   "monthKey": "2027-02",
+   "venue": "פאב הפטריה",
+   "city": "קיבוץ דן",
+   "region": "north",
+   "category": "music",
+   "headliners": [
+    "תמיר בר"
+   ],
+   "note": "מופע להקה שישי צהריים · פרטי שעה ומחיר הושלמו מ־muzi ב־25.12",
+   "instagramHandle": "tamirbar",
+   "storyUrl": "https://www.instagram.com/stories/tamirbar/4056429730749012049",
+   "storyExpiresAt": "2026-12-21T10:28:47+02:00",
+   "source": "story",
+   "addedAt": "2026-12-21T09:57:23+02:00",
+   "isNew": false,
+   "aliases": [
+    "תמיר בר",
+    "פאב הפטריה",
+    "קיבוץ דן"
+   ],
+   "doorsTime": "13:30",
+   "showTime": "15:00",
+   "priceText": "₪149",
+   "priceMin": 149,
+   "ticketUrl": "https://muzi.co.il/event/%d7%aa%d7%9e%d7%99%d7%a8-%d7%91%d7%a8-%d7%9e%d7%95%d7%a4%d7%a2-%d7%9c%d7%94%d7%a7%d7%94-%d7%a9%d7%99%d7%a9%d7%99-%d7%a6%d7%94%d7%a8%d7%99%d7%9d/",
+   "ticketType": "ticket"
+  },
+  {
+   "id": "2026-12-gon-ben-ari-workshop",
+   "title": "גון בן ארי",
+   "subtitle": "סדנת יצירה, מחזור 22",
+   "date": null,
+   "monthKey": "2027-01",
+   "dateLabel": "מתחילה בשבוע הבא · תאריך מדויק לא צוין",
+   "venue": "פרדס חנה",
+   "city": "פרדס חנה",
+   "region": "north",
+   "category": "workshop",
+   "headliners": [
+    "גון בן ארי"
+   ],
+   "note": "לפי סטוריז של גון בן ארי מ־31.12: הסדנה הקרובה סולדאאוט, ובשבוע הבא מתחילה סדנת ספר יצירה בפרדס חנה · לסדנאות הבאות לדבר עם ליה",
+   "instagramHandle": "gonbenari",
+   "storyUrl": "https://www.instagram.com/stories/gonbenari/4064385978995892485",
+   "source": "story",
+   "addedAt": "2026-12-18T20:00:00+02:00",
+   "isNew": false,
+   "aliases": [
+    "פרדס חנה כרכור"
+   ]
+  }
+ ]
 }
